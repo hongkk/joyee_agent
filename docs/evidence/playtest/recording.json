@@ -1,0 +1,337 @@
+{
+  "schemaVersion": "playcraft.playtest-cli.v1",
+  "command": "playtest run",
+  "mode": "record",
+  "implementation": "playcraft-local",
+  "id": "23f9c75fd5ff",
+  "projectId": "e32d4c7da24d",
+  "jobId": "ecaea493c171",
+  "channel": "applovin",
+  "created": 1798051977364,
+  "sourceHash": "0d761e3fd08d313d0804874303f826db5a3cb75cc0350cd38c5d6c0f705837d9",
+  "artifactHash": "20638c874549bc1760e2599e73a947f95ecc36abb047344ed2a271535d37448b",
+  "plan": {
+    "width": 375,
+    "height": 734,
+    "dpr": 1,
+    "steps": [
+      {
+        "action": "wait",
+        "ms": 38
+      },
+      {
+        "action": "tap",
+        "x": 0.4262,
+        "y": 0.5591,
+        "ms": 4
+      },
+      {
+        "action": "wait",
+        "ms": 520
+      },
+      {
+        "action": "press",
+        "key": "ArrowRight",
+        "ms": 60
+      },
+      {
+        "action": "drag",
+        "x": 0.2382,
+        "y": 0.8291,
+        "x2": 0.6782,
+        "y2": 0.8591,
+        "ms": 149
+      },
+      {
+        "action": "assert",
+        "event": "CHALLENGE_STARTED",
+        "ms": 2000
+      },
+      {
+        "action": "snapshot"
+      }
+    ]
+  },
+  "recordingSpec": {
+    "quality": "360p",
+    "frameRate": 30,
+    "duration": 5,
+    "width": 360,
+    "height": 704,
+    "renderMode": "offline"
+  },
+  "ok": true,
+  "endingReached": false,
+  "steps": {
+    "passed": 7,
+    "total": 7
+  },
+  "viewport": {
+    "width": 360,
+    "height": 704,
+    "frameWidth": 360,
+    "frameHeight": 704,
+    "dpr": 1,
+    "canvasWidth": 360,
+    "canvasHeight": 704,
+    "canvasRect": {
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 704
+    }
+  },
+  "durationMs": 5000,
+  "status": "completed",
+  "dryRun": {
+    "ok": true,
+    "viewport": {
+      "width": 360,
+      "height": 704,
+      "frameWidth": 360,
+      "frameHeight": 704,
+      "dpr": 1,
+      "canvasWidth": 360,
+      "canvasHeight": 704,
+      "canvasRect": {
+        "x": 0,
+        "y": 0,
+        "width": 360,
+        "height": 704
+      }
+    },
+    "trace": [
+      {
+        "step": 1,
+        "action": "wait",
+        "at": 165,
+        "passed": true,
+        "end": 213
+      },
+      {
+        "step": 2,
+        "action": "tap",
+        "at": 213,
+        "passed": true,
+        "end": 329
+      },
+      {
+        "step": 3,
+        "action": "wait",
+        "at": 329,
+        "passed": true,
+        "end": 862
+      },
+      {
+        "step": 4,
+        "action": "press",
+        "at": 862,
+        "passed": true,
+        "end": 995
+      },
+      {
+        "step": 5,
+        "action": "drag",
+        "at": 995,
+        "passed": true,
+        "end": 2171
+      },
+      {
+        "step": 6,
+        "action": "assert",
+        "at": 2171,
+        "passed": true,
+        "assertion": {
+          "requested": "CHALLENGE_STARTED",
+          "names": [
+            "CHALLENGE_STARTED"
+          ],
+          "channel": "applovin",
+          "source": "trackingEvent"
+        },
+        "observed": {
+          "name": "CHALLENGE_STARTED",
+          "at": 366,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        "end": 2181
+      },
+      {
+        "step": 7,
+        "action": "snapshot",
+        "at": 2181,
+        "passed": true,
+        "observedHash": "4e743dcd9f8f13fe3b69244583dbf51d984a506287f2bfdf7fad3bd98a0aba03",
+        "end": 2368
+      }
+    ],
+    "events": [
+      {
+        "name": "loaded",
+        "at": -1471,
+        "source": "studioHost"
+      },
+      {
+        "name": "LOADING",
+        "at": -994,
+        "source": "trackingEvent",
+        "channel": "AppLovin"
+      },
+      {
+        "name": "LOADED",
+        "at": -993,
+        "source": "trackingEvent",
+        "channel": "AppLovin"
+      },
+      {
+        "name": "DISPLAYED",
+        "at": -993,
+        "source": "trackingEvent",
+        "channel": "AppLovin"
+      },
+      {
+        "name": "playcraftInit",
+        "at": -993,
+        "source": "playcraftInit"
+      },
+      {
+        "name": "CHALLENGE_STARTED",
+        "at": 366,
+        "source": "trackingEvent",
+        "channel": "AppLovin"
+      }
+    ],
+    "steps": {
+      "passed": 7,
+      "total": 7
+    },
+    "endingReached": false,
+    "gameplayMs": 2589,
+    "durationMs": 2589
+  },
+  "coverHash": "4d55e51a24e35b0a611b77c13624d325746b27e40fed14227024518efffaaeef",
+  "trace": [
+    {
+      "step": 1,
+      "action": "wait",
+      "at": 0,
+      "passed": true,
+      "end": 38
+    },
+    {
+      "step": 2,
+      "action": "tap",
+      "at": 38,
+      "passed": true,
+      "end": 42
+    },
+    {
+      "step": 3,
+      "action": "wait",
+      "at": 42,
+      "passed": true,
+      "end": 562
+    },
+    {
+      "step": 4,
+      "action": "press",
+      "at": 562,
+      "passed": true,
+      "end": 622
+    },
+    {
+      "step": 5,
+      "action": "drag",
+      "at": 622,
+      "passed": true,
+      "end": 771
+    },
+    {
+      "step": 6,
+      "action": "assert",
+      "at": 771,
+      "passed": true,
+      "assertion": {
+        "requested": "CHALLENGE_STARTED",
+        "names": [
+          "CHALLENGE_STARTED"
+        ],
+        "channel": "applovin",
+        "source": "trackingEvent"
+      },
+      "observed": {
+        "name": "CHALLENGE_STARTED",
+        "at": 141,
+        "source": "trackingEvent",
+        "channel": "AppLovin"
+      },
+      "end": 771
+    },
+    {
+      "step": 7,
+      "action": "snapshot",
+      "at": 771,
+      "passed": true,
+      "snapshot": {
+        "name": "step-7.jpg",
+        "sha256": "3d3c4dbff23f5c115578e8e215120933d6cd2cf1e975a63018a4ee2d7833b960"
+      },
+      "end": 771
+    }
+  ],
+  "events": [
+    {
+      "name": "loaded",
+      "at": -1333,
+      "source": "studioHost"
+    },
+    {
+      "name": "LOADING",
+      "at": -985,
+      "source": "trackingEvent",
+      "channel": "AppLovin"
+    },
+    {
+      "name": "LOADED",
+      "at": -985,
+      "source": "trackingEvent",
+      "channel": "AppLovin"
+    },
+    {
+      "name": "DISPLAYED",
+      "at": -985,
+      "source": "trackingEvent",
+      "channel": "AppLovin"
+    },
+    {
+      "name": "playcraftInit",
+      "at": -985,
+      "source": "playcraftInit"
+    },
+    {
+      "name": "CHALLENGE_STARTED",
+      "at": 141,
+      "source": "trackingEvent",
+      "channel": "AppLovin"
+    }
+  ],
+  "video": {
+    "relativePath": "dist/recordings/playtest.mp4",
+    "bytes": 73591,
+    "sha256": "6adf4165f91690f5caf0635c378f8912a44b6a3e71633e384e7f33324a6e66ce",
+    "durationMs": 5000,
+    "fps": 30,
+    "samples": 150,
+    "received": 150,
+    "duplicatedFrames": 0,
+    "renderMode": "offline",
+    "wallTimeMs": 17958,
+    "captureFps": 8.4,
+    "audio": false,
+    "width": 360,
+    "height": 704
+  },
+  "gameplayMs": 5000,
+  "finished": 1798052003866
+}

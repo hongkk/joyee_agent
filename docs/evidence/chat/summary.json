@@ -1,0 +1,67 @@
+{
+  "scope": "独立浏览器、真实本机服务与临时工程，模型使用受控传输。M06 注入一次 409。未使用真实账号和编译。",
+  "checked": "2026-12-23T20:38:32.035Z",
+  "plan": 9,
+  "passed": 9,
+  "partial": 0,
+  "failed": 0,
+  "blocked": 0,
+  "untested": 0,
+  "summaryCharacters": 9694,
+  "turnsBeforeUndo": 15,
+  "recentAfterUndo": 12,
+  "modelRuns": 16,
+  "sourceUnchanged": true,
+  "dimensions": {
+    "desktop": {
+      "x": 420,
+      "y": 159.609375,
+      "width": 620,
+      "height": 580.78125
+    },
+    "narrow": {
+      "x": 8,
+      "y": 94.734375,
+      "width": 374,
+      "height": 578.515625
+    }
+  },
+  "results": [
+    {
+      "name": "M01 保留原 /compact 入口，仅已压缩聊天显示查看摘要",
+      "pass": true
+    },
+    {
+      "name": "M02 完整服务端摘要逐字一致，按纯文本显示并可滚到末行",
+      "pass": true
+    },
+    {
+      "name": "M03 英文窄屏正文不变、操作可达且无横向溢出",
+      "pass": true
+    },
+    {
+      "name": "M04 SSE 断线时只读摘要，完整快照恢复后可操作",
+      "pass": true
+    },
+    {
+      "name": "M05 运行期间禁止解除，服务交给受控模型的历史包含完整摘要",
+      "pass": true
+    },
+    {
+      "name": "M06 操作被拒绝时保留摘要、显示服务原因、可重试",
+      "pass": true
+    },
+    {
+      "name": "M07 双击仅提交一次解除，原消息、草稿和工程完整保留",
+      "pass": true
+    },
+    {
+      "name": "M08 解除后新回合改用最近历史窗口，完整会话仍可查阅",
+      "pass": true
+    },
+    {
+      "name": "M09 同页切换工程时关闭摘要弹窗，原工程压缩状态不变",
+      "pass": true
+    }
+  ]
+}

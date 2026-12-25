@@ -1,0 +1,51 @@
+{
+  "project": "74887d72dc54",
+  "job": "16e55cec0fd0",
+  "checks": [
+    "实际 Agent 页首屏输入框可见，产物按钮启动真实 Cocos 并随任务刷新",
+    "刷新与最大化后真实果冻项目可玩，识别目标 28 和点击后剩余 11 步",
+    "窄作品栏开启录制时自动折叠诊断，检查播放器有效尺寸",
+    "真实标签菜单进入埋点检查，切换宿主后收到对应预览消息",
+    "真实构建日志弹窗打开与关闭，从任务文件定位到 Mintegral 试玩",
+    "调整参数与产物视图共享工程语言设置，切换标签保留英文"
+  ],
+  "goal": 28,
+  "turns": 12,
+  "remaining": 11,
+  "readings": {
+    "before": {
+      "width": 355,
+      "height": 693,
+      "kind": "goal",
+      "value": 28,
+      "text": "0 / 28",
+      "score": 0.967,
+      "second": {
+        "value": 26,
+        "text": "0 / 26",
+        "score": 0.9551
+      },
+      "confident": true
+    },
+    "after": {
+      "width": 355,
+      "height": 693,
+      "kind": "remaining",
+      "value": 11,
+      "text": "剩余 11 步",
+      "score": 0.9229,
+      "second": {
+        "value": 14,
+        "text": "剩余 14 步",
+        "score": 0.8874
+      },
+      "confident": true
+    }
+  },
+  "frameRect": {
+    "x": 1217.15625,
+    "y": 271.625,
+    "width": 138,
+    "height": 270.11199951171875
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "width": 300,
+  "height": 400,
+  "frames": [
+    {
+      "atMs": 0,
+      "actualAtMs": 0,
+      "uniform": false,
+      "file": "package-broken-0.png",
+      "bytes": 3869,
+      "sha256": "7141273ae21eb6a94159d57a414c4bd82483fadde5035b7d71c85345856a2774"
+    }
+  ],
+  "actions": [],
+  "events": [
+    {
+      "name": "blocked:connect-src",
+      "source": "captureHost",
+      "atMs": 0
+    },
+    {
+      "name": "blocked:connect-src",
+      "source": "captureHost",
+      "atMs": 0
+    },
+    {
+      "name": "playcraftPackageDenied",
+      "source": "playcraftPackageDenied",
+      "atMs": 0
+    }
+  ],
+  "warnings": [
+    "资源包内有资源缺失、超限或文件类型不受支持。",
+    "页面脚本报告运行错误，请结合画面和交互事件核对。",
+    "隔离策略已阻止部分脚本、资源或页面请求。"
+  ],
+  "pointerType": "mouse"
+}

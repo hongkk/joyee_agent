@@ -1,0 +1,206 @@
+{
+  "projectId": "b633e1a64931",
+  "buildId": "ee8ff4f20597",
+  "results": [
+    {
+      "id": "playable-render-density",
+      "index": 0,
+      "runId": "c81357a6bef7",
+      "status": "completed",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "frameWidth": 390,
+        "frameHeight": 844,
+        "dpr": 1,
+        "canvasWidth": 390,
+        "canvasHeight": 844,
+        "canvasRect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        }
+      },
+      "density": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "playable-render-density",
+      "index": 1,
+      "runId": "2a6de67e2084",
+      "status": "completed",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "frameWidth": 390,
+        "frameHeight": 844,
+        "dpr": 2,
+        "canvasWidth": 780,
+        "canvasHeight": 1688,
+        "canvasRect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        }
+      },
+      "density": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "playable-render-density",
+      "index": 2,
+      "runId": "c7ac4b29b8da",
+      "status": "completed",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "frameWidth": 390,
+        "frameHeight": 844,
+        "dpr": 3,
+        "canvasWidth": 780,
+        "canvasHeight": 1688,
+        "canvasRect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        }
+      },
+      "density": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "playable-render-density",
+      "index": 3,
+      "runId": "2dc0042545ba",
+      "status": "completed",
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "frameWidth": 844,
+        "frameHeight": 390,
+        "dpr": 2,
+        "canvasWidth": 1688,
+        "canvasHeight": 780,
+        "canvasRect": {
+          "x": 0,
+          "y": 0,
+          "width": 844,
+          "height": 390
+        }
+      },
+      "density": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "playable-ui-adaptation",
+      "index": 0,
+      "runId": "e13e73262a46",
+      "status": "completed",
+      "viewport": {
+        "width": 320,
+        "height": 568,
+        "frameWidth": 320,
+        "frameHeight": 568,
+        "dpr": 2,
+        "canvasWidth": 640,
+        "canvasHeight": 1136,
+        "canvasRect": {
+          "x": 0,
+          "y": 0,
+          "width": 320,
+          "height": 568
+        }
+      },
+      "density": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "playable-ui-adaptation",
+      "index": 1,
+      "runId": "b63637ba0707",
+      "status": "completed",
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "frameWidth": 390,
+        "frameHeight": 844,
+        "dpr": 2,
+        "canvasWidth": 780,
+        "canvasHeight": 1688,
+        "canvasRect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        }
+      },
+      "density": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "playable-ui-adaptation",
+      "index": 2,
+      "runId": "d862b8b54ade",
+      "status": "completed",
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "frameWidth": 844,
+        "frameHeight": 390,
+        "dpr": 2,
+        "canvasWidth": 1688,
+        "canvasHeight": 780,
+        "canvasRect": {
+          "x": 0,
+          "y": 0,
+          "width": 844,
+          "height": 390
+        }
+      },
+      "density": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "playable-ui-adaptation",
+      "index": 3,
+      "runId": "d41e323ca75f",
+      "status": "completed",
+      "viewport": {
+        "width": 768,
+        "height": 1024,
+        "frameWidth": 768,
+        "frameHeight": 1024,
+        "dpr": 2,
+        "canvasWidth": 1536,
+        "canvasHeight": 2048,
+        "canvasRect": {
+          "x": 0,
+          "y": 0,
+          "width": 768,
+          "height": 1024
+        }
+      },
+      "density": [
+        2,
+        2
+      ]
+    }
+  ]
+}

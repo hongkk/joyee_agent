@@ -1,0 +1,128 @@
+{
+  "checks": [
+    "系统推荐三种模板，玩法筛选与月港点灯图标",
+    "文档检索月港点灯，跳转到正确的新建窗口",
+    "MCP 指南打开当前工程的真实配置弹窗，不提交更改",
+    "备份指南打开版本面板和 .bundle 导入窗口",
+    "设计指南打开图片和音频，未授权时禁止提交",
+    "从推荐卡创建月港点灯并编译，不改动原项目"
+  ],
+  "layouts": [
+    "画廊无团队作品，保留推荐与新建入口"
+  ],
+  "errors": [],
+  "designSubmissions": 0,
+  "empty": {
+    "filters": [
+      288,
+      776,
+      2222,
+      36
+    ],
+    "empty": [
+      288,
+      845,
+      2222,
+      385
+    ],
+    "icon": [
+      1351,
+      925,
+      96,
+      96
+    ],
+    "action": [
+      1313,
+      1114,
+      172,
+      36
+    ]
+  },
+  "icon": {
+    "url": "/portal/brand/lighthouse.png",
+    "width": 512,
+    "height": 512
+  },
+  "created": {
+    "kind": "moon",
+    "projectId": "f51d3d42e626",
+    "previewId": "be1ebad7f2da",
+    "compiledHash": "60705de4ffae2fc7ef1e94cd7422f5cd58613c34afa78cf48651670adcd2e3fa",
+    "scripts": [
+      "GameRoot.ts",
+      "MoonHarbor.ts"
+    ],
+    "matched": true,
+    "status": "success"
+  },
+  "source": {
+    "before": "f7b9a6f09708c840b69e506078144f315be3d692eb7d35d1c1f83f4bd95ac977",
+    "after": "f7b9a6f09708c840b69e506078144f315be3d692eb7d35d1c1f83f4bd95ac977",
+    "beforeBuild": "b784c1254dcf",
+    "afterBuild": "b784c1254dcf",
+    "settingsUnchanged": true
+  },
+  "frames": [
+    {
+      "name": "home",
+      "start": true,
+      "retry": false,
+      "lights": "000000"
+    },
+    {
+      "name": "start",
+      "start": false,
+      "retry": false,
+      "lights": "000000"
+    },
+    {
+      "name": "loss",
+      "start": false,
+      "retry": true,
+      "lights": "000000"
+    },
+    {
+      "name": "retry",
+      "start": false,
+      "retry": false,
+      "lights": "000000"
+    },
+    {
+      "name": "tower-1",
+      "start": false,
+      "retry": false,
+      "lights": "100000"
+    },
+    {
+      "name": "tower-2",
+      "start": false,
+      "retry": false,
+      "lights": "110000"
+    },
+    {
+      "name": "tower-3",
+      "start": false,
+      "retry": false,
+      "lights": "111000"
+    },
+    {
+      "name": "tower-4",
+      "start": false,
+      "retry": false,
+      "lights": "111100"
+    },
+    {
+      "name": "tower-5",
+      "start": false,
+      "retry": false,
+      "lights": "111110"
+    },
+    {
+      "name": "tower-6",
+      "start": false,
+      "retry": true,
+      "lights": "111111"
+    }
+  ],
+  "date": "2026-12-23T20:18:15.612Z"
+}

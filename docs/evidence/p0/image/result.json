@@ -1,0 +1,402 @@
+{
+  "source": "account",
+  "kind": "image",
+  "checks": [
+    {
+      "label": "独立工作区打开",
+      "data": {
+        "id": "d1dd12a38163",
+        "kind": "starter"
+      }
+    },
+    {
+      "label": "上传解析与真实参考帧",
+      "data": [
+        {
+          "id": "61d86a2a4fe8",
+          "kind": "image",
+          "frames": 1,
+          "sections": 1
+        }
+      ]
+    },
+    {
+      "label": "刷新保留主参考与采样计划",
+      "data": "61d86a2a4fe8"
+    },
+    {
+      "label": "按素材编号发送",
+      "data": {
+        "id": "61e6808731c6",
+        "mode": "auto"
+      }
+    },
+    {
+      "label": "真实构建与 Git 关联",
+      "data": {
+        "jobs": [
+          "31f50371f124",
+          "8f02f2790fc9"
+        ],
+        "git": "fe4b0b28b70cdba9673d0ac8b82dfac7d1895477",
+        "changes": [
+          "assets/scripts/game/GameRoot.ts"
+        ]
+      }
+    },
+    {
+      "label": "保存对比结果",
+      "data": [
+        {
+          "job": "31f50371f124",
+          "score": 96.37,
+          "pairs": 1,
+          "motion": null
+        },
+        {
+          "job": "8f02f2790fc9",
+          "score": 94.55,
+          "pairs": 1,
+          "motion": null
+        }
+      ]
+    },
+    {
+      "label": "独立试玩胜负、重试、下载事件",
+      "data": [
+        "CHALLENGE_STARTED",
+        "CHALLENGE_FAILED",
+        "ENDCARD_SHOWN",
+        "CHALLENGE_RETRY",
+        "CHALLENGE_STARTED",
+        "CHALLENGE_PASS_25",
+        "CHALLENGE_PASS_50",
+        "CHALLENGE_PASS_75",
+        "CHALLENGE_SOLVED",
+        "CTA_CLICKED",
+        "CHALLENGE_STARTED"
+      ]
+    },
+    {
+      "label": "构建历史逐条定位对应对比，保留提交和对话入口"
+    },
+    {
+      "label": "页面无脚本报错"
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "calls": [],
+  "model": "gpt-6.3-astra",
+  "turnId": "61e6808731c6",
+  "origin": "starter",
+  "mode": "auto",
+  "cliTurns": 2,
+  "status": "completed",
+  "answer": "上版首屏评分为 96.37，差异主要集中在文字区域。本次针对性调整标题字重、顶部英文间距、提示语和按钮文字的垂直位置，保留现有光环、配色、触摸区域及玩法逻辑。提交重新编译，等待工作台自动对比。",
+  "referenceOptions": {
+    "primaryId": "61d86a2a4fe8",
+    "compare": true,
+    "iterations": 1,
+    "target": 99,
+    "actions": [],
+    "times": [
+      0
+    ]
+  },
+  "tools": [
+    "read_file",
+    "read_file",
+    "read_file",
+    "search_files",
+    "read_file"
+  ],
+  "changes": [
+    "assets/scripts/game/GameRoot.ts"
+  ],
+  "references": [
+    {
+      "kind": "image",
+      "id": "61d86a2a4fe8",
+      "name": "lantern.png",
+      "frames": 1
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "fc3656c1e1cf",
+      "createdAt": "2026-12-24T04:17:39.341Z",
+      "jobId": "31f50371f124",
+      "referenceId": "61d86a2a4fe8",
+      "score": 96.37,
+      "usable": true,
+      "summary": "有效对照 1/1，0 ms 差异面积 1.68%，平均 RGB 差 1，结构分 97.17。上方中央差异最集中（6.96%），差异像素均色从参考 #779094 变为作品 #687f89。核对主体位置、大小与配色。缺少连续有效帧，仅评估静态画面。评分仅描述采样画面，不能验证玩法。",
+      "reviewReasons": [
+        "个别采样画面低于目标"
+      ],
+      "motion": {
+        "score": null,
+        "summary": "缺少连续有效帧，仅评估静态画面。"
+      },
+      "warnings": [
+        "请复核 · 个别采样画面低于目标",
+        "单图只比较首屏，无法单凭一帧判断玩法是否一致。"
+      ],
+      "frames": [
+        {
+          "atMs": 0,
+          "playedAtMs": 0,
+          "actualAtMs": 0,
+          "url": "/api/projects/d1dd12a38163/references/file?id=fc3656c1e1cf&file=actual-0.png"
+        }
+      ],
+      "actions": [],
+      "events": [
+        {
+          "atMs": 0,
+          "name": "LOADING"
+        },
+        {
+          "atMs": 0,
+          "name": "playcraftInit"
+        },
+        {
+          "atMs": 0,
+          "name": "LOADED"
+        },
+        {
+          "atMs": 0,
+          "name": "DISPLAYED"
+        }
+      ],
+      "contactSheetUrl": "/api/projects/d1dd12a38163/references/file?id=fc3656c1e1cf&file=sheet-0.png",
+      "contactSheetTimes": [
+        0
+      ],
+      "pairs": [
+        {
+          "atMs": 0,
+          "score": 96.37,
+          "summary": "差异面积 1.68%，平均 RGB 差 1，结构分 97.17。上方中央差异最集中（6.96%），差异像素均色从参考 #779094 变为作品 #687f89。核对主体位置、大小与配色。",
+          "local": false,
+          "focus": {
+            "xPct": 37.5,
+            "yPct": 12.5,
+            "sizePct": 12.5,
+            "changedPct": 14.44,
+            "meanAbsRGB": 6.08
+          },
+          "referenceUrl": "/api/projects/d1dd12a38163/references/file?id=61d86a2a4fe8&file=frame-0.png",
+          "actualUrl": "/api/projects/d1dd12a38163/references/file?id=fc3656c1e1cf&file=actual-0.png",
+          "heatmapUrl": "/api/projects/d1dd12a38163/references/file?id=fc3656c1e1cf&file=diff-0.png"
+        }
+      ]
+    },
+    {
+      "id": "3c6fbfdd8186",
+      "createdAt": "2026-12-24T04:18:58.195Z",
+      "jobId": "8f02f2790fc9",
+      "referenceId": "61d86a2a4fe8",
+      "score": 94.55,
+      "usable": true,
+      "summary": "有效对照 1/1，0 ms 差异面积 2.18%，平均 RGB 差 1.41，结构分 97.07。上方中央差异最集中（9.54%），差异像素均色从参考 #717f8a 变为作品 #a2b1b5。局部差异集中在横向 50%–62.5%、纵向 12.5%–25%，请核对文字、数字、图标及操作后的状态。缺少连续有效帧，仅评估静态画面。评分仅描述采样画面，不能验证玩法。",
+      "reviewReasons": [
+        "部分区域存在集中差异",
+        "个别采样画面低于目标"
+      ],
+      "motion": {
+        "score": null,
+        "summary": "缺少连续有效帧，仅评估静态画面。"
+      },
+      "warnings": [
+        "请复核 · 部分区域存在集中差异；个别采样画面低于目标",
+        "单图只比较首屏，无法单凭一帧判断玩法是否一致。",
+        "部分帧出现明显局部差异，请放大核对文字、计数或结算状态。"
+      ],
+      "frames": [
+        {
+          "atMs": 0,
+          "playedAtMs": 0,
+          "actualAtMs": 0,
+          "url": "/api/projects/d1dd12a38163/references/file?id=3c6fbfdd8186&file=actual-0.png"
+        }
+      ],
+      "actions": [],
+      "events": [
+        {
+          "atMs": 0,
+          "name": "LOADING"
+        },
+        {
+          "atMs": 0,
+          "name": "playcraftInit"
+        },
+        {
+          "atMs": 0,
+          "name": "LOADED"
+        },
+        {
+          "atMs": 0,
+          "name": "DISPLAYED"
+        }
+      ],
+      "contactSheetUrl": "/api/projects/d1dd12a38163/references/file?id=3c6fbfdd8186&file=sheet-0.png",
+      "contactSheetTimes": [
+        0
+      ],
+      "pairs": [
+        {
+          "atMs": 0,
+          "score": 94.55,
+          "summary": "差异面积 2.18%，平均 RGB 差 1.41，结构分 97.07。上方中央差异最集中（9.54%），差异像素均色从参考 #717f8a 变为作品 #a2b1b5。局部差异集中在横向 50%–62.5%、纵向 12.5%–25%，请核对文字、数字、图标及操作后的状态。",
+          "local": true,
+          "focus": {
+            "xPct": 50,
+            "yPct": 12.5,
+            "sizePct": 12.5,
+            "changedPct": 22.11,
+            "meanAbsRGB": 12.62
+          },
+          "referenceUrl": "/api/projects/d1dd12a38163/references/file?id=61d86a2a4fe8&file=frame-0.png",
+          "actualUrl": "/api/projects/d1dd12a38163/references/file?id=3c6fbfdd8186&file=actual-0.png",
+          "heatmapUrl": "/api/projects/d1dd12a38163/references/file?id=3c6fbfdd8186&file=diff-0.png"
+        }
+      ]
+    }
+  ],
+  "git": {
+    "status": "committed",
+    "id": "fe4b0b28b70cdba9673d0ac8b82dfac7d1895477",
+    "branch": "main",
+    "message": "已保存 Git 提交 fe4b0b28。",
+    "title": "AI 修改 1 个文件 · 61e6808731c6",
+    "paths": [
+      "assets/scripts/game/GameRoot.ts"
+    ],
+    "checkpointId": "d0213a1d322d",
+    "sourceHash": "28649f1fa1c1e31e1bed51e76c99b33d5e0e945b3f8a6576b336fd18e0d615bf"
+  },
+  "jobs": [
+    {
+      "id": "8f02f2790fc9",
+      "sourceHash": "28649f1fa1c1e31e1bed51e76c99b33d5e0e945b3f8a6576b336fd18e0d615bf",
+      "gitCommit": "fe4b0b28b70cdba9673d0ac8b82dfac7d1895477",
+      "gitTurnCommit": "fe4b0b28b70cdba9673d0ac8b82dfac7d1895477",
+      "status": "success"
+    },
+    {
+      "id": "31f50371f124",
+      "sourceHash": "5fd76f687f39ee8ff990177da28389159dbeaddf409e85dcc1f0760f102e8f2b",
+      "gitTurnCommit": "fe4b0b28b70cdba9673d0ac8b82dfac7d1895477",
+      "status": "success"
+    }
+  ],
+  "state": "review",
+  "activity": [
+    {
+      "title": "载入参考素材",
+      "status": "completed"
+    },
+    {
+      "title": "调用本机 Codex",
+      "status": "completed"
+    },
+    {
+      "title": "读取文件",
+      "status": "completed"
+    },
+    {
+      "title": "读取文件",
+      "status": "completed"
+    },
+    {
+      "title": "读取文件",
+      "status": "completed"
+    },
+    {
+      "title": "在工程中搜索",
+      "status": "completed"
+    },
+    {
+      "title": "已写入工程，修改前版本可恢复",
+      "status": "completed"
+    },
+    {
+      "title": "编译可玩预览",
+      "status": "completed"
+    },
+    {
+      "title": "按参考时间轴试玩并对比",
+      "status": "completed"
+    },
+    {
+      "title": "根据试玩差异调整 · 第 1 轮",
+      "status": "completed"
+    },
+    {
+      "title": "读取文件",
+      "status": "completed"
+    },
+    {
+      "title": "已写入工程，修改前版本可恢复",
+      "status": "completed"
+    },
+    {
+      "title": "编译可玩预览",
+      "status": "completed"
+    },
+    {
+      "title": "按参考时间轴试玩并对比",
+      "status": "completed"
+    },
+    {
+      "title": "已自动提交 Git",
+      "status": "completed"
+    }
+  ],
+  "gameplay": {
+    "events": [
+      "LOADING",
+      "playcraftInit",
+      "LOADED",
+      "DISPLAYED",
+      "pointerdown",
+      "pointerup",
+      "CHALLENGE_STARTED",
+      "click",
+      "pointerdown",
+      "pointerup",
+      "playcraftFinish",
+      "CHALLENGE_FAILED",
+      "playcraftFinish",
+      "ENDCARD_SHOWN",
+      "click",
+      "pointerdown",
+      "pointerup",
+      "CHALLENGE_RETRY",
+      "CHALLENGE_STARTED",
+      "click",
+      "pointerdown",
+      "pointerup",
+      "CHALLENGE_PASS_25",
+      "CHALLENGE_PASS_50",
+      "CHALLENGE_PASS_75",
+      "CHALLENGE_SOLVED",
+      "playcraftFinish",
+      "playcraftFinish",
+      "click",
+      "pointerdown",
+      "pointerup",
+      "CTA_CLICKED",
+      "open",
+      "click",
+      "pointerdown",
+      "pointerup",
+      "CHALLENGE_STARTED",
+      "click"
+    ],
+    "warnings": [
+      "已拦截页面打开链接或下载的请求。"
+    ]
+  }
+}

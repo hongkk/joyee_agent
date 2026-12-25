@@ -1,0 +1,10 @@
+node_modules/
+.local/
+workspace/
+.env
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+test-results/
+release/

@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; media-src 'self' file:; font-src 'self' file:; script-src 'self' file:; style-src 'self' file:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="x-dns-prefetch-control" content="off">
+  <title>PlayCraft 0.3.0 · 离线验收导航</title>
+  <link rel="icon" href="../portal/brand/logo.svg">
+  <link rel="stylesheet" href="验收导航.css">
+  <script src="验收导航.js" defer></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="m8 4 12 8-12 8z" fill="currentColor"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="undo" viewBox="0 0 24 24"><path d="m9 4-6 6 6 6M3 10h12a6 6 0 0 1 6 6v4"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#start"><img src="../portal/brand/logo.svg" width="27" height="27" alt=""><strong>PlayCraft</strong><span>验收导航</span></a>
+      <nav aria-label="本页章节">
+        <a href="#start" aria-current="location">快速上手</a>
+        <a href="#chat">三轮对话</a>
+        <a href="#moon">月港点灯</a>
+        <a href="#delivery">渠道交付</a>
+        <a href="#index">证据目录</a>
+      </nav>
+      <a class="compare" href="界面对照.html" target="_blank" rel="noopener">界面对照 <svg aria-hidden="true"><use href="#external"/></svg></a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="start" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow">Windows 本机版 <span>0.3.0</span></p>
+        <h1 id="hero-title">用一句话改游戏</h1>
+        <p>双击项目根目录的 <code>启动工作台.cmd</code>。左上角选<strong>果冻消消乐</strong>，在 Agent 中间底部的输入框粘贴这句话。</p>
+        <div class="prompt">
+          <p id="message">把目标改为 35 颗，步数改为 15，保留现有玩法和埋点，编译并试玩。</p>
+          <button id="copy-message" type="button" aria-label="复制第一句话" hidden><svg aria-hidden="true"><use href="#copy"/></svg><span>复制</span></button>
+        </div>
+        <p id="copy-tip" role="status"></p>
+        <p>选择“需要时确认”，点紫色箭头发送。核对并批准改动，等编译完成后，在右侧点一次手指指向的果冻。</p>
+        <div class="launch">
+          <a class="button primary" href="http://127.0.0.1:4380/agent" target="_blank" rel="noopener noreferrer">打开工作台 <svg aria-hidden="true"><use href="#external"/></svg></a>
+          <code>http://127.0.0.1:4380/agent</code>
+        </div>
+        <p class="note"><a href="P0验收.html">新增 · 参考生成与 Git 回滚验收</a>　本站可离线查看，发送对话可能消耗 Codex 账号额度。</p>
+      </div>
+      <figure>
+        <a class="feature" data-view="workspace" href="evidence/agent/turn-1.png" title="Agent 修改后的网页全图">
+          <img src="evidence/agent/turn-1.png" width="1760" height="1000" alt="左上选择果冻消消乐，中间是对话和输入框，右侧产物显示开局 0 / 35">
+          <span><svg aria-hidden="true"><use href="#expand"/></svg> 放大查看</span>
+        </a>
+        <figcaption><span>实测画面 · 开局显示 <strong>0 / 35</strong></span><a href="evidence/shell/desktop-1440.png" data-view="workspace" title="新对话的输入框位置">查看空白会话</a></figcaption>
+      </figure>
+    </section>
+    <section id="chat" aria-labelledby="chat-title">
+      <div class="heading">
+        <h2 id="chat-title"><span>01</span>果冻消消乐的三轮对话与撤销</h2>
+        <a href="evidence/agent/three-turns.json" target="_blank" rel="noopener">完整对话与代码差异 <small>JSON</small></a>
+      </div>
+      <div class="chat-grid">
+        <ol class="timeline">
+          <li>
+            <h3><a href="evidence/agent/turn-0.png" data-view="chat" title="第一轮 · 只读问答">只读问答</a></h3>
+            <p>“读取当前项目，告诉我通关目标和步数上限，并指出定义它们的文件，先不要修改”</p>
+            <p>从 <code>JellyBoard.ts</code> 读到 28 颗、12 步，未改源码。换到<a href="evidence/agent/variant.png" data-view="chat" title="另一工程 · 同一个问题">另一工程</a>读到 43 颗、21 步。</p>
+          </li>
+          <li>
+            <h3><a href="evidence/agent/played-15.png" data-view="chat" title="第二轮 · 修改目标和步数">改为 35 颗、15 步</a><code>4ea853679105</code></h3>
+            <p>发送上面的改动要求。首次消除 4 颗，剩 <strong>14 步</strong>。</p>
+          </li>
+          <li>
+            <h3><a href="evidence/agent/played-18.png" data-view="chat" title="第三轮 · 只修改步数">“只把刚才的步数改成 18”</a><code>a91cf222aa33</code></h3>
+            <p>在同一会话继续。目标仍是 35 颗，首次消除后剩 <strong>17 步</strong>。</p>
+          </li>
+          <li>
+            <svg aria-hidden="true"><use href="#undo"/></svg>
+            <h3><a href="evidence/agent/restored.png" data-view="chat" title="网页撤销 · 回到第二轮的预览">撤销第三轮修改</a><code>4ea853679105</code></h3>
+            <p>从消息上撤销，源码和预览都回到第二轮。<a href="evidence/agent/restart.json" target="_blank" rel="noopener">重启后</a>仍是这一版。</p>
+          </li>
+        </ol>
+        <div class="screens jelly">
+          <a href="evidence/agent/35-15-after.png" data-view="jelly" title="15 步版 · 首次消除后">
+            <img src="evidence/agent/35-15-after.png" alt="目标 35 颗，已消 4 颗，剩余 14 步" width="265" height="518">15 步版<strong>剩 14 步</strong>
+          </a>
+          <a href="evidence/agent/35-18-after.png" data-view="jelly" title="18 步版 · 首次消除后">
+            <img src="evidence/agent/35-18-after.png" alt="目标 35 颗，已消 4 颗，剩余 17 步" width="265" height="518">18 步版<strong>剩 17 步</strong>
+          </a>
+          <a href="evidence/agent/restored-after.png" data-view="jelly" title="撤销后 · 首次消除后">
+            <img src="evidence/agent/restored-after.png" alt="撤销后目标 35 颗，已消 4 颗，剩余 14 步" width="265" height="518">撤销后<strong>剩 14 步</strong>
+          </a>
+        </div>
+      </div>
+      <div class="media">
+        <a href="evidence/agent/playtest.mp4" data-view="short" title="改动后试玩 · 目标 35 颗，未通关">
+          <svg aria-hidden="true"><use href="#play"/></svg><span><strong>改动后试玩</strong>目标 35 颗 · 执行 9 步计划，未通关</span>
+        </a>
+        <a href="evidence/playtest/jelly-ending.mp4" data-view="ending" title="独立通关录像 · 原始 28 颗示例">
+          <svg aria-hidden="true"><use href="#play"/></svg><span><strong>完整通关录像</strong>原始 28 颗示例 · 含结算和重试</span>
+        </a>
+        <a href="evidence/agent-design/orbitcue-5371d55eab.wav" data-view="sound" title="首次触控提示音 · 独立素材测试">
+          <img src="evidence/agent-design/mintplanet-d06967c327.png" width="45" height="45" alt="薄荷行星徽章"><span><strong>试听奖励音效</strong>独立素材测试 · 首击播放一次</span>
+        </a>
+      </div>
+    </section>
+    <section id="moon" aria-labelledby="moon-title">
+      <div class="heading">
+        <h2 id="moon-title"><span>02</span>从空白工程创作《月港点灯》</h2>
+        <a href="evidence/moon/create.json" target="_blank" rel="noopener">创作对话与补丁 <small>JSON</small></a>
+      </div>
+      <div class="moon-grid">
+        <div class="story">
+          <p>从<a data-view="creation" href="evidence/moon/new-project.png" title="月港点灯 · 新建空白项目">空白项目</a>开始，让 Agent 创作一款原创竖屏游戏。首版进度接口不完整，<a data-view="creation" href="evidence/moon/fixed.png" title="月港点灯 · 修正 SDK 进度接口">确认修正后</a>生成第二版 <code>885a5009b03d</code>。</p>
+          <p>点“开始航行”，先故意点右塔触发失败。<a data-view="retry" href="evidence/moon/fast/04-retry.png" title="失败后重试 · 回到左塔">再试一次</a>，从左塔开始交替点亮六次。通关后重试，<a data-view="retry" href="evidence/moon/fast/07-again.png" title="胜利后重试 · 进度归零">进度归零</a>。</p>
+          <p class="note">两次结算都点击了“下载”。本机宿主拦截安装请求，没有跳转商店。</p>
+          <div class="links">
+            <a href="evidence/moon/play-fast.json" target="_blank" rel="noopener">快速点击记录</a>
+            <a href="evidence/moon/play-slow.json" target="_blank" rel="noopener">慢速点击记录</a>
+          </div>
+        </div>
+        <div class="screens harbor">
+          <a data-view="moon" href="evidence/moon/fast/01-home.png" title="开始航行"><img loading="lazy" src="evidence/moon/fast/01-home.png" alt="夜港、灯塔和开始航行按钮" width="290" height="565">开始航行</a>
+          <a data-view="moon" href="evidence/moon/fast/03-lose.png" title="点错右塔 · 航行失败"><img loading="lazy" src="evidence/moon/fast/03-lose.png" alt="航行失败，完成 0 / 6，可重试或下载" width="290" height="565">点错失败</a>
+          <a data-view="moon" href="evidence/moon/fast/05-progress.png" title="重试后 · 进度 3 / 6"><img loading="lazy" src="evidence/moon/fast/05-progress.png" alt="前三盏灯已经点亮，右塔发光" width="290" height="565">重试后 3 / 6</a>
+          <a data-view="moon" href="evidence/moon/fast/06-win.png" title="六盏灯点亮 · 航行胜利"><img loading="lazy" src="evidence/moon/fast/06-win.png" alt="航行胜利，六盏灯全亮，可重试或下载" width="290" height="565">点亮六盏获胜</a>
+        </div>
+      </div>
+    </section>
+    <section id="delivery" aria-labelledby="delivery-title">
+      <div class="heading">
+        <h2 id="delivery-title"><span>03</span>月港点灯的 14 渠道交付</h2>
+        <a href="evidence/moon-delivery/results.json" target="_blank" rel="noopener">逐包散列与事件 <small>JSON</small></a>
+      </div>
+      <div class="delivery-grid">
+        <div>
+          <div class="downloads">
+            <a class="button primary" href="../release/MoonHarbor-14-channels.zip" download><svg aria-hidden="true"><use href="#download"/></svg>下载 14 渠道原件</a>
+            <a class="button" href="../release/MoonHarbor-Cocos-source.zip" download><svg aria-hidden="true"><use href="#download"/></svg>Cocos 源码</a>
+          </div>
+          <p>解压总包，从 <code>FULL/</code> 取出对应渠道的独立文件。编辑游戏时请导入源码 ZIP。</p>
+          <dl class="formats">
+            <dt>HTML × 4</dt><dd>AppLovin、ironSource、Unity Ads、Moloco</dd>
+            <dt>ZIP × 10</dt><dd>Google、TikTok、Facebook、Liftoff、BIGO、Snapchat、InMobi、Adikteev、Remerge、Mintegral</dd>
+          </dl>
+          <div class="links">
+            <a data-view="export" href="evidence/moon-delivery/channels.png" title="批量导出 · 选择渠道">选择渠道</a>
+            <a data-view="export" href="evidence/moon-delivery/options.png" title="批量导出 · 参数设置">参数设置</a>
+            <a data-view="export" href="evidence/moon-delivery/delivery.png" title="交付 · 下载全部">批量下载</a>
+            <a data-view="export" href="evidence/moon-delivery/import.png" title="新项目 · 导入源码 ZIP">导入源码</a>
+          </div>
+        </div>
+        <dl class="checks">
+          <dt>源码埋点</dt><dd>共享源码的 12 个脚本中检出 6 个必需调用。</dd>
+          <dt>成品注入</dt><dd>14 份文件逐一核对了格式和渠道适配。</dd>
+          <dt>本机运行</dt><dd>每包各玩两局，共 168 次点击、28 次 SDK 安装请求。仅 AppLovin、InMobi、Mintegral 观察到渠道追踪消息。</dd>
+          <dt>平台入库</dt><dd><strong>已验证 0 / 14</strong>。未向平台提交。需更换示例商店地址，重新导出，并用获授权的渠道测试账号核对跳转、入库回执和审核。</dd>
+        </dl>
+      </div>
+    </section>
+    <section id="index" aria-labelledby="index-title">
+      <div class="heading">
+        <h2 id="index-title"><span>04</span>证据目录</h2>
+        <a href="evidence/reference/inventory.json" target="_blank" rel="noopener">原始资料索引 <small>JSON</small></a>
+      </div>
+      <div class="index-grid">
+        <div class="comparison">
+          <a href="界面对照.html" target="_blank" rel="noopener">
+            <img loading="lazy" src="evidence/reference/gallery.png" alt="原站和本机的同尺寸并排对照" width="1680" height="980">
+            打开 34 组界面对照 <svg aria-hidden="true"><use href="#external"/></svg>
+          </a>
+          <p class="note">支持并排查看和拖动叠图。原站敏感内容已遮盖。组数只表示收集到的画面，缺少同状态原图的页面仍待核验。</p>
+          <div class="links">
+            <a href="evidence/reference/mask.json" target="_blank" rel="noopener">遮盖区域</a>
+            <a href="evidence/reference/metrics.json" target="_blank" rel="noopener">像素差异</a>
+            <a href="evidence/shell/results.json" target="_blank" rel="noopener">窗口与操作</a>
+          </div>
+        </div>
+        <div class="index-list" aria-label="按专题查看证据">
+          <div>
+            <h3>对话与权限</h3>
+            <div class="links">
+              <a data-view="approval" href="evidence/agent-assets/approval.png" title="图片与音频提案 · 用户审批">审批</a>
+              <a data-view="approval" href="evidence/agent-assets/stopped.png" title="停止后的对话">停止</a>
+              <a data-view="approval" href="evidence/agent-assets/retry.png" title="重试后再次请求批准">重试</a>
+              <a href="evidence/chat/reconnect.json" target="_blank" rel="noopener">断线恢复</a>
+              <a href="evidence/chat/summary.json" target="_blank" rel="noopener">压缩摘要</a>
+              <a href="evidence/mcp/live.json" target="_blank" rel="noopener">MCP 读取</a>
+            </div>
+          </div>
+          <div>
+            <h3>工程与构建</h3>
+            <div class="links">
+              <a href="evidence/editor/summary.json" target="_blank" rel="noopener">编辑器</a>
+              <a href="evidence/workfiles/recovery.json" target="_blank" rel="noopener">Git 恢复</a>
+              <a data-view="repair" href="evidence/repair/failed-preview.png" title="编译失败，继续显示旧预览">编译失败</a>
+              <a data-view="repair" href="evidence/repair/repaired.png" title="真实模型读取日志并修复">修复后</a>
+              <a href="evidence/repair/result.json" target="_blank" rel="noopener">修复日志</a>
+            </div>
+          </div>
+          <div>
+            <h3>创作与素材</h3>
+            <div class="links">
+              <a href="evidence/skills/workflows.json" target="_blank" rel="noopener">技能</a>
+              <a href="evidence/media/summary.json" target="_blank" rel="noopener">素材库</a>
+              <a data-view="assets" href="evidence/agent-design/reward-before.png" title="徽章已加入游戏 · 点击前">首击前</a>
+              <a data-view="assets" href="evidence/agent-design/reward-after.png" title="点击后 · 播放一次提示音">首击后</a>
+              <a href="evidence/agent-design/report.json" target="_blank" rel="noopener">图标与音效接入</a>
+            </div>
+          </div>
+          <div>
+            <h3>场景与作品</h3>
+            <div class="links">
+              <a data-view="edit" href="evidence/params/params-ready.png" title="调整参数">调参</a>
+              <a data-view="edit" href="evidence/params/levels-ready.png" title="关卡与场景">关卡</a>
+              <a data-view="edit" href="evidence/params/model.png" title="模型预览">模型</a>
+              <a href="evidence/pages/result.json" target="_blank" rel="noopener">外围页面</a>
+              <a href="evidence/works/versions-report.json" target="_blank" rel="noopener">版本</a>
+              <a href="evidence/shares/browser-report.json" target="_blank" rel="noopener">本机分享</a>
+            </div>
+          </div>
+          <div>
+            <h3>试玩与打包</h3>
+            <div class="links">
+              <a href="evidence/agent/report.json" target="_blank" rel="noopener">短计划</a>
+              <a href="evidence/playtest/test-results.json" target="_blank" rel="noopener">通关录像记录</a>
+              <a href="evidence/delivery/results.json" target="_blank" rel="noopener">导出组合</a>
+              <a href="../release/JellyPop-Cocos-source.zip" download>果冻源码</a>
+              <a href="../release/JellyPop-6-channels.zip" download>六渠道包</a>
+            </div>
+          </div>
+          <div>
+            <h3>安装与恢复</h3>
+            <div class="links">
+              <a href="evidence/core/install-source.json" target="_blank" rel="noopener">源码版</a>
+              <a href="evidence/core/install-win.json" target="_blank" rel="noopener">附依赖版</a>
+              <a href="evidence/core/recovery.json" target="_blank" rel="noopener">恢复副本</a>
+              <a href="evidence/core/classic.json" target="_blank" rel="noopener">经典版</a>
+              <a href="evidence/core/tests.tap" target="_blank" rel="noopener">回归日志</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="links">
+        <strong>原文 <small>MD</small></strong>
+        <a href="../README.md" target="_blank" rel="noopener">使用说明</a>
+        <a href="测试报告.md" target="_blank" rel="noopener">测试报告</a>
+        <a href="功能对照表.md" target="_blank" rel="noopener">功能对照表</a>
+        <a href="后端替代与差异.md" target="_blank" rel="noopener">后端替代与差异</a>
+        <a href="moon-delivery.md" target="_blank" rel="noopener">渠道复测</a>
+      </div>
+      <a href="#start">回到顶部 ↑</a>
+    </div>
+  </footer>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="toolbar">
+      <strong id="viewer-title" aria-live="polite"></strong>
+      <button type="button" id="close-viewer" aria-label="关闭" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <div id="stage"></div>
+    <div class="toolbar">
+      <a id="open-original" target="_blank" rel="noopener">打开原文件 <svg aria-hidden="true"><use href="#external"/></svg></a>
+      <div id="pager">
+        <button type="button" id="previous" aria-label="上一张"><svg aria-hidden="true"><use href="#prev"/></svg></button>
+        <span id="position"></span>
+        <button type="button" id="following" aria-label="下一张"><svg aria-hidden="true"><use href="#next"/></svg></button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

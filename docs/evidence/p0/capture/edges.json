@@ -1,0 +1,9 @@
+{
+  "staticWarnings": [
+    "页面脚本报告运行错误，请结合画面和交互事件核对。",
+    "各帧画面相同，无法确认操作是否改变了画面。"
+  ],
+  "hardLinkRejected": true,
+  "cancelledInMs": 1477,
+  "blankRejected": true
+}

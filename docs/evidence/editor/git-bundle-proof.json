@@ -1,0 +1,12 @@
+{
+  "bytes": 1026159,
+  "format": "# v2 git bundle",
+  "verified": true,
+  "branches": 4,
+  "allBranchTipsMatch": true,
+  "checkoutVerified": true,
+  "restoredCommit": "6ec297a3af39f82da0bbda70e0e05fc78ff9e010",
+  "unchangedWorkingCopy": true,
+  "uncommittedExcluded": true,
+  "transport": "offline file"
+}

@@ -1,0 +1,158 @@
+{
+  "width": 390,
+  "height": 844,
+  "dpr": 1,
+  "steps": [
+    {
+      "action": "assert",
+      "event": "playcraftInit",
+      "ms": 1800
+    },
+    {
+      "action": "tap",
+      "x": 0.1395833333333333,
+      "y": 0.36145675355450235,
+      "ms": 50
+    },
+    {
+      "action": "wait",
+      "ms": 760
+    },
+    {
+      "action": "assert",
+      "event": "onPlaycraftChallengeStart",
+      "ms": 1800
+    },
+    {
+      "action": "tap",
+      "x": 0.4279166666666666,
+      "y": 0.36145675355450235,
+      "ms": 50
+    },
+    {
+      "action": "wait",
+      "ms": 760
+    },
+    {
+      "action": "tap",
+      "x": 0.5720833333333333,
+      "y": 0.36145675355450235,
+      "ms": 50
+    },
+    {
+      "action": "wait",
+      "ms": 760
+    },
+    {
+      "action": "tap",
+      "x": 0.7162499999999999,
+      "y": 0.4280740521327014,
+      "ms": 50
+    },
+    {
+      "action": "wait",
+      "ms": 760
+    },
+    {
+      "action": "tap",
+      "x": 0.1395833333333333,
+      "y": 0.4946913507109005,
+      "ms": 50
+    },
+    {
+      "action": "wait",
+      "ms": 760
+    },
+    {
+      "action": "tap",
+      "x": 0.8604166666666667,
+      "y": 0.4946913507109005,
+      "ms": 50
+    },
+    {
+      "action": "wait",
+      "ms": 760
+    },
+    {
+      "action": "tap",
+      "x": 0.4279166666666666,
+      "y": 0.6279259478672986,
+      "ms": 50
+    },
+    {
+      "action": "wait",
+      "ms": 760
+    },
+    {
+      "action": "tap",
+      "x": 0.8604166666666667,
+      "y": 0.6279259478672986,
+      "ms": 50
+    },
+    {
+      "action": "wait",
+      "ms": 760
+    },
+    {
+      "action": "tap",
+      "x": 0.1395833333333333,
+      "y": 0.6279259478672986,
+      "ms": 50
+    },
+    {
+      "action": "wait",
+      "ms": 760
+    },
+    {
+      "action": "assert",
+      "event": "onPlaycraftChallengeSuccess",
+      "ms": 1800
+    },
+    {
+      "action": "assert",
+      "event": "onPlaycraftChallengeFinish",
+      "ms": 1800
+    },
+    {
+      "action": "snapshot"
+    },
+    {
+      "action": "tap",
+      "x": 0.5,
+      "y": 0.5673874407582938,
+      "ms": 50
+    },
+    {
+      "action": "wait",
+      "ms": 330
+    },
+    {
+      "action": "assert",
+      "event": "onPlaycraftInstall",
+      "ms": 1800
+    },
+    {
+      "action": "assert",
+      "event": "install",
+      "ms": 1800
+    },
+    {
+      "action": "tap",
+      "x": 0.5,
+      "y": 0.6411927330173776,
+      "ms": 50
+    },
+    {
+      "action": "wait",
+      "ms": 600
+    },
+    {
+      "action": "assert",
+      "event": "onPlaycraftRetry",
+      "ms": 1800
+    },
+    {
+      "action": "snapshot"
+    }
+  ]
+}

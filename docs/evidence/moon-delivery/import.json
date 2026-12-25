@@ -1,0 +1,22 @@
+{
+  "sourceArchive": "f49d3e5e96f2ae2f828f357c47044c7303afa2abf096e88259ab2698cc5a9248",
+  "imported": [
+    "assets/resources/audio.meta",
+    "assets/resources/textures.meta",
+    "assets/scripts/core/GameEvents.ts",
+    "assets/scripts/data/levels.generated.ts",
+    "assets/scripts/game/GameRoot.ts",
+    "assets/scripts/game/MoonHarbor.ts",
+    "assets/scripts/ui/LoadingOverlay.ts",
+    "src/theme/default/theme.data.json5",
+    "src/theme/default/theme.i18n.runtime.json5",
+    "src/theme/i18n.platform.json5",
+    "src/theme/i18n.runtime.json5",
+    "src/theme/theme.schema.json5"
+  ],
+  "skipped": 63,
+  "identicalFiles": 74,
+  "gameCodeVerified": true,
+  "automaticBuilds": 0,
+  "errors": []
+}

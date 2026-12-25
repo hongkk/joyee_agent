@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-23T19:04:33.853Z",
+  "browser": "159.0.8154.59",
+  "checks": [
+    {
+      "name": "tasks-empty",
+      "width": 545,
+      "height": 916,
+      "scroll": 545
+    },
+    {
+      "name": "tasks",
+      "width": 545,
+      "height": 916,
+      "scroll": 545
+    },
+    {
+      "name": "terminal",
+      "width": 545,
+      "height": 916,
+      "scroll": 545
+    },
+    {
+      "name": "desktop",
+      "width": 545,
+      "height": 916,
+      "scroll": 545
+    },
+    {
+      "name": "desktop-mobile",
+      "width": 390,
+      "height": 760,
+      "scroll": 390
+    },
+    {
+      "name": "tasks-mobile",
+      "width": 390,
+      "height": 760,
+      "scroll": 390
+    },
+    {
+      "name": "terminal-mobile",
+      "width": 390,
+      "height": 760,
+      "scroll": 390
+    },
+    {
+      "name": "preview",
+      "width": 545,
+      "height": 916,
+      "scroll": 545
+    }
+  ],
+  "errors": [],
+  "preview": {
+    "projectId": "7d1afcf71362",
+    "jobId": "8ccbd0080b94",
+    "sourceHash": "a96dfee33bd1f2555b88c0c4776150fb97fdfa3ef1282e21d104a12c5304c3b1",
+    "assetHash": "a073d0844f32bdda9dbe8cd6c5c048d06e65697b517334e846b7c16facd4481a",
+    "events": [
+      {
+        "event": "LOADING",
+        "channel": "AppLovin"
+      },
+      {
+        "event": "LOADED",
+        "channel": "AppLovin"
+      },
+      {
+        "event": "DISPLAYED",
+        "channel": "AppLovin"
+      },
+      {
+        "event": "CHALLENGE_STARTED",
+        "channel": "AppLovin"
+      }
+    ],
+    "stalePreviewHidden": true,
+    "changedAssetHidden": true
+  },
+  "visual": {
+    "status": "measured",
+    "viewport": {
+      "width": 2552,
+      "height": 1274
+    },
+    "clip": {
+      "x": 1580,
+      "y": 52,
+      "width": 960,
+      "height": 1203
+    },
+    "anchors": {
+      ".rt-head": [
+        0,
+        0,
+        960,
+        109
+      ],
+      ".rt-filters button": [
+        16,
+        64,
+        66,
+        32
+      ],
+      ".rt-empty>svg": [
+        468,
+        173,
+        24,
+        24
+      ],
+      ".rt-empty .rt-line": [
+        380,
+        267,
+        200,
+        32
+      ]
+    },
+    "geometry": {
+      ".rt-head": [
+        0,
+        0,
+        960,
+        109
+      ],
+      ".rt-filters button": [
+        16,
+        64,
+        66,
+        32
+      ],
+      ".rt-empty>svg": [
+        468,
+        173,
+        24,
+        24
+      ],
+      ".rt-empty h3": [
+        438,
+        205,
+        84,
+        22
+      ],
+      ".rt-empty .rt-line": [
+        380,
+        267,
+        200,
+        32
+      ]
+    },
+    "dims": [
+      [
+        980,
+        1274
+      ],
+      [
+        960,
+        1203
+      ]
+    ],
+    "panel": {
+      "x": 0,
+      "y": 0,
+      "width": 960,
+      "height": 1203,
+      "pixels": 1154880,
+      "pixelsAnyChannelOver16": 17000,
+      "meanAbsoluteRgbDelta": 1.778
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "width": 430,
+      "height": 115,
+      "pixels": 49450,
+      "pixelsAnyChannelOver16": 5233,
+      "meanAbsoluteRgbDelta": 9.06
+    },
+    "empty": {
+      "x": 270,
+      "y": 150,
+      "width": 420,
+      "height": 170,
+      "pixels": 71400,
+      "pixelsAnyChannelOver16": 5090,
+      "meanAbsoluteRgbDelta": 5.453
+    }
+  },
+  "fixture": "服务仅监听本机，使用真实临时模板。对话待确认和素材失败为受控测试输入。"
+}

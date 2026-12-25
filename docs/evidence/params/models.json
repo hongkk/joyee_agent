@@ -1,0 +1,42 @@
+{
+  "checks": [
+    "Basis UASTC 压缩 KTX2 在本机工作线程转码，画面中心为红色",
+    "Draco 压缩网格用本机解码器加载，渲染 1 个三角形",
+    "meshopt 缓冲区保留压缩并在网页解码",
+    "外部 KTX2 纹理打包并绑定材质，实测三角形中心为绿色",
+    "播放位移动画、停止、旋转节点、保存版本、恢复角度与导出 PNG",
+    "双骨骼蒙皮动画的上下区域差异、进度定位、骨骼显示与版本回读",
+    "本机工作室生成 GLB、素材库重选、建检查点并导入项目和重新加载"
+  ],
+  "workers": 3,
+  "decoders": [
+    "draco_wasm_wrapper.js",
+    "draco_decoder.wasm",
+    "ktx-parse.module.js",
+    "zstddec.module.js",
+    "basis_transcoder.wasm",
+    "draco_wasm_wrapper.js",
+    "draco_decoder.wasm",
+    "meshopt_decoder.module.js"
+  ],
+  "external": [],
+  "errors": [],
+  "uastcCenter": [
+    233,
+    26,
+    43,
+    255
+  ],
+  "center": [
+    109,
+    208,
+    170,
+    255
+  ],
+  "skinned": {
+    "width": 468,
+    "height": 398,
+    "upperChanged": 10308,
+    "lowerChanged": 0
+  }
+}

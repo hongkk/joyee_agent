@@ -1,0 +1,77 @@
+{
+  "width": 240,
+  "height": 360,
+  "frames": [
+    {
+      "atMs": 0,
+      "actualAtMs": 0,
+      "uniform": false,
+      "file": "touch-0.png",
+      "bytes": 1531,
+      "sha256": "748910de4fae64570e050a11e4a3e3a93c590417043072ed49ee5bb61b8b7810"
+    },
+    {
+      "atMs": 630,
+      "actualAtMs": 634,
+      "uniform": false,
+      "file": "touch-1.png",
+      "bytes": 1532,
+      "sha256": "5639a3ecfb5e045adf91dd2ec4c1045bfb82cf746944df320efe1eeb5591a22b"
+    },
+    {
+      "atMs": 1790,
+      "actualAtMs": 1792,
+      "uniform": false,
+      "file": "touch-2.png",
+      "bytes": 1529,
+      "sha256": "a84d29fcb201f1340a312f6453372ef71ab9a6bc5a33a3c93a16fbbbe3418532"
+    }
+  ],
+  "actions": [
+    {
+      "type": "tap",
+      "x": 0.4,
+      "y": 0.4,
+      "atMs": 200,
+      "durationMs": 110
+    },
+    {
+      "type": "drag",
+      "x": 0.2,
+      "y": 0.5,
+      "toX": 0.9,
+      "toY": 0.5,
+      "atMs": 1050,
+      "durationMs": 420
+    }
+  ],
+  "events": [
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 215
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 340
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 340
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 1060
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 1486
+    }
+  ],
+  "warnings": [],
+  "pointerType": "touch"
+}

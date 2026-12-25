@@ -1,0 +1,26 @@
+/* Selected foreground and surface rules. PlayCraft 35fbf8a4069a7a06.css · workspace, dark workspace. Scope and muted token adapted. */
+.pc-workspace{--workspace-heading-height:2.5rem;
+--workspace-toolbar-height:2.75rem;
+--workspace-ambient-canvas:linear-gradient(180deg,color-mix(in srgb,var(--slate-muted)82%,var(--border)18%)0%,color-mix(in srgb,var(--slate-muted)68%,var(--background)32%)100%);
+--workspace-rail-surface:linear-gradient(180deg,color-mix(in srgb,var(--slate-muted)88%,var(--background)12%)0%,color-mix(in srgb,var(--slate-muted)78%,var(--background)22%)100%);
+--workspace-stage-surface:color-mix(in srgb,var(--background)62%,var(--slate-muted)38%);
+--workspace-stage-border:transparent;
+--workspace-specular:color-mix(in srgb,var(--foreground)4%,transparent);
+--workspace-stage-shadow:0 2px 6px -1px #120e1c0d,0 18px 42px -16px #120e1c17;
+--workspace-inspector-surface:linear-gradient(180deg,color-mix(in srgb,var(--slate-muted)88%,var(--background)12%)0%,color-mix(in srgb,var(--slate-muted)78%,var(--background)22%)100%);
+--workspace-inspector-chrome:color-mix(in srgb,var(--slate-muted)84%,var(--background)16%);
+height:100%;
+min-height:0;
+color:var(--foreground);
+background:var(--workspace-ambient-canvas);
+font-optical-sizing:auto;
+flex-direction:column;
+font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;
+display:flex;
+overflow:hidden;
+container-type:inline-size}
+.dark .pc-workspace{--workspace-ambient-canvas:radial-gradient(110% 85% at 6% 0%,color-mix(in srgb,var(--primary)5%,transparent)0%,transparent 58%),radial-gradient(95% 80% at 96% 100%,color-mix(in srgb,var(--color-neon-blue,#4d8aff)4%,transparent)0%,transparent 62%),linear-gradient(180deg,color-mix(in srgb,var(--sidebar)30%,var(--background))0%,color-mix(in srgb,var(--sidebar)14%,var(--background))100%);
+--workspace-rail-surface:radial-gradient(120% 65% at 0% 0%,color-mix(in srgb,var(--primary)4.5%,transparent)0%,transparent 68%),linear-gradient(180deg,color-mix(in srgb,var(--card)52%,var(--sidebar)48%)0%,color-mix(in srgb,var(--card)64%,var(--sidebar)36%)100%);
+--workspace-stage-surface:radial-gradient(90% 55% at 45% 0%,color-mix(in srgb,var(--primary)2%,transparent)0%,transparent 70%),color-mix(in srgb,var(--card)96%,var(--background));
+--workspace-inspector-surface:radial-gradient(120% 70% at 100% 0%,color-mix(in srgb,var(--primary)4.5%,transparent)0%,transparent 65%),linear-gradient(180deg,color-mix(in srgb,var(--card)62%,var(--slate-muted)38%)0%,color-mix(in srgb,var(--card)74%,var(--slate-muted)26%)100%);
+--workspace-inspector-chrome:color-mix(in srgb,var(--card)64%,transparent)}

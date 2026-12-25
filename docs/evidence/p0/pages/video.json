@@ -1,0 +1,170 @@
+{
+  "jobId": "80d015db72e3",
+  "bytes": 77181,
+  "durations": [
+    {
+      "kind": "work",
+      "duration": 5
+    },
+    {
+      "kind": "record",
+      "duration": 5
+    },
+    {
+      "kind": "media",
+      "duration": 5
+    }
+  ],
+  "image": {
+    "width": 360,
+    "height": 640
+  },
+  "errors": [],
+  "references": [
+    {
+      "action": "create",
+      "id": "44ca1c3a5b49",
+      "kind": "video",
+      "filename": "reference-work-d2f28744dbd63.mp4",
+      "bytes": 77181,
+      "sha256": "d2f28744dbd639a2cb69b0b36aa38b088afcaacb552fc231cf15fe776a78c6ef",
+      "mime": "video/mp4",
+      "frames": 6,
+      "exact": true,
+      "size": {
+        "width": 360,
+        "height": 640
+      },
+      "positions": [
+        0,
+        500,
+        750,
+        2500,
+        3750,
+        5000
+      ],
+      "duration": 5000,
+      "warningCount": 1,
+      "source": "work"
+    },
+    {
+      "action": "create",
+      "id": "949e63640cb1",
+      "kind": "video",
+      "filename": "reference-record-99afd4debab.mp4",
+      "bytes": 77181,
+      "sha256": "d2f28744dbd639a2cb69b0b36aa38b088afcaacb552fc231cf15fe776a78c6ef",
+      "mime": "video/mp4",
+      "frames": 6,
+      "exact": true,
+      "size": {
+        "width": 360,
+        "height": 640
+      },
+      "positions": [
+        0,
+        500,
+        750,
+        2500,
+        3750,
+        5000
+      ],
+      "duration": 5000,
+      "warningCount": 1,
+      "source": "record"
+    },
+    {
+      "action": "analyze",
+      "id": "fd6b3aaa9948",
+      "kind": "video",
+      "filename": "reference-media-c267e8fc05e1.mp4",
+      "bytes": 77181,
+      "sha256": "d2f28744dbd639a2cb69b0b36aa38b088afcaacb552fc231cf15fe776a78c6ef",
+      "mime": "video/mp4",
+      "frames": 6,
+      "exact": true,
+      "size": {
+        "width": 360,
+        "height": 640
+      },
+      "positions": [
+        0,
+        500,
+        750,
+        2500,
+        3750,
+        5000
+      ],
+      "duration": 5000,
+      "warningCount": 1,
+      "source": "media"
+    }
+  ],
+  "fallback": {
+    "id": "fca33a4fcd20",
+    "kind": "image",
+    "filename": "reference-1200.jpg",
+    "bytes": 73643,
+    "sha256": "09cd3b493023a2c608383f4f109baa0887080b6e148787f6ce15d23f1c51d0d2",
+    "mime": "image/jpeg",
+    "frames": 1,
+    "exact": true,
+    "size": {
+      "width": 360,
+      "height": 640
+    },
+    "positions": [
+      0
+    ],
+    "duration": 0,
+    "warningCount": 0
+  },
+  "chunks": {
+    "fixture": "测试录屏追加标准 free 占位块",
+    "padding": 9360003,
+    "received": [
+      8388608,
+      9437184
+    ],
+    "reference": {
+      "id": "a6e3152eebc0",
+      "kind": "video",
+      "filename": "reference-work-5c515896b38f6.mp4",
+      "bytes": 9437184,
+      "sha256": "5c515896b38f6fbd8daf3b3a74a01b55a9c278084458397a26a22e5e10787aa7",
+      "mime": "video/mp4",
+      "frames": 6,
+      "exact": true,
+      "size": {
+        "width": 360,
+        "height": 640
+      },
+      "positions": [
+        0,
+        500,
+        750,
+        2500,
+        3750,
+        5000
+      ],
+      "duration": 5000,
+      "warningCount": 1
+    }
+  },
+  "cases": [
+    "相同路径与大小的工程视频被替换时停止导入",
+    "work 原件与存档逐字节一致，时间轴、暂停位置、参考卡片正确",
+    "record 原件与存档逐字节一致，时间轴、暂停位置、参考卡片正确",
+    "media 原件与存档逐字节一致，时间轴、暂停位置、参考卡片正确",
+    "模拟视频解析中原件被替换，禁止回退成先前缓存的旧截图",
+    "模拟 MP4 解析失败，真实回退到暂停时的 1200 毫秒 JPEG",
+    "9 MiB 传输到第 1 片时显示进度，取消第 2 片后清除未完成存档",
+    "取消后重试，2 片合并保存并得到完整时间轴，存档与测试文件逐字节相同"
+  ],
+  "blocked": [],
+  "injected": [
+    "模拟 MP4 解析失败",
+    "模拟 MP4 解析中工程文件被替换",
+    "暂缓第 2 个分片直至用户取消"
+  ]
+}

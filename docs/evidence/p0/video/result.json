@@ -1,0 +1,1029 @@
+{
+  "source": "account",
+  "kind": "video",
+  "checks": [
+    {
+      "label": "独立工作区打开",
+      "data": {
+        "id": "43c6b620f9bc",
+        "kind": "starter"
+      }
+    },
+    {
+      "label": "上传解析与真实参考帧",
+      "data": [
+        {
+          "id": "f7dd1e5cb144",
+          "kind": "video",
+          "frames": 7,
+          "sections": 2
+        }
+      ]
+    },
+    {
+      "label": "刷新保留主参考与采样计划",
+      "data": "f7dd1e5cb144"
+    },
+    {
+      "label": "按素材编号发送",
+      "data": {
+        "id": "e6aa1b8278cd",
+        "mode": "auto"
+      }
+    },
+    {
+      "label": "真实构建与 Git 关联",
+      "data": {
+        "jobs": [
+          "796b7e85e0b5",
+          "7f66d6dc04b9"
+        ],
+        "git": "aad16f73a95119dd9820ba51cb835f8f1f1492f1",
+        "changes": [
+          "assets/scripts/game/GameRoot.ts"
+        ]
+      }
+    },
+    {
+      "label": "保存对比结果",
+      "data": [
+        {
+          "job": "796b7e85e0b5",
+          "score": 94.38,
+          "pairs": 7,
+          "motion": 95.99
+        },
+        {
+          "job": "7f66d6dc04b9",
+          "score": 95.17,
+          "pairs": 7,
+          "motion": 96.48
+        }
+      ]
+    },
+    {
+      "label": "独立试玩胜负、重试、下载事件",
+      "data": [
+        "CHALLENGE_STARTED",
+        "CHALLENGE_PASS_25",
+        "CHALLENGE_PASS_50",
+        "CHALLENGE_PASS_75",
+        "CHALLENGE_SOLVED",
+        "ENDCARD_SHOWN",
+        "CHALLENGE_RETRY",
+        "CHALLENGE_STARTED",
+        "CHALLENGE_FAILED",
+        "CTA_CLICKED",
+        "CHALLENGE_STARTED"
+      ]
+    },
+    {
+      "label": "页面无脚本报错"
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "calls": [],
+  "model": "gpt-6.3-astra",
+  "turnId": "e6aa1b8278cd",
+  "origin": "starter",
+  "mode": "auto",
+  "cliTurns": 2,
+  "status": "completed",
+  "answer": "上一版视觉评分为 **94.38**，主要差异集中在标题、提示语和按钮文字。本轮针对文字粗细、垂直位置及顶部英文间距进行微调，保留已匹配的信标布局、配色、触摸区域和 SDK 流程。提交重新编译，等待工作台对比。",
+  "tools": [
+    "read_file",
+    "read_file",
+    "read_file",
+    "search_files",
+    "read_file"
+  ],
+  "changes": [
+    "assets/scripts/game/GameRoot.ts"
+  ],
+  "references": [
+    {
+      "kind": "video",
+      "id": "cdb6c0bc37f0",
+      "name": "lantern.mp4",
+      "frames": 7
+    }
+  ],
+  "comparisons": [
+    {
+      "id": "10944cc6b4b5",
+      "createdAt": "2026-12-24T04:09:12.326Z",
+      "jobId": "796b7e85e0b5",
+      "referenceId": "cdb6c0bc37f0",
+      "score": 94.38,
+      "usable": true,
+      "summary": "有效对照 7/7，1750 ms 差异面积 2.66%，平均 RGB 差 1.84，结构分 94.04。上方中央差异最集中（9.71%），差异像素均色从参考 #81939b 变为作品 #758891。局部差异集中在横向 37.5%–50%、纵向 12.5%–25%，请核对文字、数字、图标及操作后的状态。850–1750 ms 参考变化 18.68%（下方中央），作品变化 18.4%（下方中央）。画面变化较接近。评分仅描述采样画面，不能验证玩法。",
+      "reviewReasons": [
+        "部分区域存在集中差异",
+        "动作前后的变化仍有差异",
+        "个别采样画面低于目标"
+      ],
+      "motion": {
+        "score": 95.99,
+        "summary": "850–1750 ms 参考变化 18.68%（下方中央），作品变化 18.4%（下方中央）。画面变化较接近。"
+      },
+      "warnings": [
+        "请复核 · 部分区域存在集中差异；动作前后的变化仍有差异；个别采样画面低于目标",
+        "已拦截页面打开链接或下载的请求。",
+        "部分帧出现明显局部差异，请放大核对文字、计数或结算状态。"
+      ],
+      "frames": [
+        {
+          "atMs": 0,
+          "playedAtMs": 0,
+          "actualAtMs": 0,
+          "url": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=actual-0.png"
+        },
+        {
+          "atMs": 850,
+          "playedAtMs": 850,
+          "actualAtMs": 863,
+          "url": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=actual-1.png"
+        },
+        {
+          "atMs": 1750,
+          "playedAtMs": 1750,
+          "actualAtMs": 1751,
+          "url": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=actual-2.png"
+        },
+        {
+          "atMs": 2650,
+          "playedAtMs": 2650,
+          "actualAtMs": 2653,
+          "url": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=actual-3.png"
+        },
+        {
+          "atMs": 3550,
+          "playedAtMs": 3550,
+          "actualAtMs": 3557,
+          "url": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=actual-4.png"
+        },
+        {
+          "atMs": 4450,
+          "playedAtMs": 4450,
+          "actualAtMs": 4461,
+          "url": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=actual-5.png"
+        },
+        {
+          "atMs": 5350,
+          "playedAtMs": 5350,
+          "actualAtMs": 5350,
+          "url": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=actual-6.png"
+        }
+      ],
+      "actions": [
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.76,
+          "atMs": 400,
+          "durationMs": 110
+        },
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.5,
+          "atMs": 1300,
+          "durationMs": 110
+        },
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.76,
+          "atMs": 2200,
+          "durationMs": 110
+        },
+        {
+          "type": "tap",
+          "x": 0.198,
+          "y": 0.5,
+          "atMs": 3100,
+          "durationMs": 110
+        },
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.875,
+          "atMs": 4000,
+          "durationMs": 110
+        },
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.76,
+          "atMs": 4900,
+          "durationMs": 110
+        }
+      ],
+      "events": [
+        {
+          "atMs": 0,
+          "name": "LOADING"
+        },
+        {
+          "atMs": 0,
+          "name": "playcraftInit"
+        },
+        {
+          "atMs": 0,
+          "name": "LOADED"
+        },
+        {
+          "atMs": 0,
+          "name": "DISPLAYED"
+        },
+        {
+          "atMs": 432,
+          "name": "pointerdown"
+        },
+        {
+          "atMs": 564,
+          "name": "pointerup"
+        },
+        {
+          "atMs": 564,
+          "name": "CHALLENGE_STARTED"
+        },
+        {
+          "atMs": 564,
+          "name": "click"
+        },
+        {
+          "atMs": 1311,
+          "name": "pointerdown"
+        },
+        {
+          "atMs": 1430,
+          "name": "pointerup"
+        },
+        {
+          "atMs": 1430,
+          "name": "CHALLENGE_PASS_25"
+        },
+        {
+          "atMs": 1430,
+          "name": "CHALLENGE_PASS_50"
+        },
+        {
+          "atMs": 1430,
+          "name": "CHALLENGE_PASS_75"
+        },
+        {
+          "atMs": 1430,
+          "name": "CHALLENGE_SOLVED"
+        },
+        {
+          "atMs": 1430,
+          "name": "playcraftFinish"
+        },
+        {
+          "atMs": 1430,
+          "name": "playcraftFinish"
+        },
+        {
+          "atMs": 1430,
+          "name": "ENDCARD_SHOWN"
+        },
+        {
+          "atMs": 1430,
+          "name": "click"
+        },
+        {
+          "atMs": 2210,
+          "name": "pointerdown"
+        },
+        {
+          "atMs": 2329,
+          "name": "pointerup"
+        },
+        {
+          "atMs": 2329,
+          "name": "CHALLENGE_RETRY"
+        },
+        {
+          "atMs": 2329,
+          "name": "CHALLENGE_STARTED"
+        },
+        {
+          "atMs": 2329,
+          "name": "click"
+        },
+        {
+          "atMs": 3127,
+          "name": "pointerdown"
+        },
+        {
+          "atMs": 3252,
+          "name": "pointerup"
+        },
+        {
+          "atMs": 3252,
+          "name": "playcraftFinish"
+        },
+        {
+          "atMs": 3252,
+          "name": "CHALLENGE_FAILED"
+        },
+        {
+          "atMs": 3252,
+          "name": "playcraftFinish"
+        },
+        {
+          "atMs": 3252,
+          "name": "click"
+        },
+        {
+          "atMs": 4028,
+          "name": "pointerdown"
+        },
+        {
+          "atMs": 4153,
+          "name": "pointerup"
+        },
+        {
+          "atMs": 4153,
+          "name": "CTA_CLICKED"
+        },
+        {
+          "atMs": 4153,
+          "name": "open"
+        },
+        {
+          "atMs": 4153,
+          "name": "click"
+        },
+        {
+          "atMs": 4926,
+          "name": "pointerdown"
+        },
+        {
+          "atMs": 5045,
+          "name": "pointerup"
+        },
+        {
+          "atMs": 5045,
+          "name": "CHALLENGE_STARTED"
+        },
+        {
+          "atMs": 5045,
+          "name": "click"
+        }
+      ],
+      "contactSheetUrl": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=sheet-0.png",
+      "contactSheetTimes": [
+        0,
+        850,
+        1750,
+        3550,
+        4450,
+        5350
+      ],
+      "pairs": [
+        {
+          "atMs": 0,
+          "score": 93.8,
+          "summary": "差异面积 2.43%，平均 RGB 差 1.54，结构分 94.17。上方中央差异最集中（10.74%），差异像素均色从参考 #7f9098 变为作品 #758790。局部差异集中在横向 37.5%–50%、纵向 12.5%–25%，请核对文字、数字、图标及操作后的状态。",
+          "local": true,
+          "focus": {
+            "xPct": 37.5,
+            "yPct": 12.5,
+            "sizePct": 12.5,
+            "changedPct": 21.81,
+            "meanAbsRGB": 11.91
+          },
+          "referenceUrl": "/api/projects/43c6b620f9bc/references/file?id=cdb6c0bc37f0&file=frame-0.png",
+          "actualUrl": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=actual-0.png",
+          "heatmapUrl": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=diff-0.png"
+        },
+        {
+          "atMs": 850,
+          "score": 94.4,
+          "summary": "差异面积 1.86%，平均 RGB 差 1.18，结构分 95.64。上方中央差异最集中（10.74%），差异像素均色从参考 #7f9098 变为作品 #758790。局部差异集中在横向 37.5%–50%、纵向 12.5%–25%，请核对文字、数字、图标及操作后的状态。",
+          "local": true,
+          "focus": {
+            "xPct": 37.5,
+            "yPct": 12.5,
+            "sizePct": 12.5,
+            "changedPct": 21.81,
+            "meanAbsRGB": 11.91
+          },
+          "referenceUrl": "/api/projects/43c6b620f9bc/references/file?id=cdb6c0bc37f0&file=frame-1.png",
+          "actualUrl": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=actual-1.png",
+          "heatmapUrl": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=diff-1.png"
+        },
+        {
+          "atMs": 1750,
+          "score": 92.97,
+          "summary": "差异面积 2.66%，平均 RGB 差 1.84，结构分 94.04。上方中央差异最集中（9.71%），差异像素均色从参考 #81939b 变为作品 #758891。局部差异集中在横向 37.5%–50%、纵向 12.5%–25%，请核对文字、数字、图标及操作后的状态。",
+          "local": true,
+          "focus": {
+            "xPct": 37.5,
+            "yPct": 12.5,
+            "sizePct": 12.5,
+            "changedPct": 24.86,
+            "meanAbsRGB": 14.88
+          },
+          "referenceUrl": "/api/projects/43c6b620f9bc/references/file?id=cdb6c0bc37f0&file=frame-2.png",
+          "actualUrl": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=actual-2.png",
+          "heatmapUrl": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=diff-2.png"
+        },
+        {
+          "atMs": 2650,
+          "score": 94.41,
+          "summary": "差异面积 1.85%，平均 RGB 差 1.18，结构分 95.65。上方中央差异最集中（10.66%），差异像素均色从参考 #7f9098 变为作品 #748790。局部差异集中在横向 37.5%–50%、纵向 12.5%–25%，请核对文字、数字、图标及操作后的状态。",
+          "local": true,
+          "focus": {
+            "xPct": 37.5,
+            "yPct": 12.5,
+            "sizePct": 12.5,
+            "changedPct": 21.81,
+            "meanAbsRGB": 11.85
+          },
+          "referenceUrl": "/api/projects/43c6b620f9bc/references/file?id=cdb6c0bc37f0&file=frame-3.png",
+          "actualUrl": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=actual-3.png",
+          "heatmapUrl": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=diff-3.png"
+        },
+        {
+          "atMs": 3550,
+          "score": 93.29,
+          "summary": "差异面积 2.76%，平均 RGB 差 1.91，结构分 93.46。上方中央差异最集中（10.15%），差异像素均色从参考 #7f9098 变为作品 #748790。局部差异集中在横向 37.5%–50%、纵向 12.5%–25%，请核对文字、数字、图标及操作后的状态。",
+          "local": true,
+          "focus": {
+            "xPct": 37.5,
+            "yPct": 12.5,
+            "sizePct": 12.5,
+            "changedPct": 21.11,
+            "meanAbsRGB": 13.94
+          },
+          "referenceUrl": "/api/projects/43c6b620f9bc/references/file?id=cdb6c0bc37f0&file=frame-4.png",
+          "actualUrl": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=actual-4.png",
+          "heatmapUrl": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=diff-4.png"
+        },
+        {
+          "atMs": 4450,
+          "score": 93.29,
+          "summary": "差异面积 2.76%，平均 RGB 差 1.91，结构分 93.46。上方中央差异最集中（10.15%），差异像素均色从参考 #7f9098 变为作品 #748790。局部差异集中在横向 37.5%–50%、纵向 12.5%–25%，请核对文字、数字、图标及操作后的状态。",
+          "local": true,
+          "focus": {
+            "xPct": 37.5,
+            "yPct": 12.5,
+            "sizePct": 12.5,
+            "changedPct": 21.11,
+            "meanAbsRGB": 13.94
+          },
+          "referenceUrl": "/api/projects/43c6b620f9bc/references/file?id=cdb6c0bc37f0&file=frame-5.png",
+          "actualUrl": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=actual-5.png",
+          "heatmapUrl": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=diff-5.png"
+        },
+        {
+          "atMs": 5350,
+          "score": 94.42,
+          "summary": "差异面积 1.85%，平均 RGB 差 1.17，结构分 95.65。上方中央差异最集中（10.66%），差异像素均色从参考 #7f9098 变为作品 #758790。局部差异集中在横向 37.5%–50%、纵向 12.5%–25%，请核对文字、数字、图标及操作后的状态。",
+          "local": true,
+          "focus": {
+            "xPct": 37.5,
+            "yPct": 12.5,
+            "sizePct": 12.5,
+            "changedPct": 21.67,
+            "meanAbsRGB": 11.87
+          },
+          "referenceUrl": "/api/projects/43c6b620f9bc/references/file?id=cdb6c0bc37f0&file=frame-6.png",
+          "actualUrl": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=actual-6.png",
+          "heatmapUrl": "/api/projects/43c6b620f9bc/references/file?id=10944cc6b4b5&file=diff-6.png"
+        }
+      ]
+    },
+    {
+      "id": "5aaefc676d17",
+      "createdAt": "2026-12-24T04:10:03.976Z",
+      "jobId": "7f66d6dc04b9",
+      "referenceId": "cdb6c0bc37f0",
+      "score": 95.17,
+      "usable": true,
+      "summary": "有效对照 7/7，1750 ms 差异面积 2.46%，平均 RGB 差 1.65，结构分 96.77。上方中央差异最集中（8.43%），差异像素均色从参考 #6f7d88 变为作品 #9cabae。局部差异集中在横向 37.5%–50%、纵向 12.5%–25%，请核对文字、数字、图标及操作后的状态。850–1750 ms 参考变化 18.68%（下方中央），作品变化 18.1%（下方中央）。画面变化较接近。评分仅描述采样画面，不能验证玩法。",
+      "reviewReasons": [
+        "部分区域存在集中差异",
+        "动作前后的变化仍有差异",
+        "个别采样画面低于目标"
+      ],
+      "motion": {
+        "score": 96.48,
+        "summary": "850–1750 ms 参考变化 18.68%（下方中央），作品变化 18.1%（下方中央）。画面变化较接近。"
+      },
+      "warnings": [
+        "请复核 · 部分区域存在集中差异；动作前后的变化仍有差异；个别采样画面低于目标",
+        "已拦截页面打开链接或下载的请求。",
+        "部分帧出现明显局部差异，请放大核对文字、计数或结算状态。"
+      ],
+      "frames": [
+        {
+          "atMs": 0,
+          "playedAtMs": 0,
+          "actualAtMs": 0,
+          "url": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=actual-0.png"
+        },
+        {
+          "atMs": 850,
+          "playedAtMs": 850,
+          "actualAtMs": 850,
+          "url": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=actual-1.png"
+        },
+        {
+          "atMs": 1750,
+          "playedAtMs": 1750,
+          "actualAtMs": 1753,
+          "url": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=actual-2.png"
+        },
+        {
+          "atMs": 2650,
+          "playedAtMs": 2650,
+          "actualAtMs": 2659,
+          "url": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=actual-3.png"
+        },
+        {
+          "atMs": 3550,
+          "playedAtMs": 3550,
+          "actualAtMs": 3562,
+          "url": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=actual-4.png"
+        },
+        {
+          "atMs": 4450,
+          "playedAtMs": 4450,
+          "actualAtMs": 4453,
+          "url": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=actual-5.png"
+        },
+        {
+          "atMs": 5350,
+          "playedAtMs": 5350,
+          "actualAtMs": 5352,
+          "url": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=actual-6.png"
+        }
+      ],
+      "actions": [
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.76,
+          "atMs": 400,
+          "durationMs": 110
+        },
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.5,
+          "atMs": 1300,
+          "durationMs": 110
+        },
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.76,
+          "atMs": 2200,
+          "durationMs": 110
+        },
+        {
+          "type": "tap",
+          "x": 0.198,
+          "y": 0.5,
+          "atMs": 3100,
+          "durationMs": 110
+        },
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.875,
+          "atMs": 4000,
+          "durationMs": 110
+        },
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.76,
+          "atMs": 4900,
+          "durationMs": 110
+        }
+      ],
+      "events": [
+        {
+          "atMs": 0,
+          "name": "LOADING"
+        },
+        {
+          "atMs": 0,
+          "name": "playcraftInit"
+        },
+        {
+          "atMs": 0,
+          "name": "LOADED"
+        },
+        {
+          "atMs": 0,
+          "name": "DISPLAYED"
+        },
+        {
+          "atMs": 424,
+          "name": "pointerdown"
+        },
+        {
+          "atMs": 546,
+          "name": "pointerup"
+        },
+        {
+          "atMs": 546,
+          "name": "CHALLENGE_STARTED"
+        },
+        {
+          "atMs": 546,
+          "name": "click"
+        },
+        {
+          "atMs": 1306,
+          "name": "pointerdown"
+        },
+        {
+          "atMs": 1430,
+          "name": "pointerup"
+        },
+        {
+          "atMs": 1430,
+          "name": "CHALLENGE_PASS_25"
+        },
+        {
+          "atMs": 1430,
+          "name": "CHALLENGE_PASS_50"
+        },
+        {
+          "atMs": 1430,
+          "name": "CHALLENGE_PASS_75"
+        },
+        {
+          "atMs": 1430,
+          "name": "CHALLENGE_SOLVED"
+        },
+        {
+          "atMs": 1430,
+          "name": "playcraftFinish"
+        },
+        {
+          "atMs": 1430,
+          "name": "playcraftFinish"
+        },
+        {
+          "atMs": 1430,
+          "name": "ENDCARD_SHOWN"
+        },
+        {
+          "atMs": 1430,
+          "name": "click"
+        },
+        {
+          "atMs": 2223,
+          "name": "pointerdown"
+        },
+        {
+          "atMs": 2349,
+          "name": "pointerup"
+        },
+        {
+          "atMs": 2349,
+          "name": "CHALLENGE_RETRY"
+        },
+        {
+          "atMs": 2349,
+          "name": "CHALLENGE_STARTED"
+        },
+        {
+          "atMs": 2349,
+          "name": "click"
+        },
+        {
+          "atMs": 3124,
+          "name": "pointerdown"
+        },
+        {
+          "atMs": 3243,
+          "name": "pointerup"
+        },
+        {
+          "atMs": 3243,
+          "name": "playcraftFinish"
+        },
+        {
+          "atMs": 3243,
+          "name": "CHALLENGE_FAILED"
+        },
+        {
+          "atMs": 3243,
+          "name": "playcraftFinish"
+        },
+        {
+          "atMs": 3243,
+          "name": "click"
+        },
+        {
+          "atMs": 4006,
+          "name": "pointerdown"
+        },
+        {
+          "atMs": 4127,
+          "name": "pointerup"
+        },
+        {
+          "atMs": 4127,
+          "name": "CTA_CLICKED"
+        },
+        {
+          "atMs": 4127,
+          "name": "open"
+        },
+        {
+          "atMs": 4127,
+          "name": "click"
+        },
+        {
+          "atMs": 4923,
+          "name": "pointerdown"
+        },
+        {
+          "atMs": 5045,
+          "name": "pointerup"
+        },
+        {
+          "atMs": 5045,
+          "name": "CHALLENGE_STARTED"
+        },
+        {
+          "atMs": 5045,
+          "name": "click"
+        }
+      ],
+      "contactSheetUrl": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=sheet-0.png",
+      "contactSheetTimes": [
+        0,
+        850,
+        1750,
+        3550,
+        4450,
+        5350
+      ],
+      "pairs": [
+        {
+          "atMs": 0,
+          "score": 94.45,
+          "summary": "差异面积 2.04%，平均 RGB 差 1.46，结构分 96.52。上方中央差异最集中（8.6%），差异像素均色从参考 #717f89 变为作品 #9faeb0。局部差异集中在横向 50%–62.5%、纵向 12.5%–25%，请核对文字、数字、图标及操作后的状态。",
+          "local": true,
+          "focus": {
+            "xPct": 50,
+            "yPct": 12.5,
+            "sizePct": 12.5,
+            "changedPct": 21.84,
+            "meanAbsRGB": 12.62
+          },
+          "referenceUrl": "/api/projects/43c6b620f9bc/references/file?id=cdb6c0bc37f0&file=frame-0.png",
+          "actualUrl": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=actual-0.png",
+          "heatmapUrl": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=diff-0.png"
+        },
+        {
+          "atMs": 850,
+          "score": 94.61,
+          "summary": "差异面积 1.66%，平均 RGB 差 1.22，结构分 96.58。上方中央差异最集中（8.6%），差异像素均色从参考 #717f89 变为作品 #a0aeb0。局部差异集中在横向 50%–62.5%、纵向 12.5%–25%，请核对文字、数字、图标及操作后的状态。",
+          "local": true,
+          "focus": {
+            "xPct": 50,
+            "yPct": 12.5,
+            "sizePct": 12.5,
+            "changedPct": 21.71,
+            "meanAbsRGB": 12.63
+          },
+          "referenceUrl": "/api/projects/43c6b620f9bc/references/file?id=cdb6c0bc37f0&file=frame-1.png",
+          "actualUrl": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=actual-1.png",
+          "heatmapUrl": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=diff-1.png"
+        },
+        {
+          "atMs": 1750,
+          "score": 94.26,
+          "summary": "差异面积 2.46%，平均 RGB 差 1.65，结构分 96.77。上方中央差异最集中（8.43%），差异像素均色从参考 #6f7d88 变为作品 #9cabae。局部差异集中在横向 37.5%–50%、纵向 12.5%–25%，请核对文字、数字、图标及操作后的状态。",
+          "local": true,
+          "focus": {
+            "xPct": 37.5,
+            "yPct": 12.5,
+            "sizePct": 12.5,
+            "changedPct": 22.08,
+            "meanAbsRGB": 13.5
+          },
+          "referenceUrl": "/api/projects/43c6b620f9bc/references/file?id=cdb6c0bc37f0&file=frame-2.png",
+          "actualUrl": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=actual-2.png",
+          "heatmapUrl": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=diff-2.png"
+        },
+        {
+          "atMs": 2650,
+          "score": 94.6,
+          "summary": "差异面积 1.65%，平均 RGB 差 1.22，结构分 96.58。上方中央差异最集中（8.58%），差异像素均色从参考 #717e89 变为作品 #9fadb0。局部差异集中在横向 50%–62.5%、纵向 12.5%–25%，请核对文字、数字、图标及操作后的状态。",
+          "local": true,
+          "focus": {
+            "xPct": 50,
+            "yPct": 12.5,
+            "sizePct": 12.5,
+            "changedPct": 21.84,
+            "meanAbsRGB": 12.64
+          },
+          "referenceUrl": "/api/projects/43c6b620f9bc/references/file?id=cdb6c0bc37f0&file=frame-3.png",
+          "actualUrl": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=actual-3.png",
+          "heatmapUrl": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=diff-3.png"
+        },
+        {
+          "atMs": 3550,
+          "score": 94.73,
+          "summary": "差异面积 2.51%，平均 RGB 差 1.74，结构分 96.54。上方中央差异最集中（8.39%），差异像素均色从参考 #707e88 变为作品 #a1afb1。局部差异集中在横向 50%–62.5%、纵向 12.5%–25%，请核对文字、数字、图标及操作后的状态。",
+          "local": true,
+          "focus": {
+            "xPct": 50,
+            "yPct": 12.5,
+            "sizePct": 12.5,
+            "changedPct": 19.21,
+            "meanAbsRGB": 11.38
+          },
+          "referenceUrl": "/api/projects/43c6b620f9bc/references/file?id=cdb6c0bc37f0&file=frame-4.png",
+          "actualUrl": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=actual-4.png",
+          "heatmapUrl": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=diff-4.png"
+        },
+        {
+          "atMs": 4450,
+          "score": 94.73,
+          "summary": "差异面积 2.51%，平均 RGB 差 1.74，结构分 96.54。上方中央差异最集中（8.39%），差异像素均色从参考 #707e88 变为作品 #a1afb1。局部差异集中在横向 50%–62.5%、纵向 12.5%–25%，请核对文字、数字、图标及操作后的状态。",
+          "local": true,
+          "focus": {
+            "xPct": 50,
+            "yPct": 12.5,
+            "sizePct": 12.5,
+            "changedPct": 19.21,
+            "meanAbsRGB": 11.38
+          },
+          "referenceUrl": "/api/projects/43c6b620f9bc/references/file?id=cdb6c0bc37f0&file=frame-5.png",
+          "actualUrl": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=actual-5.png",
+          "heatmapUrl": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=diff-5.png"
+        },
+        {
+          "atMs": 5350,
+          "score": 94.63,
+          "summary": "差异面积 1.65%，平均 RGB 差 1.22，结构分 96.58。上方中央差异最集中（8.56%），差异像素均色从参考 #717e89 变为作品 #9fadb0。局部差异集中在横向 50%–62.5%、纵向 12.5%–25%，请核对文字、数字、图标及操作后的状态。",
+          "local": true,
+          "focus": {
+            "xPct": 50,
+            "yPct": 12.5,
+            "sizePct": 12.5,
+            "changedPct": 21.58,
+            "meanAbsRGB": 12.63
+          },
+          "referenceUrl": "/api/projects/43c6b620f9bc/references/file?id=cdb6c0bc37f0&file=frame-6.png",
+          "actualUrl": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=actual-6.png",
+          "heatmapUrl": "/api/projects/43c6b620f9bc/references/file?id=5aaefc676d17&file=diff-6.png"
+        }
+      ]
+    }
+  ],
+  "git": {
+    "status": "committed",
+    "id": "aad16f73a95119dd9820ba51cb835f8f1f1492f1",
+    "branch": "main",
+    "message": "已保存 Git 提交 aad16f73。",
+    "title": "AI 修改 1 个文件 · e6aa1b8278cd",
+    "paths": [
+      "assets/scripts/game/GameRoot.ts"
+    ],
+    "checkpointId": "6060d7f5a999",
+    "sourceHash": "7b49bba45cbc885798094df1a47189f143378c6133e43f69d06e10b5fed675d6"
+  },
+  "jobs": [
+    {
+      "id": "7f66d6dc04b9",
+      "sourceHash": "7b49bba45cbc885798094df1a47189f143378c6133e43f69d06e10b5fed675d6",
+      "gitCommit": "aad16f73a95119dd9820ba51cb835f8f1f1492f1",
+      "gitTurnCommit": "aad16f73a95119dd9820ba51cb835f8f1f1492f1",
+      "status": "success"
+    },
+    {
+      "id": "796b7e85e0b5",
+      "sourceHash": "13266301855729c549c286eae32a4b64bb7437ac1b0cef61c089dddc9dfe17f8",
+      "gitTurnCommit": "aad16f73a95119dd9820ba51cb835f8f1f1492f1",
+      "status": "success"
+    }
+  ],
+  "state": "review",
+  "activity": [
+    {
+      "title": "载入参考素材",
+      "status": "completed"
+    },
+    {
+      "title": "调用本机 Codex",
+      "status": "completed"
+    },
+    {
+      "title": "Codex 正在重连",
+      "status": "completed"
+    },
+    {
+      "title": "读取文件",
+      "status": "completed"
+    },
+    {
+      "title": "读取文件",
+      "status": "completed"
+    },
+    {
+      "title": "读取文件",
+      "status": "completed"
+    },
+    {
+      "title": "在工程中搜索",
+      "status": "completed"
+    },
+    {
+      "title": "已写入工程，修改前版本可恢复",
+      "status": "completed"
+    },
+    {
+      "title": "编译可玩预览",
+      "status": "completed"
+    },
+    {
+      "title": "按参考时间轴试玩并对比",
+      "status": "completed"
+    },
+    {
+      "title": "根据试玩差异调整 · 第 1 轮",
+      "status": "completed"
+    },
+    {
+      "title": "读取文件",
+      "status": "completed"
+    },
+    {
+      "title": "已写入工程，修改前版本可恢复",
+      "status": "completed"
+    },
+    {
+      "title": "编译可玩预览",
+      "status": "completed"
+    },
+    {
+      "title": "按参考时间轴试玩并对比",
+      "status": "completed"
+    },
+    {
+      "title": "已自动提交 Git",
+      "status": "completed"
+    }
+  ],
+  "gameplay": {
+    "events": [
+      "LOADING",
+      "playcraftInit",
+      "LOADED",
+      "DISPLAYED",
+      "pointerdown",
+      "pointerup",
+      "CHALLENGE_STARTED",
+      "click",
+      "pointerdown",
+      "pointerup",
+      "CHALLENGE_PASS_25",
+      "CHALLENGE_PASS_50",
+      "CHALLENGE_PASS_75",
+      "CHALLENGE_SOLVED",
+      "playcraftFinish",
+      "playcraftFinish",
+      "ENDCARD_SHOWN",
+      "click",
+      "pointerdown",
+      "pointerup",
+      "CHALLENGE_RETRY",
+      "CHALLENGE_STARTED",
+      "click",
+      "pointerdown",
+      "pointerup",
+      "playcraftFinish",
+      "CHALLENGE_FAILED",
+      "playcraftFinish",
+      "click",
+      "pointerdown",
+      "pointerup",
+      "CTA_CLICKED",
+      "open",
+      "click",
+      "pointerdown",
+      "pointerup",
+      "CHALLENGE_STARTED",
+      "click"
+    ],
+    "warnings": [
+      "已拦截页面打开链接或下载的请求。"
+    ]
+  }
+}

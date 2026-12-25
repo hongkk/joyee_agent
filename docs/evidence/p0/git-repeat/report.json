@@ -1,0 +1,152 @@
+{
+  "run": "run-mbeoRp",
+  "model": "controlledTransport",
+  "environment": {
+    "installed": true,
+    "node": "24.20.0",
+    "template": "3.8.6",
+    "cli": "0.2.0-beta.2",
+    "engine": "4.0.0-beta.2",
+    "devkit": "1.0.36",
+    "adsdk": "1.0.31",
+    "ads-tracking": "1.2.2"
+  },
+  "screenshots": [
+    "chat-history.png",
+    "focused-turn.png",
+    "undo.png",
+    "rollback-preview.png",
+    "dirty-blocked.png",
+    "rollback-building.png",
+    "rollback-success.png",
+    "rollback-preview-ready.png",
+    "reused-preview-ready.png",
+    "rollback-failed.png",
+    "narrow-commit.png",
+    "narrow-turn.png",
+    "partial-commit.png",
+    "same-file-conflict.png"
+  ],
+  "checks": [
+    {
+      "name": "G01 · 新建独立工程即有 Git 初始版本",
+      "status": "pass",
+      "ms": 3378
+    },
+    {
+      "name": "G02 · 两轮真实写入和编译，刷新仍能定位 SHA 与构建",
+      "status": "pass",
+      "ms": 57063
+    },
+    {
+      "name": "G03 · 从另一会话的最大化版本面板跳回对应回合",
+      "status": "pass",
+      "ms": 1380
+    },
+    {
+      "name": "G04 · 撤销卡片保留原提交和撤销提交，可查看复用构建",
+      "status": "pass",
+      "ms": 3525
+    },
+    {
+      "name": "G05 · 回滚预览展示所有跨版本差异，取消不改文件",
+      "status": "pass",
+      "ms": 1323
+    },
+    {
+      "name": "G06 · 确认时出现手改，服务端拒绝，暂存和未暂存状态均禁用回滚",
+      "status": "pass",
+      "ms": 3330
+    },
+    {
+      "name": "G07 · 切换分支后拒绝过期确认",
+      "status": "pass",
+      "ms": 2538
+    },
+    {
+      "name": "G08 · 跨多步恢复初始提交，构建成功后打开本次试玩",
+      "status": "pass",
+      "ms": 28562
+    },
+    {
+      "name": "G09 · 回滚复用已有构建，刷新后保留新旧关联",
+      "status": "pass",
+      "ms": 8131
+    },
+    {
+      "name": "G10 · 失败构建显示真实错误并保留可用预览",
+      "status": "pass",
+      "ms": 7506
+    },
+    {
+      "name": "G11 · 390 像素窄屏浏览历史、回滚和跳回对话",
+      "status": "pass",
+      "ms": 15162
+    },
+    {
+      "name": "G12 · 组件夹具覆盖七种回执、撤销、长分支与 HTML 转义",
+      "status": "pass",
+      "ms": 3
+    },
+    {
+      "name": "G13 · 其他文件暂存时仅提交 AI 改动，构建标为同轮关联",
+      "status": "pass",
+      "ms": 31682
+    },
+    {
+      "name": "G14 · 同文件暂存阻止自动提交，保留手改及暂存区并显示原因",
+      "status": "pass",
+      "ms": 21077
+    },
+    {
+      "name": "G15 · 没有浏览器脚本错误、外部请求或额外模型调用",
+      "status": "pass",
+      "ms": 1
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "port": 56181,
+  "projectId": "627df61fd9c7",
+  "initial": {
+    "head": "db32d0016ef107d0a6a4013b3eedac71846b4d46",
+    "sourceHash": "47ab606c7d9681e5af96474d667ca3eaac0ac2ff4ebad01e843909bd8fa63522"
+  },
+  "turns": [
+    {
+      "sessionId": "c23c56da336b",
+      "id": "a2e4f1af0105",
+      "commit": "7018d8ed3e9e8f55249d228b0685c9d897f4e489",
+      "jobId": "1ef0fd221efd"
+    },
+    {
+      "sessionId": "c23c56da336b",
+      "id": "958d55d77a40",
+      "commit": "65837d36ea1da4c1a3b8f4bd53235da725830e1c",
+      "jobId": "52cc3d9c987e"
+    }
+  ],
+  "rolledBack": {
+    "to": "db32d0016ef107d0a6a4013b3eedac71846b4d46",
+    "commit": "0e54b4e124743234c288d18588c103ab3671369f",
+    "jobId": "708f97ee894d",
+    "undoId": "33f4e5503584"
+  },
+  "previews": [
+    {
+      "jobId": "708f97ee894d",
+      "scene": "Game",
+      "title": "默认主题"
+    },
+    {
+      "jobId": "1ef0fd221efd",
+      "scene": "Game",
+      "title": "晴空航线"
+    }
+  ],
+  "failedBuild": {
+    "id": "0007247ca531",
+    "commit": "2b29647f1ed47704987f68481268511794919d21",
+    "preserved": "1ef0fd221efd"
+  }
+}

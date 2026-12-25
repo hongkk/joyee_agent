@@ -1,0 +1,15 @@
+{
+  "bytes": 1025384,
+  "hash": "9255d25cf13d5f59a9a77b4700b3d966f493775fcfdc776556e7df3ef9c9dba0",
+  "branches": 2,
+  "commits": 3,
+  "defaultBranch": "main",
+  "selectedBranch": "version-two",
+  "head": "bab4dac9ca4ec889f87a4501b79b6aeccd0e58cf",
+  "tree": "f4c9237e58bb17b8f0af288880f240a3b02d085188e4ff4302c11b2be16ef23d",
+  "restoredTree": "f4c9237e58bb17b8f0af288880f240a3b02d085188e4ff4302c11b2be16ef23d",
+  "allBranchTipsMatch": true,
+  "allCommitIdsMatch": true,
+  "unchangedOriginal": true,
+  "builds": 0
+}

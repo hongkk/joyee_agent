@@ -1,0 +1,143 @@
+{
+  "width": 320,
+  "height": 480,
+  "frames": [
+    {
+      "atMs": 0,
+      "actualAtMs": 0,
+      "uniform": false,
+      "file": "fixture-0.png",
+      "bytes": 4890,
+      "sha256": "0a01f937c7c0977900f6cd011aacab0de0707f3ed2cd2dd41fd382cb62de4362"
+    },
+    {
+      "atMs": 650,
+      "actualAtMs": 652,
+      "uniform": false,
+      "file": "fixture-1.png",
+      "bytes": 4894,
+      "sha256": "4d3f04a70e28857f3eb0cade5d96e3a15ffb7c510efa55cf90d48ed27e4cceb7"
+    },
+    {
+      "atMs": 1250,
+      "actualAtMs": 1279,
+      "uniform": false,
+      "file": "fixture-2.png",
+      "bytes": 4973,
+      "sha256": "cdecdac870d7054fe82b26749fcf6f31db2b0fbcb50999866987bb535cc52051"
+    },
+    {
+      "atMs": 1850,
+      "actualAtMs": 1857,
+      "uniform": false,
+      "file": "fixture-3.png",
+      "bytes": 4950,
+      "sha256": "eb5f10227a4eecc2f2d327d45d5fb96f49221a1db65044e006f824e49a7d6b22"
+    },
+    {
+      "atMs": 2450,
+      "actualAtMs": 2449,
+      "uniform": false,
+      "file": "fixture-4.png",
+      "bytes": 4950,
+      "sha256": "eb5f10227a4eecc2f2d327d45d5fb96f49221a1db65044e006f824e49a7d6b22"
+    }
+  ],
+  "actions": [
+    {
+      "type": "tap",
+      "x": 0.5,
+      "y": 0.2,
+      "atMs": 250,
+      "durationMs": 110
+    },
+    {
+      "type": "drag",
+      "x": 0.15,
+      "y": 0.5,
+      "toX": 0.85,
+      "toY": 0.5,
+      "atMs": 950,
+      "durationMs": 640
+    },
+    {
+      "type": "tap",
+      "x": 0.5,
+      "y": 0.85,
+      "atMs": 2050,
+      "durationMs": 110
+    }
+  ],
+  "events": [
+    {
+      "name": "playcraftTestIsolated",
+      "source": "playcraftTestIsolated",
+      "atMs": 0
+    },
+    {
+      "name": "blocked:connect-src",
+      "source": "captureHost",
+      "atMs": 0
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 267
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 393
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 393
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 956
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 1631
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 1631
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 2071
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 2187
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 2187
+    },
+    {
+      "name": "download",
+      "source": "captureHost",
+      "atMs": 2187
+    },
+    {
+      "name": "open",
+      "source": "captureHost",
+      "atMs": 2187
+    }
+  ],
+  "warnings": [
+    "隔离策略已阻止部分脚本、资源或页面请求。",
+    "已拦截页面打开链接或下载的请求。"
+  ],
+  "pointerType": "mouse"
+}

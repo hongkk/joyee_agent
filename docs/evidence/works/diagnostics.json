@@ -1,0 +1,33 @@
+{
+  "pageId": "my0hehsx-5cyz5vql84j",
+  "seq": 4,
+  "events": [
+    {
+      "type": "navigation",
+      "message": "加载完成 · 526 ms",
+      "at": 526,
+      "duration": 525.6999999284744,
+      "domContentLoaded": 239.19999992847443,
+      "load": 525.6999999284744
+    },
+    {
+      "type": "paint",
+      "message": "first-paint · 784 ms",
+      "at": 908,
+      "duration": 784
+    },
+    {
+      "type": "paint",
+      "message": "first-contentful-paint · 2280 ms",
+      "at": 2495,
+      "duration": 2280
+    },
+    {
+      "type": "fps",
+      "at": 3250,
+      "duration": 3083,
+      "fps": 23
+    }
+  ],
+  "updatedAt": 1798051442483
+}

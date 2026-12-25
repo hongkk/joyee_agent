@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlayCraft 外围页面对照</title>
+<style>
+  :root{color-scheme:dark;background:#0b0a0f;color:#f1f5f9;font:16px/1.65 "Segoe UI","Microsoft YaHei",sans-serif}
+  body{margin:0 auto;padding:28px 3vw 72px;max-width:2180px}a{color:#bdb4ff;text-underline-offset:.25em}
+  header,section{max-width:100%}h1{font-size:clamp(24px,3vw,38px);margin:0}h2{margin:.25em 0;font-size:22px}
+  p{color:#b6c4d8;margin:.5rem 0 1.25rem;max-width:88ch}nav,.actions{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+  nav{padding:.6rem .2rem;position:sticky;top:0;background:#0b0a0ff0;border-bottom:1px solid #334155;z-index:5}
+  button{cursor:pointer;color:inherit;font:inherit;background:#1e293b;border:1px solid #42546f;padding:5px 14px;border-radius:9px}
+  button[aria-pressed=true]{background:#6d51ee;border-color:#826efa}button:hover{border-color:#a798fc}
+  section{scroll-margin-top:82px;margin-top:2rem;padding-top:4px}figure{margin:0;min-width:0}figcaption{padding:.6em 0;color:#b6c4d8}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pair img,.overlay img{width:100%;height:auto;display:block}
+  .pair img{outline:1px solid #334155;border-radius:6px}.overlay{display:none;position:relative;margin-top:1em;aspect-ratio:2552/1274}
+  .overlay img+img{position:absolute;inset:0;clip-path:inset(0 0 0 var(--divider))}
+  .overlay::after{content:"";position:absolute;inset:0 auto 0 var(--divider);width:2px;background:white;box-shadow:0 0 8px #000}
+  .controls{display:none}body.compare .pair{display:none}body.compare .overlay{display:block}
+  body.compare .controls{display:flex;gap:18px;align-items:center}input{min-width:0;flex:1;accent-color:#a398f1}
+  .actions{font-size:14px;margin-top:12px;gap:16px}.marker{font-variant-numeric:tabular-nums;color:#a4dfc7}
+  #details{padding-bottom:12px}#details a{white-space:nowrap}#details div{display:flex;gap:10px 18px;flex-wrap:wrap}
+  @media(max-width:800px){.pair{grid-template-columns:1fr}nav{position:static;gap:12px}section{scroll-margin-top:12px}}
+</style>
+<header>
+  <h1>PlayCraft 外围页面对照</h1>
+  <p>原站和本机均使用中文界面，窗口为 2552 × 1274，缩放为 100%。点击截图可查看原始尺寸。拖动分隔线可直接比较同一位置。原站已脱敏，本机使用独立测试工程，作品数量和封面不同。</p>
+</header>
+<nav id="menu"><button type="button" aria-pressed="true">并排查看</button><button type="button" aria-pressed="false">左右拖动比较</button></nav>
+<main></main>
+<section id="details">
+  <h2>操作和可复查记录</h2>
+  <p>标题左缘、顶缘、右缘、筛选栏上沿和首项上沿各计一个测点。文档页使用两张指南卡片所在行的上沿和下沿。验收容差为 4 像素。另取每页一个背景色点，逐通道容差为 5。这组测点仅描述固定位置，不能用来推算整页相似率。</p>
+  <div>
+    <a href="metrics.json">位置与色值</a><a href="result.json">浏览器回归</a><a href="unit.log">服务端测试</a>
+    <a href="quick.json">一键创建</a><a href="history.json">历史重跑</a><a href="video.json">视频取帧</a>
+    <a href="moon.json">画廊空态、模板创建、实机试玩和文档入口</a>
+    <a href="group-test.json">Playables 11 组导出与独立验收</a>
+    <a href="touch.json">触屏操作</a><a href="touch-detail.png">触屏操作截图</a>
+  </div>
+</section>
+<script>
+const pages=[
+  ['inspiration','灵感','本机列出当前工作区可见的预览、渠道包和视频，地区由用户标注。曝光、商业排名和云端采集没有接入。', [['annotations','创意详情'],['video-list','三种视频来源'],['video-detail','定位视频'],['idea-draft','参考图草稿']]],
+  ['gallery','Remix 画廊','两图的团队列表均为空。原站的推荐有六张，内容已脱敏。本机按同一列宽展示已安装的果冻消除、月港点灯和 Cocos 空白模板。另附工作区有共享项目时的画面。',[['gallery-team-2552','团队有作品'],['gallery-2552','上轮双模板截图'],['moon-create','创建月港点灯'],['moon-play','开始航行'],['moon-loss','点错灯塔'],['moon-win','六灯到港'],['quick','新副本试玩'],['reference','选取参考文件'],['reference-draft','跨项目草稿']]],
+  ['docs','文档','原站的两张指南卡片保留在首页。本机提供六组共 22 节可搜索的操作说明，包含月港点灯、项目 MCP、Git 备份恢复、图片和音频设计入口。',[['docs-guide','指南详情'],['docs-moon','月港点灯指引'],['docs-design','素材设计指引']]],
+  ['remixes','我的 Remixes','保留目录、筛选、收藏和视图切换。副本存在本机，删除入口改为可恢复归档。',[['folder','目录与重命名'],['save-remix','保存为 Remix']]],
+  ['playables','我的 Playables','两图首屏都展开一组、收起九组，并保留加载更多。本机独立导出 11 组，6 个 AppLovin HTML 和 5 个 Google ZIP 均成功。原站有两组显示重跑按钮，后续行距不同。下方 1440 和 390 截图沿用单组双渠道样本。',[['playables-2552','单组双渠道原样本'],['calendar','自定义日期区间'],['history','从旧快照重跑']]],
+  ['feedback','我的反馈','两图均为无反馈状态。本机支持提交、追问、附件、状态与导出，不会发给原平台。',[['feedback-new','新增反馈'],['feedback-list','搜索反馈']]],
+]
+const nav=document.querySelector('nav'),buttons=nav.querySelectorAll('button')
+buttons.forEach((button,index)=>button.addEventListener('click',()=>{
+  document.body.classList.toggle('compare',index===1)
+  buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(index===i)))
+}))
+for(const [id,name,note,shots] of pages){
+  const original='../reference/'+(id==='remixes'?'remix':id)+'-full.jpg'
+  const local=id==='gallery'?'gallery-empty-2552.png':id==='playables'?'playables-groups-2552.png':id+'-2552.png'
+  const breakpoint=id==='gallery'?'gallery-team':id
+  const section=document.createElement('section')
+  section.id=id
+  section.style.setProperty('--divider','50%')
+  section.innerHTML=`<h2>${name}</h2><p>${note}</p>
+    <div class="pair">
+      <figure><figcaption>原站 · 脱敏</figcaption><a href="${original}"><img src="${original}" alt="原站 ${name}"></a></figure>
+      <figure><figcaption>本机 · 测试工程</figcaption><a href="${local}"><img src="${local}" alt="本机 ${name}"></a></figure>
+    </div>
+    <label class="controls">原站 <input type="range" min="0" max="100" value="50" aria-label="${name} 截图分界"> 本机</label>
+    <div class="overlay" aria-hidden="true"><img src="${original}" alt=""><img src="${local}" alt=""></div>
+    <div class="actions"><a href="${original}">原站原图</a><a href="${local}">本机原图</a><a href="${breakpoint}-1440.png">桌面 1440 × 900</a>
+      <a href="${breakpoint}-390.png">窄窗 390 × 844</a>${shots.map(([file,label])=>`<a href="${file}.png">${label}</a>`).join('')}</div>`
+  section.querySelector('input').addEventListener('input',event=>section.style.setProperty('--divider',event.target.value+'%'))
+  document.querySelector('main').append(section)
+  const link=document.createElement('a')
+  link.href='#'+id
+  link.textContent=name
+  nav.append(link)
+}
+</script>
+</html>

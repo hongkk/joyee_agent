@@ -1,0 +1,655 @@
+{
+  "generatedAt": "2026-12-23T19:05:08.354Z",
+  "browser": "159.0.8154.59",
+  "environment": {
+    "installed": true,
+    "node": "24.20.0",
+    "template": "3.8.6",
+    "cli": "0.2.0-beta.2",
+    "engine": "4.0.0-beta.2",
+    "devkit": "1.0.36",
+    "adsdk": "1.0.31",
+    "ads-tracking": "1.2.2"
+  },
+  "portal": {
+    "exported": 14,
+    "fullCompile": true,
+    "downloaded": [
+      "MoonHarbor-14-channels.zip",
+      "MoonHarbor-Cocos-source.zip"
+    ],
+    "errors": []
+  },
+  "originalSourceHash": "82e93232421a01e65aa0de928f86386bcb1516436b984f37cfca6d1d6f90c531",
+  "exportedSourceHash": "22b32f8bc1cb0f6ce70b140864584591975eb8bbe9cce3ee1622d080f1cf6239",
+  "webMobileHash": "cc3af96bca473a042ced689359852ce2a8cab240dbd6bf32976f63ba791cbd35",
+  "sourceEntries": 75,
+  "metadataChanged": [
+    "package.json:name",
+    "package.json:uuid"
+  ],
+  "packages": [
+    {
+      "filename": "MoonHarbor-14-channels.zip",
+      "bytes": 9276752,
+      "sha256": "b23138c2925ed697bf7eb98fc8e357f5fd83c1cbdd6ca1badd594d9082eec64f"
+    },
+    {
+      "filename": "MoonHarbor-Cocos-source.zip",
+      "bytes": 1490649,
+      "sha256": "f49d3e5e96f2ae2f828f357c47044c7303afa2abf096e88259ab2698cc5a9248"
+    }
+  ],
+  "trackingSource": {
+    "required": [
+      "onPlaycraftTrackingInit",
+      "onPlaycraftTrackingLoading",
+      "onPlaycraftTrackingLoaded",
+      "onPlaycraftChallengeStart",
+      "onPlaycraftChallengeSuccess",
+      "onPlaycraftInstall"
+    ],
+    "scannedFiles": 12
+  },
+  "scope": "Raw package bytes via in-memory Chromium routes. External ad host scripts stubbed empty. Store navigation blocked. No ad platform submissions.",
+  "realStoreLinks": false,
+  "cases": [
+    {
+      "id": "applovin",
+      "name": "AppLovin",
+      "network": "applovin",
+      "format": "html",
+      "bytes": 814009,
+      "file": "MoonHarbor_pc_ad0014_v1_0_0_applovin.html",
+      "sha256": "54a5a3cb395661c46607aeb9db3e2653862e1631440c097a4b7f11b228ca0415",
+      "expandedBytes": 814009,
+      "checks": {
+        "status": "warning",
+        "errorCount": 0,
+        "warningCount": 1,
+        "manualCount": 2,
+        "externalCount": 1
+      },
+      "warnings": [
+        "links.example"
+      ],
+      "initialized": true,
+      "taps": 12,
+      "progress": [
+        "100000",
+        "110000",
+        "111000",
+        "111100",
+        "111110",
+        "111111"
+      ],
+      "failedAndRetried": true,
+      "wonAndRetried": true,
+      "sdkInstallCalls": 2,
+      "blockedPopups": 2,
+      "hostScriptRequestsIsolated": [],
+      "trackingEvents": [
+        "LOADING",
+        "LOADED",
+        "DISPLAYED",
+        "CHALLENGE_STARTED",
+        "CHALLENGE_FAILED",
+        "ENDCARD_SHOWN",
+        "CTA_CLICKED",
+        "CHALLENGE_RETRY",
+        "CHALLENGE_PASS_25",
+        "CHALLENGE_PASS_50",
+        "CHALLENGE_PASS_75",
+        "CHALLENGE_SOLVED",
+        "CTA_CLICKED"
+      ],
+      "roundsCompleted": 2,
+      "finishMessages": 4,
+      "pageErrors": []
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "network": "google",
+      "format": "zip",
+      "bytes": 600617,
+      "file": "MoonHarbor_pc_ad0014_v1_0_0_google.zip",
+      "sha256": "445e376e4f413a481d9aa47aaf1149309f580f7c4e75e18bd62b51ccd66f85d3",
+      "expandedBytes": 814382,
+      "checks": {
+        "status": "warning",
+        "errorCount": 0,
+        "warningCount": 1,
+        "manualCount": 2,
+        "externalCount": 1
+      },
+      "warnings": [
+        "links.example"
+      ],
+      "initialized": true,
+      "taps": 12,
+      "progress": [
+        "100000",
+        "110000",
+        "111000",
+        "111100",
+        "111110",
+        "111111"
+      ],
+      "failedAndRetried": true,
+      "wonAndRetried": true,
+      "sdkInstallCalls": 2,
+      "blockedPopups": 2,
+      "hostScriptRequestsIsolated": [
+        "exitapi"
+      ],
+      "trackingEvents": [],
+      "roundsCompleted": 2,
+      "finishMessages": 4,
+      "pageErrors": []
+    },
+    {
+      "id": "tiktok",
+      "name": "TikTok",
+      "network": "tiktok",
+      "format": "zip",
+      "bytes": 600678,
+      "file": "MoonHarbor_pc_ad0014_v1_0_0_tiktok.zip",
+      "sha256": "844cb98d5a173125f11a6295d14adf1387737e1f3d572ddf1498578be6f99b66",
+      "expandedBytes": 814270,
+      "checks": {
+        "status": "warning",
+        "errorCount": 0,
+        "warningCount": 1,
+        "manualCount": 2,
+        "externalCount": 1
+      },
+      "warnings": [
+        "links.example"
+      ],
+      "initialized": true,
+      "taps": 12,
+      "progress": [
+        "100000",
+        "110000",
+        "111000",
+        "111100",
+        "111110",
+        "111111"
+      ],
+      "failedAndRetried": true,
+      "wonAndRetried": true,
+      "sdkInstallCalls": 2,
+      "blockedPopups": 2,
+      "hostScriptRequestsIsolated": [
+        "playable-sdk"
+      ],
+      "trackingEvents": [],
+      "roundsCompleted": 2,
+      "finishMessages": 4,
+      "pageErrors": []
+    },
+    {
+      "id": "facebook",
+      "name": "Facebook",
+      "network": "facebook",
+      "format": "zip",
+      "bytes": 600369,
+      "file": "MoonHarbor_pc_ad0014_v1_0_0_facebook.zip",
+      "sha256": "5759158812d1268cbd1a1d75599cb9334575625b8372877566a825c130ec5e53",
+      "expandedBytes": 814013,
+      "checks": {
+        "status": "warning",
+        "errorCount": 0,
+        "warningCount": 1,
+        "manualCount": 2,
+        "externalCount": 1
+      },
+      "warnings": [
+        "links.example"
+      ],
+      "initialized": true,
+      "taps": 12,
+      "progress": [
+        "100000",
+        "110000",
+        "111000",
+        "111100",
+        "111110",
+        "111111"
+      ],
+      "failedAndRetried": true,
+      "wonAndRetried": true,
+      "sdkInstallCalls": 2,
+      "blockedPopups": 2,
+      "hostScriptRequestsIsolated": [],
+      "trackingEvents": [],
+      "roundsCompleted": 2,
+      "finishMessages": 4,
+      "pageErrors": []
+    },
+    {
+      "id": "ironsource",
+      "name": "ironSource",
+      "network": "ironsource",
+      "format": "html",
+      "bytes": 814100,
+      "file": "MoonHarbor_pc_ad0014_v1_0_0_ironsource.html",
+      "sha256": "b5879657e238e1dd3291916a65af0a038ee68bef8ba6c6b26b7e69faac32de55",
+      "expandedBytes": 814100,
+      "checks": {
+        "status": "warning",
+        "errorCount": 0,
+        "warningCount": 1,
+        "manualCount": 2,
+        "externalCount": 1
+      },
+      "warnings": [
+        "links.example"
+      ],
+      "initialized": true,
+      "taps": 12,
+      "progress": [
+        "100000",
+        "110000",
+        "111000",
+        "111100",
+        "111110",
+        "111111"
+      ],
+      "failedAndRetried": true,
+      "wonAndRetried": true,
+      "sdkInstallCalls": 2,
+      "blockedPopups": 2,
+      "hostScriptRequestsIsolated": [
+        "mraid"
+      ],
+      "trackingEvents": [],
+      "roundsCompleted": 2,
+      "finishMessages": 4,
+      "pageErrors": []
+    },
+    {
+      "id": "unity",
+      "name": "Unity Ads",
+      "network": "unity",
+      "format": "html",
+      "bytes": 814096,
+      "file": "MoonHarbor_pc_ad0014_v1_0_0_unity.html",
+      "sha256": "f646ccad2d8e9164498be245605266027e3018edc9e3b3494bd70c1360e6c692",
+      "expandedBytes": 814096,
+      "checks": {
+        "status": "warning",
+        "errorCount": 0,
+        "warningCount": 1,
+        "manualCount": 2,
+        "externalCount": 1
+      },
+      "warnings": [
+        "links.example"
+      ],
+      "initialized": true,
+      "taps": 12,
+      "progress": [
+        "100000",
+        "110000",
+        "111000",
+        "111100",
+        "111110",
+        "111111"
+      ],
+      "failedAndRetried": true,
+      "wonAndRetried": true,
+      "sdkInstallCalls": 2,
+      "blockedPopups": 2,
+      "hostScriptRequestsIsolated": [
+        "mraid"
+      ],
+      "trackingEvents": [],
+      "roundsCompleted": 2,
+      "finishMessages": 4,
+      "pageErrors": []
+    },
+    {
+      "id": "liftoff",
+      "name": "Liftoff",
+      "network": "liftoff",
+      "format": "zip",
+      "bytes": 600524,
+      "file": "MoonHarbor_pc_ad0014_v1_0_0_liftoff.zip",
+      "sha256": "01ca97e5cb02987750ddcec5c2522b0e9148a75a214e36e163d8587e6dbd3b21",
+      "expandedBytes": 814164,
+      "checks": {
+        "status": "warning",
+        "errorCount": 0,
+        "warningCount": 1,
+        "manualCount": 2,
+        "externalCount": 1
+      },
+      "warnings": [
+        "links.example"
+      ],
+      "initialized": true,
+      "taps": 12,
+      "progress": [
+        "100000",
+        "110000",
+        "111000",
+        "111100",
+        "111110",
+        "111111"
+      ],
+      "failedAndRetried": true,
+      "wonAndRetried": true,
+      "sdkInstallCalls": 2,
+      "blockedPopups": 2,
+      "hostScriptRequestsIsolated": [
+        "mraid"
+      ],
+      "trackingEvents": [],
+      "roundsCompleted": 2,
+      "finishMessages": 4,
+      "pageErrors": []
+    },
+    {
+      "id": "moloco",
+      "name": "Moloco",
+      "network": "facebook",
+      "format": "html",
+      "bytes": 814013,
+      "file": "MoonHarbor_pc_ad0014_v1_0_0_moloco.html",
+      "sha256": "e4625e4c21e7fe0915a9f886a7f0cc87adf6c0e3826dac054325225d3068bd62",
+      "expandedBytes": 814013,
+      "checks": {
+        "status": "warning",
+        "errorCount": 0,
+        "warningCount": 1,
+        "manualCount": 3,
+        "externalCount": 1
+      },
+      "warnings": [
+        "links.example"
+      ],
+      "initialized": true,
+      "taps": 12,
+      "progress": [
+        "100000",
+        "110000",
+        "111000",
+        "111100",
+        "111110",
+        "111111"
+      ],
+      "failedAndRetried": true,
+      "wonAndRetried": true,
+      "sdkInstallCalls": 2,
+      "blockedPopups": 2,
+      "hostScriptRequestsIsolated": [],
+      "trackingEvents": [],
+      "roundsCompleted": 2,
+      "finishMessages": 4,
+      "pageErrors": []
+    },
+    {
+      "id": "bigo",
+      "name": "BIGO",
+      "network": "bigoads",
+      "format": "zip",
+      "bytes": 600651,
+      "file": "MoonHarbor_pc_ad0014_v1_0_0_bigo.zip",
+      "sha256": "b49e4518e98f13225365e063e7dbdd190138d426787d4886c5ce41eb0f57e321",
+      "expandedBytes": 814271,
+      "checks": {
+        "status": "warning",
+        "errorCount": 0,
+        "warningCount": 1,
+        "manualCount": 2,
+        "externalCount": 1
+      },
+      "warnings": [
+        "links.example"
+      ],
+      "initialized": true,
+      "taps": 12,
+      "progress": [
+        "100000",
+        "110000",
+        "111000",
+        "111100",
+        "111110",
+        "111111"
+      ],
+      "failedAndRetried": true,
+      "wonAndRetried": true,
+      "sdkInstallCalls": 2,
+      "blockedPopups": 2,
+      "hostScriptRequestsIsolated": [
+        "bgy-mraid-sdk"
+      ],
+      "trackingEvents": [],
+      "roundsCompleted": 2,
+      "finishMessages": 4,
+      "pageErrors": []
+    },
+    {
+      "id": "snapchat",
+      "name": "Snapchat",
+      "network": "snapchat",
+      "format": "zip",
+      "bytes": 600805,
+      "file": "MoonHarbor_pc_ad0014_v1_0_0_snapchat.zip",
+      "sha256": "6505b2574891a5535d167af7574dcba1346b06231daed819ee5538b6defdcaed",
+      "expandedBytes": 814294,
+      "checks": {
+        "status": "warning",
+        "errorCount": 0,
+        "warningCount": 1,
+        "manualCount": 2,
+        "externalCount": 1
+      },
+      "warnings": [
+        "links.example"
+      ],
+      "initialized": true,
+      "taps": 12,
+      "progress": [
+        "100000",
+        "110000",
+        "111000",
+        "111100",
+        "111110",
+        "111111"
+      ],
+      "failedAndRetried": true,
+      "wonAndRetried": true,
+      "sdkInstallCalls": 2,
+      "blockedPopups": 0,
+      "hostScriptRequestsIsolated": [],
+      "trackingEvents": [],
+      "roundsCompleted": 2,
+      "finishMessages": 4,
+      "pageErrors": []
+    },
+    {
+      "id": "inmobi",
+      "name": "InMobi",
+      "network": "inmobi",
+      "format": "zip",
+      "bytes": 600786,
+      "file": "MoonHarbor_pc_ad0014_v1_0_0_inmobi.zip",
+      "sha256": "cab1cc928540bd3d47f6ec9492e0c490afe872e14512c58ef85d2f51e78e8604",
+      "expandedBytes": 814437,
+      "checks": {
+        "status": "warning",
+        "errorCount": 0,
+        "warningCount": 1,
+        "manualCount": 2,
+        "externalCount": 1
+      },
+      "warnings": [
+        "links.example"
+      ],
+      "initialized": true,
+      "taps": 12,
+      "progress": [
+        "100000",
+        "110000",
+        "111000",
+        "111100",
+        "111110",
+        "111111"
+      ],
+      "failedAndRetried": true,
+      "wonAndRetried": true,
+      "sdkInstallCalls": 2,
+      "blockedPopups": 2,
+      "hostScriptRequestsIsolated": [
+        "mraid",
+        "$P_AD_LOAD_START",
+        "$P_AD_READY",
+        "$P_FIRST_ENGAGEMENT",
+        "$P_GAMEPLAY_DONE",
+        "$HTML_ESC_CLICK_URL"
+      ],
+      "trackingEvents": [
+        "Ad_Load_Start",
+        "Ad_Viewable",
+        "First_Engagement",
+        "Gameplay_Complete",
+        "DSP_Click",
+        "Gameplay_Complete",
+        "DSP_Click"
+      ],
+      "roundsCompleted": 2,
+      "finishMessages": 4,
+      "pageErrors": []
+    },
+    {
+      "id": "adikteev",
+      "name": "Adikteev",
+      "network": "adikteev",
+      "format": "zip",
+      "bytes": 600115,
+      "file": "MoonHarbor_pc_ad0014_v1_0_0_adikteev.zip",
+      "sha256": "bbfe9045ff70b7d3dd1f2faf4d2feb7da75cfa85dd96aa099c9f13d7674b5b6b",
+      "expandedBytes": 812772,
+      "checks": {
+        "status": "warning",
+        "errorCount": 0,
+        "warningCount": 1,
+        "manualCount": 2,
+        "externalCount": 1
+      },
+      "warnings": [
+        "links.example"
+      ],
+      "initialized": true,
+      "taps": 12,
+      "progress": [
+        "100000",
+        "110000",
+        "111000",
+        "111100",
+        "111110",
+        "111111"
+      ],
+      "failedAndRetried": true,
+      "wonAndRetried": true,
+      "sdkInstallCalls": 2,
+      "blockedPopups": 2,
+      "hostScriptRequestsIsolated": [],
+      "trackingEvents": [],
+      "roundsCompleted": 2,
+      "finishMessages": 4,
+      "pageErrors": []
+    },
+    {
+      "id": "remerge",
+      "name": "Remerge",
+      "network": "remerge",
+      "format": "zip",
+      "bytes": 600427,
+      "file": "MoonHarbor_pc_ad0014_v1_0_0_remerge.zip",
+      "sha256": "8d72f9153c0d43992db4e777d92f2f7ca256c49c5432c3a5f6997a678427d009",
+      "expandedBytes": 814100,
+      "checks": {
+        "status": "warning",
+        "errorCount": 0,
+        "warningCount": 1,
+        "manualCount": 2,
+        "externalCount": 1
+      },
+      "warnings": [
+        "links.example"
+      ],
+      "initialized": true,
+      "taps": 12,
+      "progress": [
+        "100000",
+        "110000",
+        "111000",
+        "111100",
+        "111110",
+        "111111"
+      ],
+      "failedAndRetried": true,
+      "wonAndRetried": true,
+      "sdkInstallCalls": 2,
+      "blockedPopups": 2,
+      "hostScriptRequestsIsolated": [
+        "mraid"
+      ],
+      "trackingEvents": [],
+      "roundsCompleted": 2,
+      "finishMessages": 4,
+      "pageErrors": []
+    },
+    {
+      "id": "mintegral",
+      "name": "Mintegral",
+      "network": "mintegral",
+      "format": "zip",
+      "bytes": 600471,
+      "file": "MoonHarbor_pc_ad0014_v1_0_0_mintegral.zip",
+      "sha256": "8e20a956f1124909d86775940fa77e7326e5e8d30a2dc8e45331e00e9afcaee7",
+      "expandedBytes": 814085,
+      "checks": {
+        "status": "warning",
+        "errorCount": 0,
+        "warningCount": 1,
+        "manualCount": 2,
+        "externalCount": 1
+      },
+      "warnings": [
+        "links.example"
+      ],
+      "initialized": true,
+      "taps": 12,
+      "progress": [
+        "100000",
+        "110000",
+        "111000",
+        "111100",
+        "111110",
+        "111111"
+      ],
+      "failedAndRetried": true,
+      "wonAndRetried": true,
+      "sdkInstallCalls": 2,
+      "blockedPopups": 2,
+      "hostScriptRequestsIsolated": [],
+      "trackingEvents": [
+        "action1",
+        "action2",
+        "action5",
+        "action4",
+        "action3",
+        "action5",
+        "action4"
+      ],
+      "roundsCompleted": 2,
+      "finishMessages": 4,
+      "pageErrors": []
+    }
+  ]
+}

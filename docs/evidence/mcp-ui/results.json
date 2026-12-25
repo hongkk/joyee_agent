@@ -1,0 +1,81 @@
+{
+  "steps": [
+    {
+      "label": "项目设置切至 MCP 弹窗，空状态无可保存的更改",
+      "width": 722,
+      "height": 584
+    },
+    {
+      "label": "键盘切换页签，查看无敏感信息的 JSON 示例"
+    },
+    {
+      "label": "无预设时可以保存停用的远程项，不能直接启用或探测"
+    },
+    {
+      "label": "撤销移除、启用 Memory、检查真实本地服务，保留多行笔记",
+      "tool": "memory_find"
+    },
+    {
+      "label": "从本地服务清单选择并检查 PlayCraft 文档。检查请求只含服务标识",
+      "tool": "docs_search"
+    },
+    {
+      "label": "10 类无效输入保留草稿并在发送前被拒绝"
+    },
+    {
+      "label": "JSON 格式化、保存、网页刷新、跨项目隔离与启停状态恢复"
+    },
+    {
+      "label": "并发修改返回冲突。保留草稿，取消重读后仍可继续编辑，确认重读载入最新版本"
+    },
+    {
+      "label": "放弃修改前提示，确认后关闭弹窗并打开工具权限"
+    },
+    {
+      "label": "模拟配置读取 503 后重试，回到真实服务仍能加载",
+      "simulated": "HTTP 503 once"
+    },
+    {
+      "label": "保存期间不可重复提交或用 Esc 中断。完成后确实落盘",
+      "simulated": "response delayed once"
+    },
+    {
+      "label": "390 × 844 可视化与 JSON 模式均无横向溢出，Esc 正常关闭"
+    },
+    {
+      "label": "机主预设后启用 HTTP，服务检查仅进行协议初始化与工具枚举",
+      "endpoint": "local fixture",
+      "methods": [
+        "initialize",
+        "notifications/initialized",
+        "tools/list"
+      ]
+    },
+    {
+      "label": "回环服务撤销只读声明后，页面显示实际检查失败",
+      "endpoint": "local fixture"
+    },
+    {
+      "label": "机主移除预设时保留原配置并提示，允许停用失效服务后保存"
+    }
+  ],
+  "errors": [],
+  "checks": [
+    "memory",
+    "docs",
+    "remote",
+    "remote"
+  ],
+  "modelRequests": 0,
+  "externalBrowserRequests": 0,
+  "snapshots": [
+    "empty.png",
+    "settings.png",
+    "json.png",
+    "unavailable.png",
+    "memory.png",
+    "restored.png",
+    "mobile.png",
+    "loopback.png"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "checks": [
+    "image 明确许可后提交独立任务",
+    "image 刷新后任务一致，预览可解码、导出 35 项设计，采用前工程摘要完全不变",
+    "image 采用后资源字节一致，生成检查点，重复请求未产生第二份素材",
+    "audio 明确许可后提交独立任务",
+    "audio 刷新后任务一致，预览可解码、导出 31 项设计，采用前工程摘要完全不变",
+    "audio 采用后资源字节一致，生成检查点，重复请求未产生第二份素材",
+    "服务重启且 CLI 离线，图像和声音均可恢复，重绘字节完全相同"
+  ],
+  "outputs": [
+    {
+      "spec": {
+        "kind": "image",
+        "name": "lighthouse",
+        "width": 512,
+        "height": 512,
+        "prompt": "为原创休闲游戏《月港点灯》绘制透明底海港灯塔徽章。图形圆润、线条干净的插画。红顶象牙白灯塔、金黄灯窗，脚下青绿色的浪花，背景一轮弯月与两颗小星。深靛蓝轮廓，光从左上方照来。图外透明。无需文字。"
+      },
+      "id": "ac1c7b059a1c",
+      "model": "gpt-6.3-astra",
+      "count": 35,
+      "asset": {
+        "kind": "image",
+        "name": "lighthouse-65272fa1c4.png",
+        "path": "assets/resources/aigc/images/lighthouse-65272fa1c4.png",
+        "size": 55773,
+        "mime": "image/png",
+        "hash": "65272fa1c4e76ec347999e003732f5fce36aeb4472bd84a5f0da2e55b7df23f5",
+        "resource": "aigc/images/lighthouse-65272fa1c4",
+        "taskId": "bc3b8c5fc5a0",
+        "reused": false
+      },
+      "checkpoint": "23286080a958",
+      "before": "212870b1d2cfa6b78296866f9888959337542fa0433bef50b5357efc16590e6b",
+      "after": "443921e52411f3f09ae1cbb0a5d09a2210f218bfe8bdb15d5568cf9f06172579"
+    },
+    {
+      "spec": {
+        "kind": "audio",
+        "name": "beacon",
+        "duration": 4,
+        "prompt": "原创游戏《月港点灯》胜利时的四秒小乐句。明亮清脆的八音盒主旋律，如远处的灯逐个亮起，穿插轻柔的拨弦和温暖的低音。最后落在安定的大三和弦，有短促残响，结束前自然衰减。"
+      },
+      "id": "b5980891900c",
+      "model": "gpt-6.3-astra",
+      "count": 31,
+      "asset": {
+        "kind": "audio",
+        "name": "beacon-669330a420.wav",
+        "path": "assets/resources/aigc/audio/beacon-669330a420.wav",
+        "size": 705644,
+        "mime": "audio/wav",
+        "hash": "669330a420a33a045c6bccbe6d4786a9221cfaa5cc8d734e780ae1f96d2b967a",
+        "resource": "aigc/audio/beacon-669330a420",
+        "taskId": "5c7f72ea2b67",
+        "reused": false
+      },
+      "checkpoint": "02e4e5c193c6",
+      "before": "443921e52411f3f09ae1cbb0a5d09a2210f218bfe8bdb15d5568cf9f06172579",
+      "after": "34b8a4d1b18082486099a54ce773844458b07ec761e4773027972ba0443742fa"
+    }
+  ],
+  "errors": [],
+  "fixed": [
+    "Expected values to be strictly equal:\n\nInfinity !== 4\n"
+  ]
+}

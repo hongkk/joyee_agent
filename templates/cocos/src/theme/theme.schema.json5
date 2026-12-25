@@ -1,0 +1,174 @@
+{
+  // ⚠️ $schema 字段必须存在！SDK 通过它识别这是 JSON Schema（提取 default 值）
+  $schema: "http://json-schema.org/draft-07/schema#",
+  title: "Cocos Playable Configuration",
+  description: "可玩广告模板配置协议",
+  type: "object",
+  properties: {
+    name: {
+      type: "string",
+      default: "Default Theme",
+      description: "主题显示名称",
+    },
+    id: {
+      type: "string",
+      default: "default",
+      description: "主题唯一标识",
+    },
+
+    assets: {
+      type: "object",
+      properties: {
+        logo: {
+          type: "string",
+          default: "./assets/logo.webp",
+          description: "Logo 图片",
+          xplatform: { value_type: "path", mime_type: "image/webp" },
+        },
+        buttonImage: {
+          type: "string",
+          default: "",
+          description: "按钮图片（可选）",
+          xplatform: { value_type: "path", mime_type: "image/png" },
+        },
+        backgroundImage: {
+          type: "string",
+          default: "",
+          description: "背景图片（可选）",
+          xplatform: { value_type: "path", mime_type: "image/png" },
+        },
+      },
+    },
+
+    visual: {
+      type: "object",
+      properties: {
+        backgroundColor: {
+          type: "integer",
+          default: 0x1c1c1c,
+          description: "背景颜色（十六进制）",
+        },
+        primaryColor: {
+          type: "integer",
+          default: 0x4a90e2,
+          description: "主要颜色",
+        },
+        secondaryColor: {
+          type: "integer",
+          default: 0x3498db,
+          description: "次要颜色",
+        },
+        textColor: {
+          type: "string",
+          default: "#ffffff",
+          description: "文本颜色",
+        },
+      },
+    },
+
+    fontSize: {
+      type: "object",
+      properties: {
+        title: {
+          type: "string",
+          default: "48px",
+          description: "标题字体大小",
+        },
+        body: {
+          type: "string",
+          default: "24px",
+          description: "正文字体大小",
+        },
+        button: {
+          type: "string",
+          default: "32px",
+          description: "按钮字体大小",
+        },
+      },
+    },
+
+    gameplay: {
+      type: "object",
+      properties: {
+        difficulty: {
+          type: "integer",
+          default: 5,
+          description: "难度系数 (1-10)",
+        },
+        enableHints: {
+          type: "boolean",
+          default: true,
+          description: "是否启用提示",
+        },
+      },
+    },
+
+    loading: {
+      type: "object",
+      properties: {
+        logoImage: {
+          type: "string",
+          default: "./assets/logo.webp",
+          description: "Loading 页面 Logo",
+          xplatform: { value_type: "path", mime_type: "image/webp" },
+        },
+        appTitle: {
+          type: "string",
+          default: "i18n.runtime.loading_title",
+          description: "应用标题",
+          xplatform: { value_type: "i18n" },
+        },
+        appStars: {
+          type: "string",
+          default: "i18n.runtime.loading_stars",
+          description: "评分星星",
+          xplatform: { value_type: "i18n" },
+        },
+        appDesc: {
+          type: "string",
+          default: "i18n.runtime.loading_desc",
+          description: "应用描述",
+          xplatform: { value_type: "i18n" },
+        },
+        loadingText: {
+          type: "string",
+          default: "i18n.runtime.loading_text",
+          description: "加载文字",
+          xplatform: { value_type: "i18n" },
+        },
+        sceneDuration: {
+          type: "integer",
+          default: 800,
+          description: "Loading 页面最小显示时长（毫秒）",
+        },
+      },
+    },
+
+    settlement: {
+      type: "object",
+      properties: {
+        buttonText: {
+          type: "string",
+          default: "i18n.runtime.cta_button",
+          description: "结束页 / 主场景 CTA 文案",
+          xplatform: { value_type: "i18n" },
+        },
+        showPage: {
+          type: "boolean",
+          default: true,
+          description: "结束后是否展示结算页",
+        },
+        autoInstall: {
+          type: "boolean",
+          default: false,
+          description: "结束后是否自动跳商店",
+        },
+        autoInstallDelay: {
+          type: "integer",
+          default: 400,
+          description: "自动跳商店延迟（毫秒）",
+        },
+      },
+    },
+  },
+}

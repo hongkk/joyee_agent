@@ -1,0 +1,487 @@
+{
+  "width": 375,
+  "height": 667,
+  "frames": [
+    {
+      "atMs": 0,
+      "actualAtMs": 0,
+      "uniform": false,
+      "file": "release-0.png",
+      "bytes": 61280,
+      "sha256": "1836c4291e5db22ae05fd29de6c0b32fa8143fb8145e395076d1e9beaa9d949c"
+    },
+    {
+      "atMs": 760,
+      "actualAtMs": 768,
+      "uniform": false,
+      "file": "release-1.png",
+      "bytes": 58487,
+      "sha256": "0ecf2831b95296c2a10a33320744b281ae4193658267ac25932558bb78238f2d"
+    },
+    {
+      "atMs": 1560,
+      "actualAtMs": 1568,
+      "uniform": false,
+      "file": "release-2.png",
+      "bytes": 54478,
+      "sha256": "d8eb7c614926c33199849d2b112313411f0bffd3a7dfc3379b39307f606c9bb2"
+    },
+    {
+      "atMs": 2360,
+      "actualAtMs": 2360,
+      "uniform": false,
+      "file": "release-3.png",
+      "bytes": 54442,
+      "sha256": "9cfad823a765755ca91a63cc16afc07280827e285fa58e1417c5c1d459dd84fd"
+    },
+    {
+      "atMs": 3160,
+      "actualAtMs": 3170,
+      "uniform": false,
+      "file": "release-4.png",
+      "bytes": 57809,
+      "sha256": "f7a676323935cae8ad43299c47d2e5029441762fa6e3bd47edf825bb81cdf4b5"
+    },
+    {
+      "atMs": 3960,
+      "actualAtMs": 3963,
+      "uniform": false,
+      "file": "release-5.png",
+      "bytes": 57792,
+      "sha256": "dd593d59a16cbc41d15da741a38347440bbc45745800f64cafa1ec1d2dc57ef9"
+    },
+    {
+      "atMs": 4760,
+      "actualAtMs": 4762,
+      "uniform": false,
+      "file": "release-6.png",
+      "bytes": 58881,
+      "sha256": "eabf71d8b890d7ae74ea332dd6c5437c66249041083b0249ccd1147df18848ac"
+    },
+    {
+      "atMs": 5560,
+      "actualAtMs": 5567,
+      "uniform": false,
+      "file": "release-7.png",
+      "bytes": 57533,
+      "sha256": "fa3826aeea39460f97b8b6ee605d8f9bcdbd4b6bc78a2eb5650b7ecff4b336a4"
+    },
+    {
+      "atMs": 6360,
+      "actualAtMs": 6365,
+      "uniform": false,
+      "file": "release-8.png",
+      "bytes": 57979,
+      "sha256": "b76a0426d38e2c107486379d9f539e6f284143e20bc26aa09d3d93353219d4cf"
+    },
+    {
+      "atMs": 7160,
+      "actualAtMs": 7170,
+      "uniform": false,
+      "file": "release-9.png",
+      "bytes": 56795,
+      "sha256": "d5d4fa1607a65c5e5fe73e79fdcde9046c18a715d9595832c8b1eda8dba3bf16"
+    },
+    {
+      "atMs": 7960,
+      "actualAtMs": 7960,
+      "uniform": false,
+      "file": "release-10.png",
+      "bytes": 63404,
+      "sha256": "7d282c405c738ebfb244396af9bdde66c822a7a61a6e9269319bbe89b868425a"
+    },
+    {
+      "atMs": 9560,
+      "actualAtMs": 9565,
+      "uniform": false,
+      "file": "release-11.png",
+      "bytes": 58184,
+      "sha256": "90cca323438130062635f13f56fea6dcc53484b7ad7e6f0c6aec229a58e12a5c"
+    }
+  ],
+  "actions": [
+    {
+      "type": "tap",
+      "x": 0.5,
+      "y": 0.76,
+      "atMs": 300,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.75,
+      "y": 0.58,
+      "atMs": 1100,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.5,
+      "y": 0.82,
+      "atMs": 1900,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.5,
+      "y": 0.7,
+      "atMs": 2700,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.25,
+      "y": 0.53,
+      "atMs": 3500,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.75,
+      "y": 0.53,
+      "atMs": 4300,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.25,
+      "y": 0.53,
+      "atMs": 5100,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.75,
+      "y": 0.53,
+      "atMs": 5900,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.25,
+      "y": 0.53,
+      "atMs": 6700,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.75,
+      "y": 0.53,
+      "atMs": 7500,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.5,
+      "y": 0.82,
+      "atMs": 8300,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.5,
+      "y": 0.7,
+      "atMs": 9100,
+      "durationMs": 140
+    }
+  ],
+  "events": [
+    {
+      "name": "LOADING",
+      "source": "trackingEvent",
+      "channel": "AppLovin",
+      "atMs": 0
+    },
+    {
+      "name": "playcraftInit",
+      "source": "playcraftInit",
+      "atMs": 0
+    },
+    {
+      "name": "LOADED",
+      "source": "trackingEvent",
+      "channel": "AppLovin",
+      "atMs": 0
+    },
+    {
+      "name": "DISPLAYED",
+      "source": "trackingEvent",
+      "channel": "AppLovin",
+      "atMs": 0
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 328
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 477
+    },
+    {
+      "name": "CHALLENGE_STARTED",
+      "source": "trackingEvent",
+      "channel": "AppLovin",
+      "atMs": 477
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 477
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 1130
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 1276
+    },
+    {
+      "name": "playcraftFinish",
+      "source": "playcraftFinish",
+      "atMs": 1277
+    },
+    {
+      "name": "CHALLENGE_FAILED",
+      "source": "trackingEvent",
+      "channel": "AppLovin",
+      "atMs": 1277
+    },
+    {
+      "name": "playcraftFinish",
+      "source": "playcraftFinish",
+      "atMs": 1277
+    },
+    {
+      "name": "ENDCARD_SHOWN",
+      "source": "trackingEvent",
+      "channel": "AppLovin",
+      "atMs": 1277
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 1277
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 1922
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 2077
+    },
+    {
+      "name": "CTA_CLICKED",
+      "source": "trackingEvent",
+      "channel": "AppLovin",
+      "atMs": 2077
+    },
+    {
+      "name": "open",
+      "source": "captureHost",
+      "atMs": 2077
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 2077
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 2727
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 2881
+    },
+    {
+      "name": "CHALLENGE_RETRY",
+      "source": "trackingEvent",
+      "channel": "AppLovin",
+      "atMs": 2881
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 2881
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 3543
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 3693
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 3693
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 4326
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 4496
+    },
+    {
+      "name": "CHALLENGE_PASS_25",
+      "source": "trackingEvent",
+      "channel": "AppLovin",
+      "atMs": 4496
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 4496
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 5128
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 5278
+    },
+    {
+      "name": "CHALLENGE_PASS_50",
+      "source": "trackingEvent",
+      "channel": "AppLovin",
+      "atMs": 5278
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 5278
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 5943
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 6091
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 6091
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 6725
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 6880
+    },
+    {
+      "name": "CHALLENGE_PASS_75",
+      "source": "trackingEvent",
+      "channel": "AppLovin",
+      "atMs": 6880
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 6880
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 7528
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 7717
+    },
+    {
+      "name": "CHALLENGE_SOLVED",
+      "source": "trackingEvent",
+      "channel": "AppLovin",
+      "atMs": 7717
+    },
+    {
+      "name": "playcraftFinish",
+      "source": "playcraftFinish",
+      "atMs": 7717
+    },
+    {
+      "name": "playcraftFinish",
+      "source": "playcraftFinish",
+      "atMs": 7717
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 7717
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 8322
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 8477
+    },
+    {
+      "name": "CTA_CLICKED",
+      "source": "trackingEvent",
+      "channel": "AppLovin",
+      "atMs": 8477
+    },
+    {
+      "name": "open",
+      "source": "captureHost",
+      "atMs": 8477
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 8477
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 9123
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 9280
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 9280
+    }
+  ],
+  "warnings": [
+    "已拦截页面打开链接或下载的请求。"
+  ],
+  "pointerType": "mouse"
+}

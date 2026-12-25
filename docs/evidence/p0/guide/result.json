@@ -1,0 +1,28 @@
+{
+  "sizes": [
+    {
+      "width": 1440,
+      "height": 960,
+      "sets": 38,
+      "links": 18,
+      "download": "Lantern-reference-kit.zip"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "sets": 38,
+      "links": 18,
+      "download": "Lantern-reference-kit.zip"
+    },
+    {
+      "width": 320,
+      "height": 640,
+      "sets": 38,
+      "links": 18,
+      "download": "Lantern-reference-kit.zip"
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "kitHash": "1adc1a2c06a936f34b600b8454c168ff4973e9fbe623d87c34751304870a69b1"
+}

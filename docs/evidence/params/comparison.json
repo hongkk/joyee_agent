@@ -1,0 +1,50 @@
+{
+  "params": {
+    "source": [
+      980,
+      1274
+    ],
+    "local": [
+      960,
+      1243
+    ],
+    "cropOrigin": [
+      8,
+      12
+    ],
+    "full": {
+      "pixels": 1193280,
+      "meanAbsoluteChannelError": 2.311,
+      "pixelsOver20": 23554
+    },
+    "belowToolbar": {
+      "pixels": 1103040,
+      "meanAbsoluteChannelError": 1.697,
+      "pixelsOver20": 16168
+    }
+  },
+  "levels": {
+    "source": [
+      980,
+      1274
+    ],
+    "local": [
+      960,
+      1243
+    ],
+    "cropOrigin": [
+      8,
+      12
+    ],
+    "full": {
+      "pixels": 1193280,
+      "meanAbsoluteChannelError": 2.15,
+      "pixelsOver20": 36416
+    },
+    "belowToolbar": {
+      "pixels": 1103040,
+      "meanAbsoluteChannelError": 1.004,
+      "pixelsOver20": 14693
+    }
+  }
+}

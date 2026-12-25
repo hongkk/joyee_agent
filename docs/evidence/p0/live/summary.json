@@ -1,0 +1,27 @@
+{
+  "checks": [
+    "版本与数据目录匹配，工程、历史构建及原选中预览全部一致",
+    "从首页进入 Agent，首屏可见输入区",
+    "真实点击恢复后的原预览，画面目标和剩余步数与源码一致",
+    "检测到本机已登录 CLI 和可用模型，未发送聊天消息",
+    "旧版界面仍能打开同一工程并显示预览",
+    "浏览器无脚本异常，复核源码及全部历史构建未改变"
+  ],
+  "mode": "running",
+  "version": "0.3.0",
+  "errors": [],
+  "projects": 1,
+  "jobs": 3,
+  "previewKind": "export",
+  "hud": {
+    "goal": 28,
+    "turns": 12,
+    "remaining": 11
+  },
+  "cli": {
+    "version": "0.180.0-alpha.5.1",
+    "installed": true,
+    "authenticated": true,
+    "models": 9
+  }
+}

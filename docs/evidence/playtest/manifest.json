@@ -1,0 +1,74 @@
+{
+  "offline-360p.mp4": {
+    "sha256": "6adf4165f91690f5caf0635c378f8912a44b6a3e71633e384e7f33324a6e66ce",
+    "bytes": 73591
+  },
+  "recording.json": {
+    "sha256": "4685545fc779e1727f1bdaaea0f567d21fd6aeea91b29cb2087733ff91d3baa0",
+    "bytes": 6764
+  },
+  "output-specs.json": {
+    "sha256": "adfcda059aa7449be0086110b1098981b219009360d985f6ce84c3c49cf268db",
+    "bytes": 9751
+  },
+  "aliases.json": {
+    "sha256": "a0e762a89a04a0f4ad9a7fd2aec75972a00d0913af614ff3dc4814a1f961064e",
+    "bytes": 17826
+  },
+  "jelly-replay.mp4": {
+    "sha256": "3ac5ef6cc3366515decf32815bcbb0508735b90442120d1474cede397da9c079",
+    "bytes": 173228
+  },
+  "test-results.json": {
+    "sha256": "a1745d91c7a58ad5a1328460cd88f40a80044c34ff6b68874a1ae6de3431de03",
+    "bytes": 32886
+  },
+  "ending.json": {
+    "sha256": "56b4f8e1413c286f75cfe47debfb1cf016dfaa866f1a74412b6cf45c09e437ec",
+    "bytes": 18355
+  },
+  "plan-applovin.json": {
+    "sha256": "d1692e3dca4952538f026837a98aea57cecd3b9a9284d2a0cf20ff73e9f4c686",
+    "bytes": 2601
+  },
+  "plan-mintegral.json": {
+    "sha256": "a07c1b6d9a00cf73abb54bed3575fb6437aea3aad10224a1171c2f3ece024f65",
+    "bytes": 2510
+  },
+  "jelly-ending.mp4": {
+    "sha256": "c994e5dd46d31348cdc4e30b6cbedc0b1d092e72c346accfc51c952a54172662",
+    "bytes": 310736
+  },
+  "recording-panel.png": {
+    "sha256": "df436229e72a1a6456432568378c42934d4a1a823db1d1a7c160b6c35a5aaf78",
+    "bytes": 284219
+  },
+  "artifact.png": {
+    "sha256": "6c5b57426557fa7d2118db223a397e1f22fc48807d6988ee42a048318160fb61",
+    "bytes": 380897
+  },
+  "export-dialog.png": {
+    "sha256": "fd4c26b5fbfc96d81f3387c32d78f6c6618bf50f3c6aa08ce329627e93d413dc",
+    "bytes": 144660
+  },
+  "compact.png": {
+    "sha256": "bc1e5cbed6c55495e7b8fa5be68faab58efdf13356559e0e8fb184e03bcd6946",
+    "bytes": 61508
+  },
+  "jelly-before.png": {
+    "sha256": "dcbf769e6660f676d3abd171e904fa22eceac5c862afd94b1840c1ad412ff1aa",
+    "bytes": 214404
+  },
+  "jelly-after.png": {
+    "sha256": "b7874191196229acb79816674731704ad5662cbbcaf3e16a3494a1143974a0c6",
+    "bytes": 205203
+  },
+  "jelly-win.png": {
+    "sha256": "043c3ae82d8f82b189f0878161fbdda125c205deec75a23dd5e9ed57f920719d",
+    "bytes": 127663
+  },
+  "jelly-loss.png": {
+    "sha256": "afd3ca9569d65098e8c26e953305e72f7a21bb6418996215f183edfa4ba2a440",
+    "bytes": 125202
+  }
+}

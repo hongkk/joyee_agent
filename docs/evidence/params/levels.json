@@ -1,0 +1,27 @@
+{
+  "checks": [
+    "同一原生声明绑定 YAML、CSV 与 TypeScript，核对来源、规则与行选择",
+    "多文档草稿、校验、撤销重做、单检查点提交、刷新与保留无关代码",
+    "浏览器导入 YAML 并另存为 Devkit 主题 JSON 棋盘",
+    "三维视图读取 OBJ，拖动 X 轴、步长吸附、撤销、切换对象与变换落盘",
+    "二维对象形状、连接终点、防成环、断开、级联删除和撤销后保存",
+    "拒绝运行工程脚本，外部文件更新时返回 409 并保留新值"
+  ],
+  "errors": [],
+  "external": [],
+  "rejections": [
+    [
+      400,
+      "levels/verify"
+    ],
+    [
+      409,
+      "levels/transaction"
+    ]
+  ],
+  "scene": {
+    "initialX": 5,
+    "movedX": 7,
+    "matchedAxisPixels": 35
+  }
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "title": "P01 本机工程复制到标准模板，源码不共享，构建脚本与包配置保留标准版本",
+    "ms": 633.8011,
+    "status": "pass"
+  },
+  {
+    "title": "P02 下载源码 ZIP 原样导入、持久化、无自动构建",
+    "ms": 381.5749,
+    "status": "pass"
+  },
+  {
+    "title": "P03 单层包装目录与自定义主题入口生成，不执行附带的主题代码",
+    "ms": 257.7653,
+    "status": "pass"
+  },
+  {
+    "title": "P04 不接受系统路径、URL、越权工程号、重名和错误请求方法",
+    "ms": 13.0304,
+    "status": "pass"
+  },
+  {
+    "title": "P05 拒绝缺少游戏入口、不兼容 Creator、无关项目、自动安装钩子和危险配置",
+    "ms": 561.5807,
+    "status": "pass"
+  },
+  {
+    "title": "P06 ZIP 文件路径、同名冲突、符号链接属性、加密与 CRC 校验",
+    "ms": 35.0667,
+    "status": "pass"
+  },
+  {
+    "title": "P07 ZIP 数量与单项大小上限在解压前校验",
+    "ms": 313.6579,
+    "status": "pass"
+  },
+  {
+    "title": "P08 用户工程忙时拒绝复制，持久化失败时仅清理本次新目录",
+    "ms": 225.2888,
+    "status": "pass"
+  },
+  {
+    "title": "R01 tree parents and bounded panel sizing match gg/gx",
+    "ms": 0.1652,
+    "status": "pass"
+  },
+  {
+    "title": "R02 hierarchy, numeric compare and descending sort, files with unspecified sizes last",
+    "ms": 6.6049,
+    "status": "pass"
+  },
+  {
+    "title": "R03 media type, Monaco language and ignore/glsl",
+    "ms": 0.2125,
+    "status": "pass"
+  },
+  {
+    "title": "R04 import collision modes, grouped model paths, file to folder conflict and case protection",
+    "ms": 0.6486,
+    "status": "pass"
+  },
+  {
+    "title": "R05 automatic and adjacent three-way edits, empty ranges, pick both and manual resolution",
+    "ms": 0.8523,
+    "status": "pass"
+  },
+  {
+    "title": "R06 deterministic randomized one-sided, identical and repetitive line changes",
+    "ms": 8.1219,
+    "status": "pass"
+  },
+  {
+    "title": "R07 ZIP checks names, unsupported encryption and CRC before writing",
+    "ms": 3.5574,
+    "status": "pass"
+  },
+  {
+    "title": "R08 material suffix rules, channel order and directory / resolution isolation",
+    "ms": 0.6872,
+    "status": "pass"
+  },
+  {
+    "title": "R09 glTF URI and size rules, repeated references deduplicated and dependency cap",
+    "ms": 3.5598,
+    "status": "pass"
+  },
+  {
+    "title": "R10 GLB JSON and binary chunks, embedded image offsets and invalid lengths",
+    "ms": 0.3303,
+    "status": "pass"
+  },
+  {
+    "title": "R11 PCM WAV 8 / 16 bit rounding, clipping, stereo interleave and RIFF padding",
+    "ms": 1.8882,
+    "status": "pass"
+  },
+  {
+    "title": "R12 batch file limits, original image proportions and no enlargement",
+    "ms": 0.6265,
+    "status": "pass"
+  }
+]

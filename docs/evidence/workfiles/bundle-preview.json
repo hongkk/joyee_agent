@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-23T19:47:30.692Z",
+  "environment": {
+    "installed": true,
+    "node": "24.20.0",
+    "template": "3.8.6",
+    "cli": "0.2.0-beta.2",
+    "engine": "4.0.0-beta.2",
+    "devkit": "1.0.36",
+    "adsdk": "1.0.31",
+    "ads-tracking": "1.2.2"
+  },
+  "source": "09db856b02bd",
+  "restored": "39fe35a2fd56",
+  "head": "c1d5b450e2ebbdebd29497a6ce0c3e203e5eb88c",
+  "bundleBytes": 1024323,
+  "bundleSha256": "2fce7e984254b239f722d07dd1c28764c1e26f8295870ef76cb7be2eca7b4ba2",
+  "sourceHash": "34a514149693d3c738faa02800ab029e024d7d04984799b2cebb3b7c81ffdf5c",
+  "restoredSourceHash": "34a514149693d3c738faa02800ab029e024d7d04984799b2cebb3b7c81ffdf5c",
+  "identicalFiles": 76,
+  "jobsBeforeClick": 0,
+  "events": [
+    {
+      "event": "LOADING",
+      "channel": "AppLovin"
+    },
+    {
+      "event": "LOADED",
+      "channel": "AppLovin"
+    },
+    {
+      "event": "DISPLAYED",
+      "channel": "AppLovin"
+    },
+    {
+      "event": "CHALLENGE_STARTED",
+      "channel": "AppLovin"
+    }
+  ],
+  "errors": [],
+  "browser": "159.0.8154.59",
+  "build": {
+    "trigger": "网页手动点击生成预览",
+    "jobId": "d550d7c0ded9",
+    "sourceHash": "34a514149693d3c738faa02800ab029e024d7d04984799b2cebb3b7c81ffdf5c",
+    "status": "success",
+    "durationMs": 22197,
+    "reused": false
+  },
+  "bothProjectsUnchanged": true
+}

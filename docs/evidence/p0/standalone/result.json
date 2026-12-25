@@ -1,0 +1,89 @@
+{
+  "sha256": "09805019e512527a5dff3d6ea443958c4738b936e19832825d81f7328baf0dd3",
+  "checks": [
+    {
+      "mode": "mouse",
+      "files": [
+        {
+          "name": "mouse-0.png",
+          "meanPixelDifference": 0
+        },
+        {
+          "name": "mouse-1.png",
+          "meanPixelDifference": 0
+        },
+        {
+          "name": "mouse-2.png",
+          "meanPixelDifference": 0
+        },
+        {
+          "name": "mouse-3.png",
+          "meanPixelDifference": 0
+        },
+        {
+          "name": "mouse-4.png",
+          "meanPixelDifference": 0
+        },
+        {
+          "name": "mouse-5.png",
+          "meanPixelDifference": 0
+        },
+        {
+          "name": "mouse-6.png",
+          "meanPixelDifference": 0
+        }
+      ],
+      "events": [
+        "playcraftInit",
+        "playcraftFinish",
+        "playcraftFinish",
+        "playcraftFinish",
+        "playcraftFinish",
+        "open"
+      ]
+    },
+    {
+      "mode": "touch",
+      "files": [
+        {
+          "name": "touch-0.png",
+          "meanPixelDifference": 0
+        },
+        {
+          "name": "touch-1.png",
+          "meanPixelDifference": 0
+        },
+        {
+          "name": "touch-2.png",
+          "meanPixelDifference": 0
+        },
+        {
+          "name": "touch-3.png",
+          "meanPixelDifference": 0
+        },
+        {
+          "name": "touch-4.png",
+          "meanPixelDifference": 0
+        },
+        {
+          "name": "touch-5.png",
+          "meanPixelDifference": 0
+        },
+        {
+          "name": "touch-6.png",
+          "meanPixelDifference": 0
+        }
+      ],
+      "events": [
+        "playcraftInit",
+        "playcraftFinish",
+        "playcraftFinish",
+        "playcraftFinish",
+        "playcraftFinish",
+        "open"
+      ]
+    }
+  ],
+  "errors": [],
+  "blocked": []
+}

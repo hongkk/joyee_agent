@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>PlayCraft · 本地工作台</title>
+    <link rel="icon" href="/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/ui.css" />
+    <script defer src="/icons.js"></script>
+    <script defer src="/studio.js"></script>
+  </head>
+  <body>
+    <div class="shell" id="shell">
+      <div id="veil" data-action="dismiss" hidden></div>
+      <aside class="side" aria-label="主导航">
+        <header class="brand">
+          <img src="/logo.svg" alt="" width="35" height="35" />PlayCraft<span>LOCAL</span>
+        </header>
+        <div class="projectBox">
+          <button type="button" id="project" data-action="projects" aria-haspopup="true">
+            <img src="/jelly.svg" width="36" height="36" alt="" /><span class="projectLabel"
+              ><b>加载中</b><small>Cocos Creator</small></span
+            ><i data-i="swap"></i>
+          </button>
+          <button class="new" data-action="new"><i data-i="plus"></i>新建工程</button>
+        </div>
+        <div class="sideLabel">工作区</div>
+        <nav id="nav">
+          <button data-page="preview" class="chosen"><i data-i="preview"></i>游戏预览</button>
+          <button data-page="files"><i data-i="folder"></i>工程文件</button>
+          <button data-page="tracking">
+            <i data-i="tracking"></i>埋点验证<span id="trackDot" hidden></span>
+          </button>
+          <button data-page="history">
+            <i data-i="history"></i>构建记录<span class="count" id="buildCount">0</span>
+          </button>
+        </nav>
+        <footer>
+          <button data-action="guide"><i data-i="guide"></i>使用指南</button>
+          <button data-action="env">
+            <i data-i="screen"></i>环境检查<span id="envDot" class="light"></span>
+          </button>
+          <div class="footnote">
+            <span id="service"><b class="light"></b>正在连接</span><span>v0.1.0</span>
+          </div>
+        </footer>
+      </aside>
+      <main class="main">
+        <header class="top">
+          <button class="icon burger" data-action="menu" aria-label="展开导航"><i data-i="menu"></i></button>
+          <h1 id="mainTitle">游戏预览</h1>
+          <div id="status" class="status" role="status">正在连接</div>
+          <div class="spacer"></div>
+          <a class="btn neutral" id="srcZip" title="下载完整工程源码 ZIP"
+            ><i data-i="code"></i><span>下载源码</span></a
+          >
+          <button class="btn build" id="compile" data-action="compile" title="使用 Cocos CLI 完整编译">
+            <i data-i="refresh"></i><span>重新编译</span>
+          </button>
+          <button class="btn accent mobileSettings" data-action="inspector">
+            <i data-i="options"></i><span>导出</span>
+          </button>
+        </header>
+        <div id="notice" hidden></div>
+        <section id="studio">
+          <section class="stage" id="stage" aria-label="游戏设备预览">
+            <button class="host" id="host" data-action="hosts" title="切换试玩渠道"></button>
+            <div class="playArea" id="playArea">
+              <div class="device" id="device" hidden>
+                <div class="screen" id="screen"></div>
+              </div>
+              <div class="placeholder" id="placeholder">
+                <div class="loader"></div>
+                正在连接本地服务
+              </div>
+            </div>
+            <div class="toolBox">
+              <div class="toolbar">
+                <button class="icon on" data-action="portrait" title="竖屏" aria-label="竖屏">
+                  <i data-i="phone"></i>
+                </button>
+                <button class="icon" data-action="landscape" title="横屏" aria-label="横屏">
+                  <i data-i="landscape"></i>
+                </button>
+                <b class="divide"></b>
+                <button data-action="device" id="size" title="设备尺寸">
+                  390 × 760<i data-i="down"></i>
+                </button>
+                <b class="divide"></b>
+                <button class="icon" data-action="reload" title="重启游戏" aria-label="重启游戏">
+                  <i data-i="refresh"></i>
+                </button>
+                <button class="icon" data-action="full" id="full" title="全屏预览" aria-label="全屏预览">
+                  <i data-i="full"></i>
+                </button>
+              </div>
+            </div>
+          </section>
+          <aside id="inspector" aria-label="工程工具">
+            <header class="inspectorTitle" id="inspectorTitle"></header>
+            <div class="inspectorBody" id="inspectorBody"></div>
+            <footer class="inspectorFooter" id="inspectorFooter"></footer>
+          </aside>
+        </section>
+        <section id="other" hidden></section>
+      </main>
+    </div>
+    <div id="popup" hidden></div>
+    <dialog id="dialog" aria-labelledby="dialogTitle"></dialog>
+    <div id="toasts" role="status" aria-live="polite"></div>
+  </body>
+</html>

@@ -1,0 +1,410 @@
+{
+  "width": 375,
+  "height": 667,
+  "frames": [
+    {
+      "atMs": 0,
+      "actualAtMs": 0,
+      "uniform": false,
+      "file": "web-mobile-0.png",
+      "bytes": 61311,
+      "sha256": "02a262f82df06bea0e254ee6b1c818515b5ddb2222e36b65e82f186349c6c0c2"
+    },
+    {
+      "atMs": 760,
+      "actualAtMs": 764,
+      "uniform": false,
+      "file": "web-mobile-1.png",
+      "bytes": 58451,
+      "sha256": "f09ce0c98b563fda530c08299a4b7a35725c43682a74bc4e60af85b6033b86b5"
+    },
+    {
+      "atMs": 1560,
+      "actualAtMs": 1573,
+      "uniform": false,
+      "file": "web-mobile-2.png",
+      "bytes": 54564,
+      "sha256": "484130fcf177bc6463348318ed762784c76ec0bcea12a94128027b6a20300bad"
+    },
+    {
+      "atMs": 2360,
+      "actualAtMs": 2370,
+      "uniform": false,
+      "file": "web-mobile-3.png",
+      "bytes": 54451,
+      "sha256": "5097418945319c5caa72fa49b05de9bed0ebf5572613506832b6f6e6adb07ab7"
+    },
+    {
+      "atMs": 3160,
+      "actualAtMs": 3163,
+      "uniform": false,
+      "file": "web-mobile-4.png",
+      "bytes": 57667,
+      "sha256": "263b64c0190e8deaa4b93ee86dd4168dd45548b6a46584406771272d0f24f844"
+    },
+    {
+      "atMs": 3960,
+      "actualAtMs": 3973,
+      "uniform": false,
+      "file": "web-mobile-5.png",
+      "bytes": 57643,
+      "sha256": "74d9b8f1a04e7b6105dcae3a9827a89ead46584e16357b87a6f5bf681d31563e"
+    },
+    {
+      "atMs": 4760,
+      "actualAtMs": 4762,
+      "uniform": false,
+      "file": "web-mobile-6.png",
+      "bytes": 58834,
+      "sha256": "74e9432546c599c03c0e5720ba5df62efc96795b8bba974c9814ce0687b1dca6"
+    },
+    {
+      "atMs": 5560,
+      "actualAtMs": 5568,
+      "uniform": false,
+      "file": "web-mobile-7.png",
+      "bytes": 57528,
+      "sha256": "c9d3e52bebefb8154627cdf34e8f364100c92eb68208607b6033a59f9390fa37"
+    },
+    {
+      "atMs": 6360,
+      "actualAtMs": 6363,
+      "uniform": false,
+      "file": "web-mobile-8.png",
+      "bytes": 58072,
+      "sha256": "0de980b8664d4569fc5cde7d20107b47b3b9960cdd7cad26cd92b408793db525"
+    },
+    {
+      "atMs": 7160,
+      "actualAtMs": 7169,
+      "uniform": false,
+      "file": "web-mobile-9.png",
+      "bytes": 56816,
+      "sha256": "e6127e4c1273cc2c9cc321340f62cf4f04b5defd4f027075f7aafa537a56b83b"
+    },
+    {
+      "atMs": 7960,
+      "actualAtMs": 7963,
+      "uniform": false,
+      "file": "web-mobile-10.png",
+      "bytes": 63347,
+      "sha256": "b2c0ea7311ffffc4feea585a8a964d1b7bfee9dd029755ef0b276208e177fa57"
+    },
+    {
+      "atMs": 9560,
+      "actualAtMs": 9564,
+      "uniform": false,
+      "file": "web-mobile-11.png",
+      "bytes": 58168,
+      "sha256": "53ebf2cbefbbdeb38bc7afbfd71f05f6bbdc14612a76af1f0f71af347b54b9f8"
+    }
+  ],
+  "actions": [
+    {
+      "type": "tap",
+      "x": 0.5,
+      "y": 0.76,
+      "atMs": 300,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.75,
+      "y": 0.58,
+      "atMs": 1100,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.5,
+      "y": 0.82,
+      "atMs": 1900,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.5,
+      "y": 0.7,
+      "atMs": 2700,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.25,
+      "y": 0.53,
+      "atMs": 3500,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.75,
+      "y": 0.53,
+      "atMs": 4300,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.25,
+      "y": 0.53,
+      "atMs": 5100,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.75,
+      "y": 0.53,
+      "atMs": 5900,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.25,
+      "y": 0.53,
+      "atMs": 6700,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.75,
+      "y": 0.53,
+      "atMs": 7500,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.5,
+      "y": 0.82,
+      "atMs": 8300,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.5,
+      "y": 0.7,
+      "atMs": 9100,
+      "durationMs": 140
+    }
+  ],
+  "events": [
+    {
+      "name": "playcraftInit",
+      "source": "playcraftInit",
+      "atMs": 0
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 345
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 522
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 522
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 1129
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 1284
+    },
+    {
+      "name": "playcraftFinish",
+      "source": "playcraftFinish",
+      "atMs": 1284
+    },
+    {
+      "name": "playcraftFinish",
+      "source": "playcraftFinish",
+      "atMs": 1284
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 1284
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 1930
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 2082
+    },
+    {
+      "name": "open",
+      "source": "captureHost",
+      "atMs": 2082
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 2082
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 2729
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 2901
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 2901
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 3525
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 3699
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 3699
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 4311
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 4482
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 4482
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 5133
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 5279
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 5279
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 5930
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 6096
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 6096
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 6726
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 6880
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 6880
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 7531
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 7699
+    },
+    {
+      "name": "playcraftFinish",
+      "source": "playcraftFinish",
+      "atMs": 7699
+    },
+    {
+      "name": "playcraftFinish",
+      "source": "playcraftFinish",
+      "atMs": 7699
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 7699
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 8329
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 8482
+    },
+    {
+      "name": "open",
+      "source": "captureHost",
+      "atMs": 8482
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 8482
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 9145
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 9323
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 9323
+    }
+  ],
+  "warnings": [
+    "构建内有资源缺失、超限或文件类型不受支持。",
+    "已拦截页面打开链接或下载的请求。"
+  ],
+  "pointerType": "mouse"
+}

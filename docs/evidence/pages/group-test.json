@@ -1,0 +1,735 @@
+{
+  "checks": [
+    "同一独立工程单渠道导出 11 次，逐个核对下载的文件与构建报告",
+    "首屏总数 11，按新到旧展示 10 组，只展开最新组和唯一的渠道行",
+    "首屏全选下载恰好包含已加载的 10 组",
+    "加载更多后无重复或缺失，原 10 组保持勾选，新增组默认未选",
+    "分组与渠道行勾选同步，折叠后仍能跨首尾下载",
+    "渠道筛选排除已隐藏选择，导出清单与筛选范围一致",
+    "同渠道筛选后的本机分享只包含剩余选择，撤回后列表为空",
+    "按名称和构建编号查找未加载的第 11 组，组合条件和清除后总量正确",
+    "统计按钮与状态过滤联动，切换工作区范围恢复十组分页",
+    "网格模式按独立创意名称识别 11 组，切回表格后保留首尾选择",
+    "真实封面队列并发不超过两张，切换过程中允许下载，回到网格可读到全部 11 张",
+    "桌面与触屏宽度下表格独立横向滚动，加载更多、切换展开和打开详情均保持对应记录"
+  ],
+  "errors": [],
+  "builds": [
+    {
+      "number": 1,
+      "id": "1c171e05d6c8",
+      "created": 1798058838057,
+      "channel": "applovin",
+      "buildName": "月港点灯 · 引航 01",
+      "version": "1.0.1",
+      "format": "html",
+      "bytes": 814469,
+      "sha256": "b8317c05cda5ca774e0b90b384cc22dd85dd7a187b036c030aa5de8823bf3098",
+      "reused": false
+    },
+    {
+      "number": 2,
+      "id": "94e1f2a253f9",
+      "created": 1798058870141,
+      "channel": "google",
+      "buildName": "月港点灯 · 引航 02",
+      "version": "1.0.2",
+      "format": "zip",
+      "bytes": 600976,
+      "sha256": "193ba785e0149f6fb8c6bfa41ff4ac5eb99627c525a288e131ff110bd632c2d1",
+      "reused": true
+    },
+    {
+      "number": 3,
+      "id": "5be21a5c3798",
+      "created": 1798058873055,
+      "channel": "applovin",
+      "buildName": "月港点灯 · 引航 03",
+      "version": "1.0.3",
+      "format": "html",
+      "bytes": 814469,
+      "sha256": "518f9cb9a65d99b3480af61089043e35fe2c0d091260e962cca546aef10388ce",
+      "reused": true
+    },
+    {
+      "number": 4,
+      "id": "9c02bfc96e0c",
+      "created": 1798058875019,
+      "channel": "google",
+      "buildName": "月港点灯 · 引航 04",
+      "version": "1.0.4",
+      "format": "zip",
+      "bytes": 600973,
+      "sha256": "77c547c18113bfc37bfb4e8f61e9ff8365a7fbc08b59bb0a15f5a9f5bab69016",
+      "reused": true
+    },
+    {
+      "number": 5,
+      "id": "f9a6338fe765",
+      "created": 1798058877899,
+      "channel": "applovin",
+      "buildName": "月港点灯 · 引航 05",
+      "version": "1.0.5",
+      "format": "html",
+      "bytes": 814465,
+      "sha256": "d6c061ea21aa39adbf278aa3d8078a9bb594500599231a61e1b3129677ae15ea",
+      "reused": true
+    },
+    {
+      "number": 6,
+      "id": "ec5a0b1f3b85",
+      "created": 1798058880769,
+      "channel": "google",
+      "buildName": "月港点灯 · 引航 06",
+      "version": "1.0.6",
+      "format": "zip",
+      "bytes": 600957,
+      "sha256": "1f19f4eec3dc194649595baceefc2afd6b202b77838eee8e4d9e6aada7e10909",
+      "reused": true
+    },
+    {
+      "number": 7,
+      "id": "783fd51b02fb",
+      "created": 1798058883644,
+      "channel": "applovin",
+      "buildName": "月港点灯 · 引航 07",
+      "version": "1.0.7",
+      "format": "html",
+      "bytes": 814465,
+      "sha256": "2f7b66a53d496e76f7ec32565582e411b59c8975214d0efc8ffa7c286ab4adee",
+      "reused": true
+    },
+    {
+      "number": 8,
+      "id": "0c12ac32b7e0",
+      "created": 1798058885610,
+      "channel": "google",
+      "buildName": "月港点灯 · 引航 08",
+      "version": "1.0.8",
+      "format": "zip",
+      "bytes": 600991,
+      "sha256": "c3581492964ca6674e07028a5aa8ad6755b8074b8e926d69ac25b73648e744bf",
+      "reused": true
+    },
+    {
+      "number": 9,
+      "id": "0597811687f9",
+      "created": 1798058888513,
+      "channel": "applovin",
+      "buildName": "月港点灯 · 引航 09",
+      "version": "1.0.9",
+      "format": "html",
+      "bytes": 814469,
+      "sha256": "ed732b4cab0662858061c11be33368e0864f560a92095f3bff9698a1465361e3",
+      "reused": true
+    },
+    {
+      "number": 10,
+      "id": "777517c63f8d",
+      "created": 1798058891407,
+      "channel": "google",
+      "buildName": "月港点灯 · 引航 10",
+      "version": "1.0.10",
+      "format": "zip",
+      "bytes": 600990,
+      "sha256": "8a13a0e2015fd270f4628a813501e928080d5e924faa5532f8c9d3648e3b4edf",
+      "reused": true
+    },
+    {
+      "number": 11,
+      "id": "5882614928ea",
+      "created": 1798058894287,
+      "channel": "applovin",
+      "buildName": "月港点灯 · 引航 11",
+      "version": "1.0.11",
+      "format": "html",
+      "bytes": 814469,
+      "sha256": "b713e838aa8d536a49a63ab61187664094d7cc7c22f5383bbeafcd16c6981a39",
+      "reused": true
+    }
+  ],
+  "selections": [
+    {
+      "label": "首屏全选",
+      "count": 10,
+      "jobs": [
+        "5882614928ea",
+        "777517c63f8d",
+        "0597811687f9",
+        "0c12ac32b7e0",
+        "783fd51b02fb",
+        "ec5a0b1f3b85",
+        "f9a6338fe765",
+        "9c02bfc96e0c",
+        "5be21a5c3798",
+        "94e1f2a253f9"
+      ],
+      "matchingDigests": 10
+    },
+    {
+      "label": "全部加载后勾选末组",
+      "count": 11,
+      "jobs": [
+        "5882614928ea",
+        "777517c63f8d",
+        "0597811687f9",
+        "0c12ac32b7e0",
+        "783fd51b02fb",
+        "ec5a0b1f3b85",
+        "f9a6338fe765",
+        "9c02bfc96e0c",
+        "5be21a5c3798",
+        "94e1f2a253f9",
+        "1c171e05d6c8"
+      ],
+      "matchingDigests": 11
+    },
+    {
+      "label": "首尾两组折叠",
+      "count": 2,
+      "jobs": [
+        "5882614928ea",
+        "1c171e05d6c8"
+      ],
+      "matchingDigests": 2
+    },
+    {
+      "label": "保留筛选内一组",
+      "count": 1,
+      "jobs": [
+        "777517c63f8d"
+      ],
+      "matchingDigests": 1
+    },
+    {
+      "label": "全部 Google",
+      "count": 5,
+      "jobs": [
+        "777517c63f8d",
+        "0c12ac32b7e0",
+        "ec5a0b1f3b85",
+        "9c02bfc96e0c",
+        "94e1f2a253f9"
+      ],
+      "matchingDigests": 5
+    },
+    {
+      "label": "网格切换后首尾组",
+      "count": 2,
+      "jobs": [
+        "5882614928ea",
+        "1c171e05d6c8"
+      ],
+      "matchingDigests": 2
+    }
+  ],
+  "filters": [
+    {
+      "label": "Google",
+      "total": 5,
+      "first": [
+        "777517c63f8d",
+        "0c12ac32b7e0",
+        "ec5a0b1f3b85",
+        "9c02bfc96e0c",
+        "94e1f2a253f9"
+      ],
+      "expanded": [
+        "777517c63f8d:google"
+      ]
+    },
+    {
+      "label": "AppLovin",
+      "total": 6,
+      "first": [
+        "5882614928ea",
+        "0597811687f9",
+        "783fd51b02fb",
+        "f9a6338fe765",
+        "5be21a5c3798",
+        "1c171e05d6c8"
+      ],
+      "expanded": [
+        "5882614928ea:applovin"
+      ]
+    },
+    {
+      "label": "全部渠道",
+      "total": 11,
+      "first": [
+        "5882614928ea",
+        "777517c63f8d",
+        "0597811687f9",
+        "0c12ac32b7e0",
+        "783fd51b02fb",
+        "ec5a0b1f3b85",
+        "f9a6338fe765",
+        "9c02bfc96e0c",
+        "5be21a5c3798",
+        "94e1f2a253f9"
+      ],
+      "expanded": [
+        "5882614928ea:applovin"
+      ]
+    },
+    {
+      "label": "完整创意名",
+      "total": 1,
+      "first": [
+        "1c171e05d6c8"
+      ],
+      "expanded": [
+        "1c171e05d6c8:applovin"
+      ]
+    },
+    {
+      "label": "创意名和构建编号",
+      "total": 1,
+      "first": [
+        "1c171e05d6c8"
+      ],
+      "expanded": [
+        "1c171e05d6c8:applovin"
+      ]
+    },
+    {
+      "label": "不匹配的渠道",
+      "total": 0,
+      "first": [],
+      "expanded": []
+    },
+    {
+      "label": "清除筛选",
+      "total": 11,
+      "first": [
+        "5882614928ea",
+        "777517c63f8d",
+        "0597811687f9",
+        "0c12ac32b7e0",
+        "783fd51b02fb",
+        "ec5a0b1f3b85",
+        "f9a6338fe765",
+        "9c02bfc96e0c",
+        "5be21a5c3798",
+        "94e1f2a253f9"
+      ],
+      "expanded": [
+        "5882614928ea:applovin"
+      ]
+    },
+    {
+      "label": "失败",
+      "total": 0,
+      "first": [],
+      "expanded": []
+    },
+    {
+      "label": "成功",
+      "total": 11,
+      "first": [
+        "5882614928ea",
+        "777517c63f8d",
+        "0597811687f9",
+        "0c12ac32b7e0",
+        "783fd51b02fb",
+        "ec5a0b1f3b85",
+        "f9a6338fe765",
+        "9c02bfc96e0c",
+        "5be21a5c3798",
+        "94e1f2a253f9"
+      ],
+      "expanded": [
+        "5882614928ea:applovin"
+      ]
+    },
+    {
+      "label": "团队构建",
+      "total": 11,
+      "first": [
+        "5882614928ea",
+        "777517c63f8d",
+        "0597811687f9",
+        "0c12ac32b7e0",
+        "783fd51b02fb",
+        "ec5a0b1f3b85",
+        "f9a6338fe765",
+        "9c02bfc96e0c",
+        "5be21a5c3798",
+        "94e1f2a253f9"
+      ],
+      "expanded": [
+        "5882614928ea:applovin"
+      ]
+    }
+  ],
+  "viewports": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "touchPoints": 0,
+      "pageOverflow": 0,
+      "tableOverflow": 486,
+      "offsetAfterLoad": 486
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touchPoints": 1,
+      "pageOverflow": 0,
+      "tableOverflow": 1264,
+      "offsetAfterLoad": 1264
+    }
+  ],
+  "project": {
+    "kind": "moon",
+    "sourceHash": "da5638b88c0837ba1741b128e0a975c239e550105c344030bc22bb6249bf1c8b",
+    "settingsUsed": 11,
+    "uniqueJobIds": 11,
+    "sha256Checked": 11,
+    "cacheReused": 10,
+    "totalBytes": 7891693
+  },
+  "layout": {
+    "viewport": [
+      2552,
+      1274
+    ],
+    "zoom": 1,
+    "stats": [
+      288,
+      115,
+      2222,
+      130
+    ],
+    "filters": [
+      288,
+      270,
+      2222,
+      36
+    ],
+    "table": [
+      288,
+      331,
+      2222,
+      684
+    ],
+    "header": [
+      288,
+      331,
+      2222,
+      47
+    ],
+    "first": [
+      288,
+      378,
+      2222,
+      57
+    ],
+    "file": [
+      288,
+      435,
+      2222,
+      66
+    ],
+    "groups": [
+      [
+        288,
+        378,
+        2222,
+        57
+      ],
+      [
+        288,
+        501,
+        2222,
+        57
+      ],
+      [
+        288,
+        558,
+        2222,
+        57
+      ],
+      [
+        288,
+        615,
+        2222,
+        57
+      ],
+      [
+        288,
+        672,
+        2222,
+        57
+      ],
+      [
+        288,
+        729,
+        2222,
+        57
+      ],
+      [
+        288,
+        786,
+        2222,
+        57
+      ],
+      [
+        288,
+        843,
+        2222,
+        57
+      ],
+      [
+        288,
+        900,
+        2222,
+        57
+      ],
+      [
+        288,
+        957,
+        2222,
+        57
+      ]
+    ],
+    "more": [
+      1354,
+      1070,
+      90,
+      36
+    ],
+    "footer": [
+      1112,
+      1198,
+      262,
+      18
+    ],
+    "panel": [
+      288,
+      331,
+      2222,
+      807
+    ],
+    "columns": [
+      288,
+      356,
+      697,
+      974,
+      1191,
+      1340,
+      1464,
+      1637,
+      1835,
+      1959,
+      2108,
+      2331,
+      2430
+    ],
+    "horizontalOverflow": 0,
+    "tableOverflow": 0
+  },
+  "firstPage": {
+    "jobs": [
+      "5882614928ea",
+      "777517c63f8d",
+      "0597811687f9",
+      "0c12ac32b7e0",
+      "783fd51b02fb",
+      "ec5a0b1f3b85",
+      "f9a6338fe765",
+      "9c02bfc96e0c",
+      "5be21a5c3798",
+      "94e1f2a253f9"
+    ],
+    "shown": 10,
+    "expanded": [
+      "5882614928ea:applovin"
+    ],
+    "total": 11,
+    "hasMore": true
+  },
+  "geometry": {
+    "reference": "docs/evidence/reference/playables-full.jpg",
+    "method": "脱敏原图人工读数与 Chromium 1 倍缩放取整后 DOM 外框对照",
+    "labels": [
+      "左缘 X",
+      "上沿 Y",
+      "宽",
+      "高"
+    ],
+    "columns": "13 列左缘 X",
+    "source": {
+      "stats": [
+        288,
+        115,
+        2222,
+        130
+      ],
+      "filters": [
+        288,
+        270,
+        2222,
+        36
+      ],
+      "header": [
+        288,
+        331,
+        2222,
+        47
+      ],
+      "first": [
+        288,
+        378,
+        2222,
+        57
+      ],
+      "file": [
+        288,
+        435,
+        2222,
+        66
+      ],
+      "more": [
+        1354,
+        1070,
+        90,
+        36
+      ],
+      "panel": [
+        288,
+        331,
+        2222,
+        807
+      ],
+      "columns": [
+        288,
+        356,
+        697,
+        975,
+        1192,
+        1340,
+        1464,
+        1637,
+        1835,
+        1959,
+        2108,
+        2331,
+        2430
+      ]
+    },
+    "delta": {
+      "stats": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "filters": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "header": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "first": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "file": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "more": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "panel": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "columns": [
+        0,
+        0,
+        0,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "tolerance": 4,
+    "measured": 41,
+    "passed": 41,
+    "maxDelta": 1,
+    "excluded": "原站第六、第九组带重跑图标，影响后续行位置。不同状态及遮挡区域未纳入测点。"
+  },
+  "loaded": {
+    "jobs": [
+      "5882614928ea",
+      "777517c63f8d",
+      "0597811687f9",
+      "0c12ac32b7e0",
+      "783fd51b02fb",
+      "ec5a0b1f3b85",
+      "f9a6338fe765",
+      "9c02bfc96e0c",
+      "5be21a5c3798",
+      "94e1f2a253f9",
+      "1c171e05d6c8"
+    ],
+    "shown": 11,
+    "distinct": 11,
+    "hasMore": false
+  },
+  "localShare": {
+    "count": 1,
+    "channel": "applovin",
+    "jobId": "5882614928ea",
+    "revoked": true
+  },
+  "thumbnails": {
+    "cachedAtStart": 0,
+    "peak": 2,
+    "pendingWhenLeaving": 2,
+    "selectedZipMs": 267,
+    "rendered": 11,
+    "matchingJobs": [
+      "5882614928ea",
+      "777517c63f8d",
+      "0597811687f9",
+      "0c12ac32b7e0",
+      "783fd51b02fb",
+      "ec5a0b1f3b85",
+      "f9a6338fe765",
+      "9c02bfc96e0c",
+      "5be21a5c3798",
+      "94e1f2a253f9",
+      "1c171e05d6c8"
+    ]
+  },
+  "checkedAt": "2026-12-23T20:56:26.864Z"
+}

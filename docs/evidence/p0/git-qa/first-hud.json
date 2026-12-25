@@ -1,0 +1,47 @@
+{
+  "goal": 35,
+  "turns": 15,
+  "remaining": 14,
+  "results": [],
+  "attempts": [],
+  "shots": [
+    "first-before.png",
+    "first-after.png"
+  ],
+  "readings": {
+    "before": {
+      "width": 390,
+      "height": 844,
+      "kind": "goal",
+      "value": 35,
+      "text": "0 / 35",
+      "score": 0.9441,
+      "second": {
+        "value": 36,
+        "text": "0 / 36",
+        "score": 0.93
+      },
+      "confident": true
+    },
+    "after": {
+      "width": 390,
+      "height": 844,
+      "kind": "remaining",
+      "value": 14,
+      "text": "剩余 14 步",
+      "score": 0.9306,
+      "second": {
+        "value": 18,
+        "text": "剩余 18 步",
+        "score": 0.9064
+      },
+      "confident": true
+    }
+  },
+  "events": [
+    "LOADING",
+    "LOADED",
+    "DISPLAYED",
+    "CHALLENGE_STARTED"
+  ]
+}

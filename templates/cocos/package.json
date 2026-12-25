@@ -1,0 +1,24 @@
+{
+    "name": "playable-template-cocos",
+    "type": "3d",
+    "version": "1.0.0",
+    "uuid": "6920cc00-fbd8-4f95-847a-318eb39c15d1",
+    "creator": {
+        "version": "3.8.6"
+    },
+    "description": "Cocos Creator 3.8 playable template based on @playcraft/adsdk",
+    "scripts": {
+        "dev": "playable-scripts dev",
+        "dev:compile": "playable-scripts dev compile",
+        "build": "playable-scripts build",
+        "pack:html": "playable-scripts build facebook",
+        "pack-to-playcraft-template-zip": "playable-scripts pack",
+        "builds": "playable-scripts builds"
+    },
+    "dependencies": {
+        "@playcraft/adsdk": "latest"
+    },
+    "devDependencies": {
+        "@playcraft/devkit": "latest"
+    }
+}

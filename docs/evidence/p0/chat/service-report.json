@@ -1,0 +1,241 @@
+{
+  "scope": "PlayCraft local HTTP service and full portal with a test-only model transport. No real CLI or build.",
+  "when": "2026-12-24T04:33:15.022Z",
+  "projectHome": ".local\\p0-chat\\service-7Lgc83",
+  "modelCalls": 12,
+  "requests": [
+    "turn",
+    "steer",
+    "new",
+    "select",
+    "turn",
+    "interrupt",
+    "turn",
+    "respond",
+    "turn",
+    "respond",
+    "new",
+    "turn",
+    "select",
+    "retryCli",
+    "archive",
+    "restoreSession",
+    "turn",
+    "turn",
+    "new",
+    "new",
+    "turn",
+    "fork",
+    "rename",
+    "compact",
+    "turn",
+    "turn",
+    "steer",
+    "new",
+    "select",
+    "select",
+    "new",
+    "turn"
+  ],
+  "results": [
+    {
+      "name": "S01 主界面加载，打开隔离工程，文件与文本附件",
+      "pass": true
+    },
+    {
+      "name": "S02 连续触发提交，真实文件上下文与附件传入同一回合",
+      "pass": true
+    },
+    {
+      "name": "S03 执行中刷新，续接事件流，保持固定文件与原请求",
+      "pass": true
+    },
+    {
+      "name": "S04 多标签页观察、补充要求与回合关联",
+      "pass": true
+    },
+    {
+      "name": "S05 浏览器离线再恢复，已结束任务无重复执行",
+      "pass": true
+    },
+    {
+      "name": "S06 停止执行再重试，旧回合关闭，新回合请求编号不同",
+      "pass": true
+    },
+    {
+      "name": "S07 问答卡片，补充答案进入后续模型输入",
+      "pass": true
+    },
+    {
+      "name": "S08 真实拟议差异，拒绝修改后工程哈希不变",
+      "pass": true
+    },
+    {
+      "name": "S09 新会话引用旧对话，草稿和会话隔离",
+      "pass": true
+    },
+    {
+      "name": "S10 服务重启、历史与附件恢复",
+      "pass": true
+    },
+    {
+      "name": "S11 模型账户异常与主动重检",
+      "pass": true
+    },
+    {
+      "name": "S12 隔离工程与浏览器错误检查",
+      "pass": true
+    },
+    {
+      "name": "S13 归档和恢复会话，不丢消息",
+      "pass": true
+    },
+    {
+      "name": "S14 从实际技能目录按名称选择，传入锁定版本",
+      "pass": true
+    },
+    {
+      "name": "S15 /review 读取真实 Git 差异，包含尚未跟踪的新增文件",
+      "pass": true
+    },
+    {
+      "name": "S16 跨项目新会话与原项目草稿隔离",
+      "pass": true
+    },
+    {
+      "name": "S17 原截图尺寸和窄窗口下的完整主界面、输入框与菜单",
+      "pass": true
+    },
+    {
+      "name": "S18 使用未安装 CLI 的真实运行时路径，阻断发送并保留草稿",
+      "pass": true
+    },
+    {
+      "name": "S19 运行时恢复，创建会话分支、重命名与压缩，原记录不变",
+      "pass": true
+    },
+    {
+      "name": "S20 图片规范帧逐字节进入模型输入，计划模式拦截写文件和编译",
+      "pass": true
+    },
+    {
+      "name": "S21 补充成功后丢失 HTTP 响应，按 SSE 回执清空草稿且只追加一次",
+      "pass": true
+    },
+    {
+      "name": "S22 完整网站核对权限、模型菜单尺寸与标题栏悬浮提示",
+      "pass": true
+    },
+    {
+      "name": "S23 从搜索结果打开已有分支，键盘新建并恢复独立草稿",
+      "pass": true
+    },
+    {
+      "name": "S24 计划完成后用 Tab 填写后续草稿，未额外调用模型或生成构建",
+      "pass": true
+    },
+    {
+      "name": "S25 下载源码包时发生失败，重试获得真实 ZIP 并核对工程文件",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "screenshots": [
+    "service-start.png",
+    "service-running.png",
+    "service-disconnect.png",
+    "service-approval.png",
+    "service-restored.png",
+    "service-skill.png",
+    "service-wide.png",
+    "service-menu-top.png",
+    "service-menu-bottom.png",
+    "service-narrow.png",
+    "service-offline.png",
+    "service-permission.png",
+    "service-model.png",
+    "service-header.png",
+    "service-search.png",
+    "service-prediction.png"
+  ],
+  "geometry": {
+    ".chat-header": {
+      "x": 533,
+      "y": 12,
+      "width": 2007,
+      "height": 40
+    },
+    ".chat-composer": {
+      "x": 1024.5,
+      "y": 1086,
+      "width": 1024,
+      "height": 152
+    },
+    "#chat-input": {
+      "x": 1036.5,
+      "y": 1098,
+      "width": 1000,
+      "height": 88
+    },
+    ".chat-bubble": {
+      "x": 1667.5,
+      "y": 76,
+      "width": 381,
+      "height": 53.5
+    },
+    ".chat-slot-reply": {
+      "x": 1024.5,
+      "y": 202.5,
+      "width": 1024,
+      "height": 26.25
+    },
+    "#chat-send": {
+      "x": 2004.5,
+      "y": 1194,
+      "width": 32,
+      "height": 32
+    },
+    "#chat-menu": {
+      "x": 1037,
+      "y": 859,
+      "width": 400,
+      "height": 330
+    },
+    "#chat-send@390": {
+      "x": 337,
+      "y": 712,
+      "width": 32,
+      "height": 32
+    },
+    "#permission": {
+      "x": 1073,
+      "y": 935,
+      "width": 288,
+      "height": 247
+    },
+    "#model": {
+      "x": 1682,
+      "y": 1097,
+      "width": 278,
+      "height": 85
+    },
+    "#chat-control-hint": {
+      "x": 2446,
+      "y": 56,
+      "width": 98,
+      "height": 30
+    },
+    "#search": {
+      "x": 956,
+      "y": 144,
+      "width": 640,
+      "height": 292.5
+    },
+    "#prediction": {
+      "x": 1024.5,
+      "y": 1079,
+      "width": 1024,
+      "height": 152
+    }
+  }
+}

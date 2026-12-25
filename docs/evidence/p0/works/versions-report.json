@@ -1,0 +1,50 @@
+{
+  "projectId": "8b8dec7b2d1e",
+  "checks": [
+    "源码过期、真实构建失败与保留上次已操作的 iframe",
+    "新产物损坏时保留旧画面，下载、版本选择与来源保持一致",
+    "修复为目标 35 和 15 步后，按新构建编号切版并真实点击",
+    "历史版本、固定选择与查看最新",
+    "产物校验失败不覆盖当前画面，恢复字节后重试通过",
+    "取消运行中任务并保留最近成功版本",
+    "切项目不串画面与构建编号，切回恢复最新作品"
+  ],
+  "first": "cdf077ce182b",
+  "failed": "6a4d82abb2e0",
+  "failedReason": "❌ 缺少必须的埋点方法: onPlaycraftChallengeStart (挑战开始（首次用户交互）)",
+  "latest": "173a8ed51973",
+  "sourceHash": "0ea6237f5a999279978059f7447390b7ec5aaf1166adc764a4704ab39ca15123",
+  "cancelled": "80d92782e5fb",
+  "goal": 35,
+  "remaining": 14,
+  "readings": {
+    "before": {
+      "width": 328,
+      "height": 642,
+      "kind": "goal",
+      "value": 35,
+      "text": "0 / 35",
+      "score": 0.9513,
+      "second": {
+        "value": 36,
+        "text": "0 / 36",
+        "score": 0.9473
+      },
+      "confident": true
+    },
+    "after": {
+      "width": 328,
+      "height": 642,
+      "kind": "remaining",
+      "value": 14,
+      "text": "剩余 14 步",
+      "score": 0.9529,
+      "second": {
+        "value": 10,
+        "text": "剩余 10 步",
+        "score": 0.9288
+      },
+      "confident": true
+    }
+  }
+}

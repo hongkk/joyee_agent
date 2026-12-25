@@ -1,0 +1,425 @@
+{
+  "viewport": [
+    2552,
+    1274
+  ],
+  "scale": 1,
+  "labels": [
+    "标题左缘 X",
+    "标题顶缘 Y",
+    "标题右缘 X",
+    "筛选栏顶缘 Y（文档为卡片上沿）",
+    "首项顶缘 Y（文档为卡片下沿）"
+  ],
+  "method": "按标题亮色文字边界和面板横向对比边缘测量。色值单点取样。不同数据源、字体渲染和内容图片未纳入。仅用于布局核对。",
+  "layout": {
+    "measured": 30,
+    "tolerance": 4,
+    "passed": 30
+  },
+  "colors": {
+    "measured": 6,
+    "tolerance": 5,
+    "passed": 6
+  },
+  "checks": {
+    "units": 13,
+    "layouts": 19,
+    "browser": 21,
+    "touch": 6,
+    "dedicated": [
+      "history",
+      "quick",
+      "video"
+    ]
+  },
+  "galleryEmpty": {
+    "labels": [
+      "左缘 X",
+      "顶缘 Y",
+      "宽",
+      "高"
+    ],
+    "method": "原站脱敏截图人工取整，和相同窗口下本机 DOM 边界对照。表格仅列本次空态，不重复计入六页测点。",
+    "reference": {
+      "filters": [
+        288,
+        776,
+        2222,
+        36
+      ],
+      "empty": [
+        288,
+        845,
+        2222,
+        385
+      ],
+      "icon": [
+        1351,
+        925,
+        96,
+        96
+      ],
+      "action": [
+        1313,
+        1114,
+        172,
+        36
+      ]
+    },
+    "local": {
+      "filters": [
+        288,
+        776,
+        2222,
+        36
+      ],
+      "empty": [
+        288,
+        845,
+        2222,
+        385
+      ],
+      "icon": [
+        1351,
+        925,
+        96,
+        96
+      ],
+      "action": [
+        1313,
+        1114,
+        172,
+        36
+      ]
+    },
+    "tolerance": 4,
+    "maxDelta": 0
+  },
+  "samples": [
+    {
+      "id": "inspiration",
+      "name": "灵感",
+      "original": {
+        "size": [
+          2552,
+          1274
+        ],
+        "points": [
+          301,
+          37,
+          346,
+          115,
+          289
+        ],
+        "sample": [
+          31,
+          41,
+          59
+        ]
+      },
+      "local": {
+        "size": [
+          2552,
+          1274
+        ],
+        "points": [
+          301,
+          37,
+          346,
+          115,
+          289
+        ],
+        "sample": [
+          30,
+          41,
+          59
+        ]
+      },
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "within4px": 5,
+      "at": [
+        301,
+        128
+      ],
+      "colorError": 1,
+      "within5rgb": true
+    },
+    {
+      "id": "gallery",
+      "name": "Remix 画廊",
+      "original": {
+        "size": [
+          2552,
+          1274
+        ],
+        "points": [
+          302,
+          37,
+          419,
+          159,
+          210
+        ],
+        "sample": [
+          23,
+          26,
+          35
+        ]
+      },
+      "local": {
+        "size": [
+          2552,
+          1274
+        ],
+        "points": [
+          302,
+          37,
+          419,
+          159,
+          210
+        ],
+        "sample": [
+          23,
+          28,
+          37
+        ]
+      },
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "within4px": 5,
+      "at": [
+        313,
+        167
+      ],
+      "colorError": 2,
+      "within5rgb": true
+    },
+    {
+      "id": "docs",
+      "name": "文档入口",
+      "original": {
+        "size": [
+          2552,
+          1274
+        ],
+        "points": [
+          301,
+          37,
+          346,
+          127,
+          260
+        ],
+        "sample": [
+          30,
+          41,
+          59
+        ]
+      },
+      "local": {
+        "size": [
+          2552,
+          1274
+        ],
+        "points": [
+          301,
+          37,
+          346,
+          127,
+          260
+        ],
+        "sample": [
+          30,
+          41,
+          59
+        ]
+      },
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "within4px": 5,
+      "at": [
+        607,
+        194
+      ],
+      "colorError": 0,
+      "within5rgb": true
+    },
+    {
+      "id": "remixes",
+      "name": "我的 Remixes",
+      "original": {
+        "size": [
+          2552,
+          1274
+        ],
+        "points": [
+          300,
+          37,
+          444,
+          108,
+          243
+        ],
+        "sample": [
+          11,
+          10,
+          15
+        ]
+      },
+      "local": {
+        "size": [
+          2552,
+          1274
+        ],
+        "points": [
+          300,
+          37,
+          444,
+          108,
+          245
+        ],
+        "sample": [
+          11,
+          10,
+          15
+        ]
+      },
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "within4px": 5,
+      "at": [
+        407,
+        210
+      ],
+      "colorError": 0,
+      "within5rgb": true
+    },
+    {
+      "id": "playables",
+      "name": "我的 Playables",
+      "original": {
+        "size": [
+          2552,
+          1274
+        ],
+        "points": [
+          288,
+          37,
+          443,
+          270,
+          331
+        ],
+        "sample": [
+          27,
+          28,
+          47
+        ]
+      },
+      "local": {
+        "size": [
+          2552,
+          1274
+        ],
+        "points": [
+          288,
+          37,
+          443,
+          270,
+          331
+        ],
+        "sample": [
+          27,
+          28,
+          49
+        ]
+      },
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "within4px": 5,
+      "at": [
+        611,
+        121
+      ],
+      "colorError": 2,
+      "within5rgb": true
+    },
+    {
+      "id": "feedback",
+      "name": "我的反馈",
+      "original": {
+        "size": [
+          2552,
+          1274
+        ],
+        "points": [
+          300,
+          37,
+          393,
+          115,
+          189
+        ],
+        "sample": [
+          30,
+          41,
+          59
+        ]
+      },
+      "local": {
+        "size": [
+          2552,
+          1274
+        ],
+        "points": [
+          300,
+          37,
+          393,
+          115,
+          189
+        ],
+        "sample": [
+          30,
+          41,
+          59
+        ]
+      },
+      "delta": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "within4px": 5,
+      "at": [
+        460,
+        274
+      ],
+      "colorError": 0,
+      "within5rgb": true
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "checks": [
+    "忽略伪造的外部录屏记录，屏幕及请求中不出现外部素材",
+    "原件读取进度可见，可取消，重复点击未发起第二次读取",
+    "离开详情并切换到另一工程时中断上传，不把来源加入新工程",
+    "原工程改为私密后，不从旧详情读取或转交作品",
+    "同一构建编号的文件内容变化时明确提示，禁止导入旧版本或退为截图",
+    "拒绝与所选原件不匹配的参考回执，不将错误编号带入草稿",
+    "上传原件及截图同时失败时保留详情并给出两个错误，可重试",
+    "HTML 解析失败后真实截图只作为单张图片进入草稿",
+    "跨工程拆解 Google 渠道 ZIP 原包，核对存档、入口与原工程隔离",
+    "ZIP 解析失败后回退本机试玩 HTML，保留已有参考与草稿内容",
+    "达到八个附件时不覆盖原草稿，额外参考只留在本机参考列表"
+  ],
+  "errors": [],
+  "references": [
+    {
+      "id": "babdfbbee134",
+      "kind": "image",
+      "filename": "reference-80d015db72e3-applovin.jpg",
+      "bytes": 90167,
+      "sha256": "43db4c1e03675500a597e2e189b54b88583e72e4fe06adb3eda10ec315bc1395",
+      "mime": "image/jpeg",
+      "frames": 1,
+      "exact": true,
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "positions": [
+        0
+      ],
+      "duration": 0,
+      "warningCount": 0
+    },
+    {
+      "id": "b834c92b6792",
+      "kind": "html",
+      "filename": "reference-80d015db72e3-google.zip",
+      "bytes": 602639,
+      "sha256": "8f7b38b92c2c2c2c6121a1e43afaccf56c11ffc778f6695d67e4187df4631e1b",
+      "mime": "application/zip",
+      "entry": "index.html",
+      "fileCount": 1,
+      "frames": 4,
+      "exact": true,
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "positions": [
+        0,
+        780,
+        1580,
+        2670
+      ],
+      "duration": 2670,
+      "warningCount": 2
+    },
+    {
+      "id": "9eb2b635f44c",
+      "kind": "html",
+      "filename": "reference-80d015db72e3-google.html",
+      "bytes": 2249108,
+      "sha256": "30095521665ca3628388ebd5ccd4a999e657a1e1323c80d27448b72fa733502a",
+      "mime": "text/html",
+      "frames": 4,
+      "exact": true,
+      "size": {
+        "width": 390,
+        "height": 844
+      },
+      "positions": [
+        0,
+        780,
+        1580,
+        2670
+      ],
+      "duration": 2670,
+      "warningCount": 1
+    }
+  ],
+  "injected": [
+    "录屏清单附带外部测试地址",
+    "暂缓 HTML 原件响应直至取消",
+    "暂缓参考上传直至离开页面",
+    "模拟上传成功但回执的文件名与所选 HTML 不匹配",
+    "HTML 和截图上传同时返回 415",
+    "仅 HTML 上传返回 415，允许本机 JPEG 解析",
+    "仅 ZIP 上传返回 415，允许解包后的本机试玩 HTML 解析"
+  ],
+  "blocked": [],
+  "date": "2026-12-24T04:17:45.592Z"
+}

@@ -1,0 +1,160 @@
+{
+  "environment": {
+    "installed": true,
+    "node": "24.20.0",
+    "template": "3.8.6",
+    "cli": "0.2.0-beta.2",
+    "engine": "4.0.0-beta.2",
+    "devkit": "1.0.36",
+    "adsdk": "1.0.31",
+    "ads-tracking": "1.2.2"
+  },
+  "checks": [
+    "资源预审未修改游戏",
+    "生成资源已写入测试工程，目录导入副本及配对 .meta 保留原始 UUID",
+    "Cocos 真实编译与 Devkit 试玩封装成功",
+    "applovin 试玩载入 256×256 图片，点击后音频播放进度超过零并结束，导入副本的图片和声音 UUID 保持一致",
+    "mintegral 试玩载入 256×256 图片，点击后音频播放进度超过零并结束，导入副本的图片和声音 UUID 保持一致",
+    "两种试玩封装前后源文件一致，无浏览器脚本异常"
+  ],
+  "pageErrors": [],
+  "assets": [
+    {
+      "kind": "image",
+      "name": "media-coin-38048ac1b3.png",
+      "path": "assets/resources/aigc/images/media-coin-38048ac1b3.png",
+      "size": 9629,
+      "mime": "image/png",
+      "hash": "38048ac1b3c5ab26e11b03e1d86e715239e47b7c2f2f6a6b956131f701d553b0",
+      "resource": "aigc/images/media-coin-38048ac1b3",
+      "taskId": "567040b01e05",
+      "reused": false
+    },
+    {
+      "kind": "audio",
+      "name": "media-chime-f90938fdae.wav",
+      "path": "assets/resources/aigc/audio/media-chime-f90938fdae.wav",
+      "size": 33120,
+      "mime": "audio/wav",
+      "hash": "f90938fdaede0b03d7ada86f9460f9f8bacf1fafd60db3c694d614007f106a06",
+      "resource": "aigc/audio/media-chime-f90938fdae",
+      "taskId": "204c7c0c0458",
+      "reused": false
+    }
+  ],
+  "expectedMetadata": {
+    "image": "c981ad23-d1a0-4aba-9330-ef3069640dbf",
+    "audio": "2c22c519-040a-465f-9cbc-32adc093255c"
+  },
+  "sourceHash": "721ee7e67ebd68d4c42758e24d7d913e649cbc9a19c2f1ac53b362f01c1e44f6",
+  "job": {
+    "id": "b48411482b33",
+    "started": 1798059580692,
+    "ended": 1798059619842,
+    "status": "success",
+    "hash": "721ee7e67ebd68d4c42758e24d7d913e649cbc9a19c2f1ac53b362f01c1e44f6",
+    "channels": [
+      "applovin",
+      "mintegral"
+    ]
+  },
+  "applovin": {
+    "imageReady": true,
+    "audioReady": true,
+    "errors": [],
+    "playback": [
+      {
+        "ms": 50,
+        "playing": false,
+        "position": 0
+      },
+      {
+        "ms": 125,
+        "playing": false,
+        "position": 0
+      },
+      {
+        "ms": 250,
+        "playing": true,
+        "position": 0.11029999995231643
+      },
+      {
+        "ms": 500,
+        "playing": true,
+        "position": 0.3405
+      },
+      {
+        "ms": 850,
+        "playing": true,
+        "position": 0.7126000000238419
+      },
+      {
+        "ms": 1054,
+        "playing": false,
+        "position": 0
+      }
+    ],
+    "types": {
+      "image": true,
+      "texture": true,
+      "spriteFrame": true
+    },
+    "metadata": {
+      "image": "c981ad23-d1a0-4aba-9330-ef3069640dbf",
+      "audio": "2c22c519-040a-465f-9cbc-32adc093255c",
+      "duration": 0.750023,
+      "width": 256,
+      "height": 256
+    },
+    "duration": 0.750023,
+    "width": 256,
+    "height": 256
+  },
+  "mintegral": {
+    "imageReady": true,
+    "audioReady": true,
+    "errors": [],
+    "playback": [
+      {
+        "ms": 50,
+        "playing": true,
+        "position": 0.0137999999523164
+      },
+      {
+        "ms": 125,
+        "playing": true,
+        "position": 0.1457999999523163
+      },
+      {
+        "ms": 250,
+        "playing": true,
+        "position": 0.2292999999523162
+      },
+      {
+        "ms": 500,
+        "playing": true,
+        "position": 0.46879999995231625
+      },
+      {
+        "ms": 850,
+        "playing": false,
+        "position": 0
+      }
+    ],
+    "types": {
+      "image": true,
+      "texture": true,
+      "spriteFrame": true
+    },
+    "metadata": {
+      "image": "c981ad23-d1a0-4aba-9330-ef3069640dbf",
+      "audio": "2c22c519-040a-465f-9cbc-32adc093255c",
+      "duration": 0.750023,
+      "width": 256,
+      "height": 256
+    },
+    "duration": 0.750023,
+    "width": 256,
+    "height": 256
+  }
+}

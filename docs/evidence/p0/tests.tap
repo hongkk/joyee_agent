@@ -1,0 +1,1625 @@
+TAP version 13
+# Subtest: 会话 API · SSE 增量、断线重连、重复发送、追加和运行中停止
+ok 1 - 会话 API · SSE 增量、断线重连、重复发送、追加和运行中停止
+  ---
+  duration_ms: 1645.1461
+  type: 'test'
+  ...
+# Subtest: 会话 API · 只读工具、范围引用、附件保存及跨项目隔离
+ok 2 - 会话 API · 只读工具、范围引用、附件保存及跨项目隔离
+  ---
+  duration_ms: 2792.5067
+  type: 'test'
+  ...
+# Subtest: 会话 API · 只读、审查和计划模式均不执行修改与构建建议
+ok 3 - 会话 API · 只读、审查和计划模式均不执行修改与构建建议
+  ---
+  duration_ms: 1881.3989
+  type: 'test'
+  ...
+# Subtest: 会话 API · 编辑待批、错误审批编号、主动拒绝和确认期间源码变化
+ok 4 - 会话 API · 编辑待批、错误审批编号、主动拒绝和确认期间源码变化
+  ---
+  duration_ms: 2691.7451
+  type: 'test'
+  ...
+# Subtest: 会话 API · 分支只继承指定回合，单独压缩、重命名、切换及归档
+ok 5 - 会话 API · 分支只继承指定回合，单独压缩、重命名、切换及归档
+  ---
+  duration_ms: 1960.5985
+  type: 'test'
+  ...
+# Subtest: 会话 API · 切会话时不串写，同工程串行，另一工程可并发
+ok 6 - 会话 API · 切会话时不串写，同工程串行，另一工程可并发
+  ---
+  duration_ms: 3148.3851
+  type: 'test'
+  ...
+# Subtest: 会话 API · 运行时不可用、未登录、未知模型、响应中断后重试和补充问题
+ok 7 - 会话 API · 运行时不可用、未登录、未知模型、响应中断后重试和补充问题
+  ---
+  duration_ms: 2570.012
+  type: 'test'
+  ...
+# Subtest: 会话 API · 服务重启保留已完成记录，待批准回合失效且不会自动重发
+ok 8 - 会话 API · 服务重启保留已完成记录，待批准回合失效且不会自动重发
+  ---
+  duration_ms: 3379.9774
+  type: 'test'
+  ...
+# Subtest: 只识别由参数、关卡面板生成的前缀，按选中的文件定位关卡
+ok 9 - 只识别由参数、关卡面板生成的前缀，按选中的文件定位关卡
+  ---
+  duration_ms: 0.7488
+  type: 'test'
+  ...
+# Subtest: 从模型模板生成完整声明，写入前不触碰工程，落盘后打开检查并撤销
+ok 10 - 从模型模板生成完整声明，写入前不触碰工程，落盘后打开检查并撤销
+  ---
+  duration_ms: 729.4477
+  type: 'test'
+  ...
+# Subtest: 无效声明、工程自定义模块和非许可的 src 文件必须在写入前拒绝
+ok 11 - 无效声明、工程自定义模块和非许可的 src 文件必须在写入前拒绝
+  ---
+  duration_ms: 215.9705
+  type: 'test'
+  ...
+# Subtest: 读取工程时可选校验。错误关卡不回落到果冻当前关卡，返回受控信息
+ok 12 - 读取工程时可选校验。错误关卡不回落到果冻当前关卡，返回受控信息
+  ---
+  duration_ms: 491.6057
+  type: 'test'
+  ...
+# Subtest: 初始化任务只给模型提供声明样例，已有工程和只读回合不注入示例
+ok 13 - 初始化任务只给模型提供声明样例，已有工程和只读回合不注入示例
+  ---
+  duration_ms: 60.3467
+  type: 'test'
+  ...
+# Subtest: Git 重启恢复 · 文件已写入但会话尚未保存检查点，不重复提交
+ok 14 - Git 重启恢复 · 文件已写入但会话尚未保存检查点，不重复提交
+  ---
+  duration_ms: 1903.8567
+  type: 'test'
+  ...
+# Subtest: Git 重启恢复 · 发布提交后服务中断，取回两次构建关系和缺失对比提示
+ok 15 - Git 重启恢复 · 发布提交后服务中断，取回两次构建关系和缺失对比提示
+  ---
+  duration_ms: 2169.4243
+  type: 'test'
+  ...
+# Subtest: Git 重启恢复 · 发布后同一文件被外部编辑，不还原已过期的撤销依据
+ok 16 - Git 重启恢复 · 发布后同一文件被外部编辑，不还原已过期的撤销依据
+  ---
+  duration_ms: 2033.9866
+  type: 'test'
+  ...
+# Subtest: Git 重启恢复 · 撤销已落盘但会话仍缺 Git 记录，保留原提交并新增一次恢复提交
+ok 17 - Git 重启恢复 · 撤销已落盘但会话仍缺 Git 记录，保留原提交并新增一次恢复提交
+  ---
+  duration_ms: 3203.2385
+  type: 'test'
+  ...
+# Subtest: 自动修复 · 无匹配的补丁不写入，收到原文件错误后重新提议且只编译一次
+ok 18 - 自动修复 · 无匹配的补丁不写入，收到原文件错误后重新提议且只编译一次
+  ---
+  duration_ms: 3644.2428
+  type: 'test'
+  ...
+# Subtest: 自动修复 · 把失败构建的日志和最新源码摘要交给后续调用，撤销跨越全部修复
+ok 19 - 自动修复 · 把失败构建的日志和最新源码摘要交给后续调用，撤销跨越全部修复
+  ---
+  duration_ms: 5210.2556
+  type: 'test'
+  ...
+# Subtest: 自动修复 · 失败时最多补救两次，保存旧预览和可恢复的失败差异
+ok 20 - 自动修复 · 失败时最多补救两次，保存旧预览和可恢复的失败差异
+  ---
+  duration_ms: 5881.5233
+  type: 'test'
+  ...
+# Subtest: 自动修复 · 缺失引擎、权限或空间不会消耗后续模型调用
+ok 21 - 自动修复 · 缺失引擎、权限或空间不会消耗后续模型调用
+  ---
+  duration_ms: 7989.5171
+  type: 'test'
+  ...
+# Subtest: 自动修复 · 确认模式每次写入都需新批准，拒绝第二次时保留已批准的改动
+ok 22 - 自动修复 · 确认模式每次写入都需新批准，拒绝第二次时保留已批准的改动
+  ---
+  duration_ms: 3969.7374
+  type: 'test'
+  ...
+# Subtest: 自动修复 · 模型响应前有人变更源码时不自动重试且不覆盖
+ok 23 - 自动修复 · 模型响应前有人变更源码时不自动重试且不覆盖
+  ---
+  duration_ms: 316.4115
+  type: 'test'
+  ...
+# Subtest: 压缩记录 · 目标、补充和最新状态有界保留，明确说明省略的中间回合
+ok 24 - 压缩记录 · 目标、补充和最新状态有界保留，明确说明省略的中间回合
+  ---
+  duration_ms: 1.4452
+  type: 'test'
+  ...
+# Subtest: 压缩记录 · 跨压缩界线撤销后重新计算摘要，保留后续消息并可无损解除
+ok 25 - 压缩记录 · 跨压缩界线撤销后重新计算摘要，保留后续消息并可无损解除
+  ---
+  duration_ms: 4940.7918
+  type: 'test'
+  ...
+# Subtest: CLI 状态合并并发探测，仅公开当前可用名称，账号信息不出探测器
+ok 26 - CLI 状态合并并发探测，仅公开当前可用名称，账号信息不出探测器
+  ---
+  duration_ms: 1.7687
+  type: 'test'
+  ...
+# Subtest: 只在 account/read 出错时读取一次登录状态，不覆盖确认为未登录的结果
+ok 27 - 只在 account/read 出错时读取一次登录状态，不覆盖确认为未登录的结果
+  ---
+  duration_ms: 0.9883
+  type: 'test'
+  ...
+# Subtest: 缺少只读、禁止提权、临时线程、线程号或固定目录任一确认时，不会生成工程输入
+ok 28 - 缺少只读、禁止提权、临时线程、线程号或固定目录任一确认时，不会生成工程输入
+  ---
+  duration_ms: 1.755
+  type: 'test'
+  ...
+# Subtest: 单一线程支持连续回合，工具范围变化时释放并带入新上下文
+ok 29 - 单一线程支持连续回合，工具范围变化时释放并带入新上下文
+  ---
+  duration_ms: 4.6058
+  type: 'test'
+  ...
+# Subtest: 工具只接受正确项目线程、回合与可见工具清单，模型不得请求命令、写文件或额外目录
+ok 30 - 工具只接受正确项目线程、回合与可见工具清单，模型不得请求命令、写文件或额外目录
+  ---
+  duration_ms: 1.4405
+  type: 'test'
+  ...
+# Subtest: 追加与停止锁定当前回合，忙碌时不能释放或替换线程
+ok 31 - 追加与停止锁定当前回合，忙碌时不能释放或替换线程
+  ---
+  duration_ms: 1.3878
+  type: 'test'
+  ...
+# Subtest: 异常输入或不支持的模型强度不留进程；公开错误和环境变量仅保留必要信息
+ok 32 - 异常输入或不支持的模型强度不留进程；公开错误和环境变量仅保留必要信息
+  ---
+  duration_ms: 1.8328
+  type: 'test'
+  ...
+# Subtest: delivery • recover successful files independently and preserve channel/variant failures
+ok 33 - delivery • recover successful files independently and preserve channel/variant failures
+  ---
+  duration_ms: 345.7236
+  type: 'test'
+  ...
+# Subtest: delivery • original 14 Cocos outputs match installed Devkit, six old defaults remain
+ok 34 - delivery • original 14 Cocos outputs match installed Devkit, six old defaults remain
+  ---
+  duration_ms: 1.4739
+  type: 'test'
+  ...
+# Subtest: delivery • settings normalize channels, original ranges and independent sorted version IDs
+ok 35 - delivery • settings normalize channels, original ranges and independent sorted version IDs
+  ---
+  duration_ms: 1.2116
+  type: 'test'
+  ...
+# Subtest: delivery • local plan counts 112 outputs and keeps historic data isolated by project and compression
+ok 36 - delivery • local plan counts 112 outputs and keeps historic data isolated by project and compression
+  ---
+  duration_ms: 1.2492
+  type: 'test'
+  ...
+# Subtest: delivery • ZIP structure, channel-specific configuration, tampering and manual review are separate
+ok 37 - delivery • ZIP structure, channel-specific configuration, tampering and manual review are separate
+  ---
+  duration_ms: 13.5673
+  type: 'test'
+  ...
+# Subtest: delivery • binary size thresholds distinguish advisory, strict and inclusive checks
+ok 38 - delivery • binary size thresholds distinguish advisory, strict and inclusive checks
+  ---
+  duration_ms: 0.4348
+  type: 'test'
+  ...
+# Subtest: delivery • optional local image and code optimization changes copies only
+ok 39 - delivery • optional local image and code optimization changes copies only
+  ---
+  duration_ms: 162.396
+  type: 'test'
+  ...
+# Subtest: delivery • isolation shim intercepts BIGO, Snapchat and TikTok without changing raw bytes
+ok 40 - delivery • isolation shim intercepts BIGO, Snapchat and TikTok without changing raw bytes
+  ---
+  duration_ms: 0.7425
+  type: 'test'
+  ...
+# Subtest: delivery • compressed variants preserve ZIP extras and FULL bytes, no custom JS from input
+ok 41 - delivery • compressed variants preserve ZIP extras and FULL bytes, no custom JS from input
+  ---
+  duration_ms: 6.8005
+  type: 'test'
+  ...
+# Subtest: 桌面守卫 · 不同工作区的停止请求互相隔离，忙碌时拒绝，关闭后可重新占用
+ok 42 - 桌面守卫 · 不同工作区的停止请求互相隔离，忙碌时拒绝，关闭后可重新占用
+  ---
+  duration_ms: 125.748
+  type: 'test'
+  ...
+# Subtest: 桌面守卫 · 恢复未经编译的项目不自动执行构建，待批准时不能关闭
+ok 43 - 桌面守卫 · 恢复未经编译的项目不自动执行构建，待批准时不能关闭
+  ---
+  duration_ms: 1356.7028
+  type: 'test'
+  ...
+# Subtest: 工作区备份 · 复制源码、构建、技能、素材和历史，不复制缓存、运行环境及分享入口
+ok 44 - 工作区备份 · 复制源码、构建、技能、素材和历史，不复制缓存、运行环境及分享入口
+  ---
+  duration_ms: 1151.4167
+  type: 'test'
+  ...
+# Subtest: 工作区备份 · 构建中、外部链接和敏感文件名都会中止复制
+ok 45 - 工作区备份 · 构建中、外部链接和敏感文件名都会中止复制
+  ---
+  duration_ms: 384.0915
+  type: 'test'
+  ...
+# Subtest: GA01 缺失 Git 时保留源码修改和检查点，拒绝不在工程内的参数
+ok 46 - GA01 缺失 Git 时保留源码修改和检查点，拒绝不在工程内的参数
+  ---
+  duration_ms: 143.3206
+  type: 'test'
+  ...
+# Subtest: GA02 建库和迁移幂等，保留 Remix、工程自带仓库、手动历史与独立裸仓
+ok 47 - GA02 建库和迁移幂等，保留 Remix、工程自带仓库、手动历史与独立裸仓
+  ---
+  duration_ms: 4688.6457
+  type: 'test'
+  ...
+# Subtest: GA03 果冻多次修复和失败只提交净改动一次，重放、撤销和历史包都可核验
+ok 48 - GA03 果冻多次修复和失败只提交净改动一次，重放、撤销和历史包都可核验
+  ---
+  duration_ms: 8409.6058
+  type: 'test'
+  ...
+# 果冻 26f49306ed78 → 20939abcfc10 → bcbf395973aa，备份恢复 3 个提交
+# Subtest: GA04 保留无关的暂存、未暂存、删除、新增、未跟踪和两次修复之间的外部编辑
+ok 49 - GA04 保留无关的暂存、未暂存、删除、新增、未跟踪和两次修复之间的外部编辑
+  ---
+  duration_ms: 3856.83
+  type: 'test'
+  ...
+# Subtest: GA05 同文件未跟踪、暂存、未暂存、提交前外部改写均拒绝夹带
+ok 50 - GA05 同文件未跟踪、暂存、未暂存、提交前外部改写均拒绝夹带
+  ---
+  duration_ms: 8608.8447
+  type: 'test'
+  ...
+# Subtest: GA06 讨论、净零变化、失败修复回退与取消回合的边界
+ok 51 - GA06 讨论、净零变化、失败修复回退与取消回合的边界
+  ---
+  duration_ms: 3665.2391
+  type: 'test'
+  ...
+# Subtest: GA07 两个独立进程并发初始化和完成同一回合，重启可找回未保存的检查点
+ok 52 - GA07 两个独立进程并发初始化和完成同一回合，重启可找回未保存的检查点
+  ---
+  duration_ms: 2917.2179
+  type: 'test'
+  ...
+# Subtest: GA08 分支改变和合并期间不提交，引用更新后中断可幂等修补暂存区
+ok 53 - GA08 分支改变和合并期间不提交，引用更新后中断可幂等修补暂存区
+  ---
+  duration_ms: 4096.6851
+  type: 'test'
+  ...
+# Subtest: GA09 历史回滚需重新复核，匹配产物可复用，失效时重建，历史和构建关联保留
+ok 54 - GA09 历史回滚需重新复核，匹配产物可复用，失效时重建，历史和构建关联保留
+  ---
+  duration_ms: 9812.4766
+  type: 'test'
+  ...
+# 回滚 adbac9699630 → 71d8e1c9bf2a，复用构建 7275ce0ccdef
+# Subtest: GA10 回滚发布中断可还原原始文件，未提交及忽略文件受保护，人工提交不可伪造回合关联
+ok 55 - GA10 回滚发布中断可还原原始文件，未提交及忽略文件受保护，人工提交不可伪造回合关联
+  ---
+  duration_ms: 7539.7023
+  type: 'test'
+  ...
+# Subtest: GA11 二进制新增、删除与撤销可逐字节验证，拒绝跨项目检查点和路径
+ok 56 - GA11 二进制新增、删除与撤销可逐字节验证，拒绝跨项目检查点和路径
+  ---
+  duration_ms: 6061.1415
+  type: 'test'
+  ...
+# Subtest: P01 本机工程复制到标准模板，源码不共享，构建脚本与包配置保留标准版本
+ok 57 - P01 本机工程复制到标准模板，源码不共享，构建脚本与包配置保留标准版本
+  ---
+  duration_ms: 2604.8948
+  type: 'test'
+  ...
+# Subtest: P02 下载源码 ZIP 原样导入、持久化、无自动构建
+ok 58 - P02 下载源码 ZIP 原样导入、持久化、无自动构建
+  ---
+  duration_ms: 2281.3052
+  type: 'test'
+  ...
+# Subtest: P03 单层包装目录与自定义主题入口生成，不执行附带的主题代码
+ok 59 - P03 单层包装目录与自定义主题入口生成，不执行附带的主题代码
+  ---
+  duration_ms: 1260.0415
+  type: 'test'
+  ...
+# Subtest: P04 不接受系统路径、URL、越权工程号、重名和错误请求方法
+ok 60 - P04 不接受系统路径、URL、越权工程号、重名和错误请求方法
+  ---
+  duration_ms: 14.9462
+  type: 'test'
+  ...
+# Subtest: P05 拒绝缺少游戏入口、不兼容 Creator、无关项目、自动安装钩子和危险配置
+ok 61 - P05 拒绝缺少游戏入口、不兼容 Creator、无关项目、自动安装钩子和危险配置
+  ---
+  duration_ms: 674.4233
+  type: 'test'
+  ...
+# Subtest: P06 ZIP 文件路径、同名冲突、符号链接属性、加密与 CRC 校验
+ok 62 - P06 ZIP 文件路径、同名冲突、符号链接属性、加密与 CRC 校验
+  ---
+  duration_ms: 35.4786
+  type: 'test'
+  ...
+# Subtest: P07 ZIP 数量与单项大小上限在解压前校验
+ok 63 - P07 ZIP 数量与单项大小上限在解压前校验
+  ---
+  duration_ms: 376.7286
+  type: 'test'
+  ...
+# Subtest: P08 用户工程忙时拒绝复制，持久化失败时仅清理本次新目录
+ok 64 - P08 用户工程忙时拒绝复制，持久化失败时仅清理本次新目录
+  ---
+  duration_ms: 1207.4519
+  type: 'test'
+  ...
+# Subtest: 归档支持恢复，过时确认、执行中和写入失败均保留原状态
+ok 65 - 归档支持恢复，过时确认、执行中和写入失败均保留原状态
+  ---
+  duration_ms: 2.4924
+  type: 'test'
+  ...
+# Subtest: 缓存只清理当前工程独占的编译结果，保留工程源文件、共享记录及其他工程
+ok 66 - 缓存只清理当前工程独占的编译结果，保留工程源文件、共享记录及其他工程
+  ---
+  duration_ms: 24.9326
+  type: 'test'
+  ...
+# Subtest: 忽略不属于缓存目录的索引、重复目录和多硬链接文件
+ok 67 - 忽略不属于缓存目录的索引、重复目录和多硬链接文件
+  ---
+  duration_ms: 18.5262
+  type: 'test'
+  ...
+# Subtest: 同一真实目录只允许一个工作台实例，不同工作区互不影响且可再次取得
+ok 68 - 同一真实目录只允许一个工作台实例，不同工作区互不影响且可再次取得
+  ---
+  duration_ms: 6.4808
+  type: 'test'
+  ...
+# Subtest: 请求本机用量时复用同一次采样，百分比有效且刷新后不跨实例
+ok 69 - 请求本机用量时复用同一次采样，百分比有效且刷新后不跨实例
+  ---
+  duration_ms: 294.7299
+  type: 'test'
+  ...
+# Subtest: 编译环境只传入系统路径和构建选项，无模型或外部服务配置
+ok 70 - 编译环境只传入系统路径和构建选项，无模型或外部服务配置
+  ---
+  duration_ms: 0.5398
+  type: 'test'
+  ...
+# Subtest: 空配置不注册额外工具，不允许地址、命令、未知标识、超长或私密笔记
+ok 71 - 空配置不注册额外工具，不允许地址、命令、未知标识、超长或私密笔记
+  ---
+  duration_ms: 2777.4409
+  type: 'test'
+  ...
+# Subtest: 真实 stdio 初始化，检查工具清单，按项目保存并拒绝过期写入
+ok 72 - 真实 stdio 初始化，检查工具清单，按项目保存并拒绝过期写入
+  ---
+  duration_ms: 221.6246
+  type: 'test'
+  ...
+# Subtest: 隔离进程读笔记和交付表，工具日志仅有摘要，不允许从模型替换笔记
+ok 73 - 隔离进程读笔记和交付表，工具日志仅有摘要，不允许从模型替换笔记
+  ---
+  duration_ms: 226.8244
+  type: 'test'
+  ...
+# Subtest: 保存新配置立即停用旧工具，任务繁忙时不变更配置
+ok 74 - 保存新配置立即停用旧工具，任务繁忙时不变更配置
+  ---
+  duration_ms: 14.7847
+  type: 'test'
+  ...
+# Subtest: 启用条件仅接受机主配置的本机服务和明确的工具名单
+ok 75 - 启用条件仅接受机主配置的本机服务和明确的工具名单
+  ---
+  duration_ms: 0.4871
+  type: 'test'
+  ...
+# Subtest: 回环 MCP 仅在本轮明确请求时注册，初始化、白名单、JSON、分段 SSE 与会话释放
+ok 76 - 回环 MCP 仅在本轮明确请求时注册，初始化、白名单、JSON、分段 SSE 与会话释放
+  ---
+  duration_ms: 73.4516
+  type: 'test'
+  ...
+# Subtest: 不兼容协议、未声明只读、网络错误、超时及中止都有明确结果
+ok 77 - 不兼容协议、未声明只读、网络错误、超时及中止都有明确结果
+  ---
+  duration_ms: 153.9243
+  type: 'test'
+  ...
+# Subtest: 工程源码、源包及第二个项目的可见资料中都没有笔记
+ok 78 - 工程源码、源包及第二个项目的可见资料中都没有笔记
+  ---
+  duration_ms: 309.3468
+  type: 'test'
+  ...
+# Subtest: 设计规格、主动同意、运行中、离线与登录失败均在提交前校验
+ok 79 - 设计规格、主动同意、运行中、离线与登录失败均在提交前校验
+  ---
+  duration_ms: 351.8754
+  type: 'test'
+  ...
+# Subtest: 设计任务重复提交去重，工具为空，不向设计模型传入名称、工程数据或路径
+ok 80 - 设计任务重复提交去重，工具为空，不向设计模型传入名称、工程数据或路径
+  ---
+  duration_ms: 153.0755
+  type: 'test'
+  ...
+# Subtest: 排队即取消不调用模型，运行中取消后忽略迟到的结果
+ok 81 - 排队即取消不调用模型，运行中取消后忽略迟到的结果
+  ---
+  duration_ms: 150.6265
+  type: 'test'
+  ...
+# Subtest: 未采用的设计可恢复、支持 Range、不可跨工程，重复采用只产生一条记录
+ok 82 - 未采用的设计可恢复、支持 Range、不可跨工程，重复采用只产生一条记录
+  ---
+  duration_ms: 265.9937
+  type: 'test'
+  ...
+# Subtest: 服务重启中断、无效图形及错配摘要均不自动写入
+ok 83 - 服务重启中断、无效图形及错配摘要均不自动写入
+  ---
+  duration_ms: 265.0219
+  type: 'test'
+  ...
+# Subtest: 聊天的结构化绘图与乐谱工具可连续提交，失败时撤回新文件且不附加成功回执
+ok 84 - 聊天的结构化绘图与乐谱工具可连续提交，失败时撤回新文件且不附加成功回执
+  ---
+  duration_ms: 1719.4154
+  type: 'test'
+  ...
+# Subtest: 素材库在独立工程中校验上传、整理、复制、生成和恢复
+ok 85 - 素材库在独立工程中校验上传、整理、复制、生成和恢复
+  ---
+  duration_ms: 3075.2988
+  type: 'test'
+  ...
+# Subtest: 按源工程创建多个真实副本，保证重复请求不产生新工程
+ok 86 - 按源工程创建多个真实副本，保证重复请求不产生新工程
+  ---
+  duration_ms: 3345.1902
+  type: 'test'
+  ...
+# Subtest: 重名、重分支、路径、忙碌、保存异常不会留下半成品
+ok 87 - 重名、重分支、路径、忙碌、保存异常不会留下半成品
+  ---
+  duration_ms: 1630.778
+  type: 'test'
+  ...
+# Subtest: 按构建快照创建副本，旧记录无源码时绝不冒充历史版本
+ok 88 - 按构建快照创建副本，旧记录无源码时绝不冒充历史版本
+  ---
+  duration_ms: 1721.8976
+  type: 'test'
+  ...
+# Subtest: 导入的外部工程创建 Remix 保留外部项目类型
+ok 89 - 导入的外部工程创建 Remix 保留外部项目类型
+  ---
+  duration_ms: 1522.8768
+  type: 'test'
+  ...
+# Subtest: 灵感标注按工程与来源保存，支持去重、清空及跨工程拒绝
+ok 90 - 灵感标注按工程与来源保存，支持去重、清空及跨工程拒绝
+  ---
+  duration_ms: 81.5456
+  type: 'test'
+  ...
+# Subtest: 工程对比含文本差异、二进制新增和同版本拒绝
+ok 91 - 工程对比含文本差异、二进制新增和同版本拒绝
+  ---
+  duration_ms: 1824.3244
+  type: 'test'
+  ...
+# Subtest: 参考文件只按选定路径返回，不允许越界或过量引用
+ok 92 - 参考文件只按选定路径返回，不允许越界或过量引用
+  ---
+  duration_ms: 61.0891
+  type: 'test'
+  ...
+# Subtest: 收藏、目录、子目录、重命名、私密、封面、归档及恢复真实持久化
+ok 93 - 收藏、目录、子目录、重命名、私密、封面、归档及恢复真实持久化
+  ---
+  duration_ms: 19.7323
+  type: 'test'
+  ...
+# Subtest: 本机分享创建、撤回与跨构建 ZIP 校验
+ok 94 - 本机分享创建、撤回与跨构建 ZIP 校验
+  ---
+  duration_ms: 511.5963
+  type: 'test'
+  ...
+# Subtest: 重跑指定、全部和失败渠道时带原始构建编号与设置，覆盖失败、取消和部分成功
+ok 95 - 重跑指定、全部和失败渠道时带原始构建编号与设置，覆盖失败、取消和部分成功
+  ---
+  duration_ms: 301.0628
+  type: 'test'
+  ...
+# Subtest: 重跑拒绝混入其他工程、无效渠道、冲突配置、进行中、缺失或被修改的快照
+ok 96 - 重跑拒绝混入其他工程、无效渠道、冲突配置、进行中、缺失或被修改的快照
+  ---
+  duration_ms: 207.429
+  type: 'test'
+  ...
+# Subtest: 反馈提交、追问、状态、附件下载及工单整包导出
+ok 97 - 反馈提交、追问、状态、附件下载及工单整包导出
+  ---
+  duration_ms: 10.7775
+  type: 'test'
+  ...
+# Subtest: 反馈拒绝无标题、错误邮箱、未授权路径、过多附件，保留已保存记录
+ok 98 - 反馈拒绝无标题、错误邮箱、未授权路径、过多附件，保留已保存记录
+  ---
+  duration_ms: 1.4178
+  type: 'test'
+  ...
+# Subtest: 新版果冻读取实际值和源码摘要，成功、失败都不修改任何文件或创建检查点
+ok 99 - 新版果冻读取实际值和源码摘要，成功、失败都不修改任何文件或创建检查点
+  ---
+  duration_ms: 1250.2045
+  type: 'test'
+  ...
+# Subtest: 旧版果冻保留目标、步数和棋盘检查，不将旧脚本报告为已接入主题
+ok 100 - 旧版果冻保留目标、步数和棋盘检查，不将旧脚本报告为已接入主题
+  ---
+  duration_ms: 510.1051
+  type: 'test'
+  ...
+# Subtest: 错误的果冻常量、失去引用的棋盘或注释中的假引用不会由其他主题字段掩盖
+ok 101 - 错误的果冻常量、失去引用的棋盘或注释中的假引用不会由其他主题字段掩盖
+  ---
+  duration_ms: 1551.1139
+  type: 'test'
+  ...
+# Subtest: 主题的对象、数值、颜色、资源、占位符和语言覆盖必须通过本机约束
+ok 102 - 主题的对象、数值、颜色、资源、占位符和语言覆盖必须通过本机约束
+  ---
+  duration_ms: 1837.0106
+  type: 'test'
+  ...
+# Subtest: 无定义、空定义、缺少主题、必填项、默认值和只读字段分别检查
+ok 103 - 无定义、空定义、缺少主题、必填项、默认值和只读字段分别检查
+  ---
+  duration_ms: 49.8696
+  type: 'test'
+  ...
+# Subtest: 嵌套必填项按实际对象和默认值计算，错误声明和额外属性不得被有效字段掩盖
+ok 104 - 嵌套必填项按实际对象和默认值计算，错误声明和额外属性不得被有效字段掩盖
+  ---
+  duration_ms: 67.2948
+  type: 'test'
+  ...
+# Subtest: 只有常量候选时不判为通过，不运行脚本，也不回传候选值、绝对路径或解析器原文
+ok 105 - 只有常量候选时不判为通过，不运行脚本，也不回传候选值、绝对路径或解析器原文
+  ---
+  duration_ms: 39.9414
+  type: 'test'
+  ...
+# Subtest: 果冻开局必须有可消除组合，未激活的主题关卡单独选择且不会覆盖当前棋盘
+ok 106 - 果冻开局必须有可消除组合，未激活的主题关卡单独选择且不会覆盖当前棋盘
+  ---
+  duration_ms: 774.9881
+  type: 'test'
+  ...
+# Subtest: 指定关卡不得回退到默认项，拒绝畸形矩阵、维度冲突和空内容
+ok 107 - 指定关卡不得回退到默认项，拒绝畸形矩阵、维度冲突和空内容
+  ---
+  duration_ms: 66.5369
+  type: 'test'
+  ...
+# Subtest: 真实原生编辑声明加载 YAML，校验数据约束，拒绝失效字段与可执行提供器
+ok 108 - 真实原生编辑声明加载 YAML，校验数据约束，拒绝失效字段与可执行提供器
+  ---
+  duration_ms: 60.7521
+  type: 'test'
+  ...
+# Subtest: 非法工程编号、工程外路径和链接不可读，报告中没有绝对路径
+ok 109 - 非法工程编号、工程外路径和链接不可读，报告中没有绝对路径
+  ---
+  duration_ms: 2.9253
+  type: 'test'
+  ...
+# 使用两个独立临时工程间的真实硬链接
+# Subtest: 校验途中源码被外部修改时舍弃旧读数，不签发过期的成功结果
+ok 110 - 校验途中源码被外部修改时舍弃旧读数，不签发过期的成功结果
+  ---
+  duration_ms: 10.3688
+  type: 'test'
+  ...
+# Subtest: Parameter, level and model editor contracts use a separate workspace
+ok 111 - Parameter, level and model editor contracts use a separate workspace
+  ---
+  duration_ms: 8060.0728
+  type: 'test'
+  ...
+# ✔ Public schema: visibility, labels, enum, step, readonly and reset (4.6228ms)\\n✔ JSON5 retains comments, untouched hex fields and source punctuation (8.7195ms)\\n✔ Three-file save and checkpoint restore preserve source and runtime data (722.379ms)\\n✔ Stale, busy, duplicate, invalid paths and bounds are rejected before mutation (377.9088ms)\\n✔ Sparse Creator runtime languages preserve untouched locales, reset and add th (325.1984ms)\\n✔ Copying an active theme and switching back does not change the original (562.5259ms)\\n✔ Media binding validates image signatures and paths and supports clearing (631.4213ms)\\n✔ Interrupted multi-file writes restore earlier files and keep their checkpoint (310.3011ms)\\n✔ Malformed source and readonly fields retain user bytes (202.9149ms)\\n✔ Jelly numeric updates preserve comments, inline literals and unrelated source (15.9253ms)\\n✔ Board commands preview without persistence and reject impossible initial states (426.5205ms)\\n✔ Devkit JSON level copy, generated module and activation in the sample (423.0829ms)\\n✔ Original level editor definition, field.set, object.transform and collection commands (211.1968ms)\\n✔ YAML scalar save preserves Unicode, comments, CRLF and ambiguous strings (524.2617ms)\\n✔ YAML collection edits keep annotations with items across reorder and cloning (195.1047ms)\\n✔ Level imports validate YAML and JSON5 without touching the project or loading unsafe types (140.5623ms)\\n✔ Local TypeScript provider edits only declared literal and detects descriptor changes (258.0592ms)\\n✔ CSV provider preserves typed columns and handles quoting, multiline data and checkpoints (444.6226ms)\\n✔ Provider declarations never load executable modules or write outside their chosen subtree (358.3582ms)\\n✔ Multi-document transactions save YAML and JSON together and reject stale source hashes (259.5082ms)\\n✔ Paths reject cycles and reserved protocol extensions report the limitation (138.7913ms)\\n✔ Asset-picker changes require matching files in the same project (130.7816ms)\\n✔ Static discovery reports parameter candidates and references without executing scripts (94.1451ms)\\n✔ Draft requests require a current build from the same project (494.7546ms)\\n✔ Packed glTF embeds dependencies, checks hashes and keeps versions scoped (317.6193ms)\\nℹ tests 25\\nℹ suites 0\\nℹ pass 25\\nℹ fail 0\\nℹ cancelled 0\\nℹ skipped 0\\nℹ todo 0\\nℹ duration_ms 7972.3637
+# Subtest: playtest checks replay actions, applies numeric defaults and retains no unrelated fields
+ok 112 - playtest checks replay actions, applies numeric defaults and retains no unrelated fields
+  ---
+  duration_ms: 1.2843
+  type: 'test'
+  ...
+# Subtest: playtest rejects unsupported actions and points with 1-based step numbers
+ok 113 - playtest rejects unsupported actions and points with 1-based step numbers
+  ---
+  duration_ms: 0.5106
+  type: 'test'
+  ...
+# Subtest: playtest limits duration, viewport, DPR and step volume
+ok 114 - playtest limits duration, viewport, DPR and step volume
+  ---
+  duration_ms: 0.2145
+  type: 'test'
+  ...
+# Subtest: SDK callback aliases require the right channel, source and event name
+ok 115 - SDK callback aliases require the right channel, source and event name
+  ---
+  duration_ms: 0.3633
+  type: 'test'
+  ...
+# Subtest: video export preserves aspect ratio and checks duration, resolution and frame rate
+ok 116 - video export preserves aspect ratio and checks duration, resolution and frame rate
+  ---
+  duration_ms: 0.4503
+  type: 'test'
+  ...
+# Subtest: playtest persists one independent draft per project and never changes a source snapshot
+ok 117 - playtest persists one independent draft per project and never changes a source snapshot
+  ---
+  duration_ms: 3.8469
+  type: 'test'
+  ...
+# Subtest: playtest requires a successful build of the selected project and channel
+ok 118 - playtest requires a successful build of the selected project and channel
+  ---
+  duration_ms: 1.1251
+  type: 'test'
+  ...
+# Subtest: playtest incomplete writes after shutdown become retryable failures, never completed videos
+ok 119 - playtest incomplete writes after shutdown become retryable failures, never completed videos
+  ---
+  duration_ms: 3.2595
+  type: 'test'
+  ...
+# Subtest: playtest media is project-bound, hash checked, and supports byte ranges
+ok 120 - playtest media is project-bound, hash checked, and supports byte ranges
+  ---
+  duration_ms: 26.9921
+  type: 'test'
+  ...
+# Subtest: playtest missing output is surfaced as a failed report, never a URL
+ok 121 - playtest missing output is surfaced as a failed report, never a URL
+  ---
+  duration_ms: 3.1432
+  type: 'test'
+  ...
+# Subtest: reference capture validates byte input and takes a private copy
+ok 122 - reference capture validates byte input and takes a private copy
+  ---
+  duration_ms: 5.1045
+  type: 'test'
+  ...
+# Subtest: reference capture rejects invalid dimensions, times and oversized plans before launch
+ok 123 - reference capture rejects invalid dimensions, times and oversized plans before launch
+  ---
+  duration_ms: 0.7736
+  type: 'test'
+  ...
+# Subtest: reference capture accepts only finite normalized pointers in a bounded timeline
+ok 124 - reference capture accepts only finite normalized pointers in a bounded timeline
+  ---
+  duration_ms: 1.2151
+  type: 'test'
+  ...
+# Subtest: reference build reads only allowlisted static assets
+ok 125 - reference build reads only allowlisted static assets
+  ---
+  duration_ms: 10.0873
+  type: 'test'
+  ...
+# Subtest: reference capture never falls back to an unsandboxed browser when unavailable
+ok 126 - reference capture never falls back to an unsandboxed browser when unavailable
+  ---
+  duration_ms: 3.0214
+  type: 'test'
+  ...
+# Subtest: reference build favors verified previews and blocks traversal or a changed artifact
+ok 127 - reference build favors verified previews and blocks traversal or a changed artifact
+  ---
+  duration_ms: 25.4546
+  type: 'test'
+  ...
+# Subtest: reference build rejects remote roots, malformed manifests and missing index files
+ok 128 - reference build rejects remote roots, malformed manifests and missing index files
+  ---
+  duration_ms: 3.1923
+  type: 'test'
+  ...
+# Subtest: reference bundle snapshots in-memory files, skips audio and accepts empty CSS
+ok 129 - reference bundle snapshots in-memory files, skips audio and accepts empty CSS
+  ---
+  duration_ms: 0.66
+  type: 'test'
+  ...
+# Subtest: reference bundle rejects untrusted file names and malformed maps before launch
+ok 130 - reference bundle rejects untrusted file names and malformed maps before launch
+  ---
+  duration_ms: 2.0546
+  type: 'test'
+  ...
+# Subtest: reference bundle bounds file count, per-file and total expanded size
+ok 131 - reference bundle bounds file count, per-file and total expanded size
+  ---
+  duration_ms: 1.0369
+  type: 'test'
+  ...
+# Subtest: identical nonblank frames compare at 100, preserve input, and yield independently readable PNGs
+ok 132 - identical nonblank frames compare at 100, preserve input, and yield independently readable PNGs
+  ---
+  duration_ms: 31.3427
+  type: 'test'
+  ...
+# Subtest: area resampling preserves a doubled frame, different aspect ratios show unmatched regions
+ok 133 - area resampling preserves a doubled frame, different aspect ratios show unmatched regions
+  ---
+  duration_ms: 23.8096
+  type: 'test'
+  ...
+# Subtest: known colour change gives exact RGB MAE and the correct zone, moves affect structure
+ok 134 - known colour change gives exact RGB MAE and the correct zone, moves affect structure
+  ---
+  duration_ms: 35.6205
+  type: 'test'
+  ...
+# Subtest: timeline alignment sorts timestamps, detects frozen, opposite and extra motion
+ok 135 - timeline alignment sorts timestamps, detects frozen, opposite and extra motion
+  ---
+  duration_ms: 74.8762
+  type: 'test'
+  ...
+# Subtest: missing, invalid or duplicate timestamps lower confidence and never bridge a missing interval
+ok 136 - missing, invalid or duplicate timestamps lower confidence and never bridge a missing interval
+  ---
+  duration_ms: 47.5444
+  type: 'test'
+  ...
+# Subtest: empty input, blank images, transparent RGB noise and tiny fragments cannot certify a match
+ok 137 - empty input, blank images, transparent RGB noise and tiny fragments cannot certify a match
+  ---
+  duration_ms: 43.9366
+  type: 'test'
+  ...
+# Subtest: reject oversized, malformed or truncated PNGs, CRC failures and excess compressed rows
+ok 138 - reject oversized, malformed or truncated PNGs, CRC failures and excess compressed rows
+  ---
+  duration_ms: 10.3139
+  type: 'test'
+  ...
+# Subtest: batch byte and pixel limits are checked before any malformed image is decompressed
+ok 139 - batch byte and pixel limits are checked before any malformed image is decompressed
+  ---
+  duration_ms: 0.4889
+  type: 'test'
+  ...
+# Subtest: all five PNG row predictors decode grayscale, RGB and alpha consistently with independent fixtures
+ok 140 - all five PNG row predictors decode grayscale, RGB and alpha consistently with independent fixtures
+  ---
+  duration_ms: 23.6006
+  type: 'test'
+  ...
+# Subtest: indexed PNG palette and per-index transparency are composited before comparison
+ok 141 - indexed PNG palette and per-index transparency are composited before comparison
+  ---
+  duration_ms: 8.2147
+  type: 'test'
+  ...
+# Subtest: contact sheet remains bounded and retains first, last and worst frames
+ok 142 - contact sheet remains bounded and retains first, last and worst frames
+  ---
+  duration_ms: 53.2254
+  type: 'test'
+  ...
+# Subtest: aborting before or during a comparison rejects with the cancellation instead of returning a score
+ok 143 - aborting before or during a comparison rejects with the cancellation instead of returning a score
+  ---
+  duration_ms: 1.2687
+  type: 'test'
+  ...
+# Subtest: 参考迭代 · 视觉高分但局部不一致仍修正，二次审批，合并提交并一次撤销
+ok 144 - 参考迭代 · 视觉高分但局部不一致仍修正，二次审批，合并提交并一次撤销
+  ---
+  duration_ms: 7258.4773
+  type: 'test'
+  ...
+# Subtest: 参考迭代 · 只对比模式零次修正，来源图不写入工程
+ok 145 - 参考迭代 · 只对比模式零次修正，来源图不写入工程
+  ---
+  duration_ms: 4048.5897
+  type: 'test'
+  ...
+# Subtest: 参考迭代 · 限两轮额外修改，始终未达标时保留三次对比和三项构建
+ok 146 - 参考迭代 · 限两轮额外修改，始终未达标时保留三次对比和三项构建
+  ---
+  duration_ms: 7577.5025
+  type: 'test'
+  ...
+# Subtest: 参考迭代 · 对比缺帧或浏览器失败均不追加模型支出
+ok 147 - 参考迭代 · 对比缺帧或浏览器失败均不追加模型支出
+  ---
+  duration_ms: 10184.3109
+  type: 'test'
+  ...
+# Subtest: 参考迭代 · 后续未产出补丁则不重复编译，明确保留首版
+ok 148 - 参考迭代 · 后续未产出补丁则不重复编译，明确保留首版
+  ---
+  duration_ms: 4986.0754
+  type: 'test'
+  ...
+# Subtest: 参考迭代 · 拒绝第二个补丁，仅第一个获批版本进入 Git，用户可以撤销
+ok 149 - 参考迭代 · 拒绝第二个补丁，仅第一个获批版本进入 Git，用户可以撤销
+  ---
+  duration_ms: 7177.9437
+  type: 'test'
+  ...
+# Subtest: 参考迭代 · 对比阶段停止会中断采集，保留已写入版本和可追溯构建
+ok 150 - 参考迭代 · 对比阶段停止会中断采集，保留已写入版本和可追溯构建
+  ---
+  duration_ms: 4415.6019
+  type: 'test'
+  ...
+# Subtest: 视频推断 · 自动播放操作限定主视频，手动输入、清空和已比较的时间轴都受保护
+ok 151 - 视频推断 · 自动播放操作限定主视频，手动输入、清空和已比较的时间轴都受保护
+  ---
+  duration_ms: 2.462
+  type: 'test'
+  ...
+# Subtest: 视频推断 · 不接受越界、过密、未知操作，允许仅观察画面
+ok 152 - 视频推断 · 不接受越界、过密、未知操作，允许仅观察画面
+  ---
+  duration_ms: 0.9966
+  type: 'test'
+  ...
+# Subtest: 附件协议 · 保留主次引用，拦截伪造元数据与跨工程读取
+ok 153 - 附件协议 · 保留主次引用，拦截伪造元数据与跨工程读取
+  ---
+  duration_ms: 283.7429
+  type: 'test'
+  ...
+# Subtest: 分片上传 · 顺序与完整性、重复确认、工程隔离、取消清理
+ok 154 - 分片上传 · 顺序与完整性、重复确认、工程隔离、取消清理
+  ---
+  duration_ms: 113.2453
+  type: 'test'
+  ...
+# Subtest: 时轴 · 主参考动作校验，长视频压缩提示与显式空操作
+ok 155 - 时轴 · 主参考动作校验，长视频压缩提示与显式空操作
+  ---
+  duration_ms: 2.3036
+  type: 'test'
+  ...
+# Subtest: HTML 静态接口 · 不在网页响应执行代码，附件 ID 可发起空文本只读回合
+ok 156 - HTML 静态接口 · 不在网页响应执行代码，附件 ID 可发起空文本只读回合
+  ---
+  duration_ms: 2537.5307
+  type: 'test'
+  ...
+# Subtest: 工具权限 · 只开放本次素材，采用静态图须进入补丁计划
+ok 157 - 工具权限 · 只开放本次素材，采用静态图须进入补丁计划
+  ---
+  duration_ms: 393.4731
+  type: 'test'
+  ...
+# Subtest: 静态页面保留可追溯的元素、样式、交互、文案、变量和条件
+ok 158 - 静态页面保留可追溯的元素、样式、交互、文案、变量和条件
+  ---
+  duration_ms: 178.5109
+  type: 'test'
+  ...
+# Subtest: 静态输入不会执行脚本、打开外链或读取磁盘引用，不把常见 URL 凭据写到报告中
+ok 159 - 静态输入不会执行脚本、打开外链或读取磁盘引用，不把常见 URL 凭据写到报告中
+  ---
+  duration_ms: 1.969
+  type: 'test'
+  ...
+# Subtest: 静态读取文本数据链接和配置，区分独立字面量与动态表达式
+ok 160 - 静态读取文本数据链接和配置，区分独立字面量与动态表达式
+  ---
+  duration_ms: 1.4572
+  type: 'test'
+  ...
+# Subtest: PNG、JPEG、WebP 可从元素、CSS、脚本和资源表静态导入，去重并生成安全文件名
+ok 161 - PNG、JPEG、WebP 可从元素、CSS、脚本和资源表静态导入，去重并生成安全文件名
+  ---
+  duration_ms: 4.1583
+  type: 'test'
+  ...
+# Subtest: 不导入音频、GIF、SVG、动画、超大尺寸、压缩异常、伪装和截断的图片
+ok 162 - 不导入音频、GIF、SVG、动画、超大尺寸、压缩异常、伪装和截断的图片
+  ---
+  duration_ms: 4.0464
+  type: 'test'
+  ...
+# Subtest: 同一文件改变声明不会绕过类型检查，重复项不会占用静态图数量预算
+ok 163 - 同一文件改变声明不会绕过类型检查，重复项不会占用静态图数量预算
+  ---
+  duration_ms: 28.3862
+  type: 'test'
+  ...
+# Subtest: 资源表按单字符串读取，遇到非 JSON 表达式停止，后面的常规脚本仍能读取
+ok 164 - 资源表按单字符串读取，遇到非 JSON 表达式停止，后面的常规脚本仍能读取
+  ---
+  duration_ms: 1.3901
+  type: 'test'
+  ...
+# Subtest: 受限单层解包，拒绝错误的 zlib、过高展开比和二次展开
+ok 165 - 受限单层解包，拒绝错误的 zlib、过高展开比和二次展开
+  ---
+  duration_ms: 24.2651
+  type: 'test'
+  ...
+# Subtest: 拒绝过大、非 HTML、非 UTF-8、深嵌套、过量属性的输入
+ok 166 - 拒绝过大、非 HTML、非 UTF-8、深嵌套、过量属性的输入
+  ---
+  duration_ms: 2.83
+  type: 'test'
+  ...
+# Subtest: 文本按 UTF-8 字节分块，总预算、词法预算和内嵌资源计数生效
+ok 167 - 文本按 UTF-8 字节分块，总预算、词法预算和内嵌资源计数生效
+  ---
+  duration_ms: 213.9052
+  type: 'test'
+  ...
+# Subtest: 自有 MoonHarbor 的 14 个渠道包装均能静态定位游戏模块
+ok 168 - 自有 MoonHarbor 的 14 个渠道包装均能静态定位游戏模块
+  ---
+  duration_ms: 630.3379
+  type: 'test'
+  ...
+# Subtest: 自有 JellyPop 的 6 个渠道包装均能静态定位游戏模块
+ok 169 - 自有 JellyPop 的 6 个渠道包装均能静态定位游戏模块
+  ---
+  duration_ms: 336.3295
+  type: 'test'
+  ...
+# Subtest: 独立解析进程完整传输图片，能取消解析并保留输入错误状态
+ok 170 - 独立解析进程完整传输图片，能取消解析并保留输入错误状态
+  ---
+  duration_ms: 379.9308
+  type: 'test'
+  ...
+# Subtest: 进程边界 · 100,000,000 字节 HTML 仍能识别数据段后的玩法
+ok 171 - 进程边界 · 100,000,000 字节 HTML 仍能识别数据段后的玩法
+  ---
+  duration_ms: 757.0511
+  type: 'test'
+  ...
+# Subtest: 进程边界 · 单图 8 MiB、合计 32 MiB 的图片可完整返回
+ok 172 - 进程边界 · 单图 8 MiB、合计 32 MiB 的图片可完整返回
+  ---
+  duration_ms: 610.6127
+  type: 'test'
+  ...
+# Subtest: reference files reject empty, oversized, active and spoofed inputs before opening a browser
+ok 173 - reference files reject empty, oversized, active and spoofed inputs before opening a browser
+  ---
+  duration_ms: 2.2576
+  type: 'test'
+  ...
+# Subtest: invalid millisecond lists and nonzero image positions fail before decoding
+ok 174 - invalid millisecond lists and nonzero image positions fail before decoding
+  ---
+  duration_ms: 0.6697
+  type: 'test'
+  ...
+# Subtest: a header-only MediaRecorder result reports missing frames before browser launch
+ok 175 - a header-only MediaRecorder result reports missing frames before browser launch
+  ---
+  duration_ms: 1.5878
+  type: 'test'
+  ...
+# Subtest: cancellation works without a browser for valid files and accepted MIME aliases
+ok 176 - cancellation works without a browser for valid files and accepted MIME aliases
+  ---
+  duration_ms: 1.033
+  type: 'test'
+  ...
+# Subtest: adaptive schedules cover the whole clip, bound cost and retain a large change
+ok 177 - adaptive schedules cover the whole clip, bound cost and retain a large change
+  ---
+  duration_ms: 1.1828
+  type: 'test'
+  ...
+# Subtest: visible color clusters and shifts distinguish a moving accent from a scene change
+ok 178 - visible color clusters and shifts distinguish a moving accent from a scene change
+  ---
+  duration_ms: 6.2601
+  type: 'test'
+  ...
+# Subtest: fully transparent pixels are excluded from colors and opacity
+ok 179 - fully transparent pixels are excluded from colors and opacity
+  ---
+  duration_ms: 0.6134
+  type: 'test'
+  ...
+# Subtest: Store 和 Deflate 均保留原始文件字节，去掉入口共同外层，支持空样式和唯一 htm
+ok 180 - Store 和 Deflate 均保留原始文件字节，去掉入口共同外层，支持空样式和唯一 htm
+  ---
+  duration_ms: 75.5735
+  type: 'test'
+  ...
+# Subtest: 按入口关联脚本模块、配置、样式导入、相对图片与循环引用，未引用文件不进入正文
+ok 181 - 按入口关联脚本模块、配置、样式导入、相对图片与循环引用，未引用文件不进入正文
+  ---
+  duration_ms: 202.6334
+  type: 'test'
+  ...
+# Subtest: 相对 base 和 CSS 按目录解析，内联位图与独立文件合并去重，跳过伪装图片
+ok 182 - 相对 base 和 CSS 按目录解析，内联位图与独立文件合并去重，跳过伪装图片
+  ---
+  duration_ms: 27.3457
+  type: 'test'
+  ...
+# Subtest: 远程地址、文件 URL、越界及其编码变体均不能选取同名本地文件
+ok 183 - 远程地址、文件 URL、越界及其编码变体均不能选取同名本地文件
+  ---
+  duration_ms: 2.0435
+  type: 'test'
+  ...
+# Subtest: 独立音频不做解压、导入或转发，清单只提示数量
+ok 184 - 独立音频不做解压、导入或转发，清单只提示数量
+  ---
+  duration_ms: 1.2021
+  type: 'test'
+  ...
+# Subtest: 拒绝路径穿越、非法设备名、隐藏和私有配置、可执行文件、嵌套压缩包
+ok 185 - 拒绝路径穿越、非法设备名、隐藏和私有配置、可执行文件、嵌套压缩包
+  ---
+  duration_ms: 2.6314
+  type: 'test'
+  ...
+# Subtest: 入口唯一，拒绝同名、大小写、目录、标准化和跨根冲突
+ok 186 - 入口唯一，拒绝同名、大小写、目录、标准化和跨根冲突
+  ---
+  duration_ms: 8.599
+  type: 'test'
+  ...
+# Subtest: 拒绝 symlink、特殊节点、加密、伪造校验、截断和不匹配的本地目录记录
+ok 187 - 拒绝 symlink、特殊节点、加密、伪造校验、截断和不匹配的本地目录记录
+  ---
+  duration_ms: 1.9137
+  type: 'test'
+  ...
+# Subtest: 512 文件边界、压缩比例、输入大小和单个文件上限在展开前生效
+ok 188 - 512 文件边界、压缩比例、输入大小和单个文件上限在展开前生效
+  ---
+  duration_ms: 96.1699
+  type: 'test'
+  ...
+# Subtest: 配套 JS 的 JSON 页面封装可读，表达式版本不会执行
+ok 189 - 配套 JS 的 JSON 页面封装可读，表达式版本不会执行
+  ---
+  duration_ms: 2.5472
+  type: 'test'
+  ...
+# Subtest: 大依赖先加载时仍优先呈现独立玩法脚本，隔离试玩的入口不改写
+ok 190 - 大依赖先加载时仍优先呈现独立玩法脚本，隔离试玩的入口不改写
+  ---
+  duration_ms: 281.5016
+  type: 'test'
+  ...
+# Subtest: 自有 MoonHarbor 的全部 10 个渠道 ZIP，含 Adikteev 与 Google，静态定位成功
+ok 191 - 自有 MoonHarbor 的全部 10 个渠道 ZIP，含 Adikteev 与 Google，静态定位成功
+  ---
+  duration_ms: 752.4667
+  type: 'test'
+  ...
+# Subtest: 隔离解析保留 Buffer、Map、原入口及脚本文本，失败时返回冲突状态
+ok 192 - 隔离解析保留 Buffer、Map、原入口及脚本文本，失败时返回冲突状态
+  ---
+  duration_ms: 554.6171
+  type: 'test'
+  ...
+# Subtest: 真实展开 96 MiB 的包可通过隔离进程，多一个字节时拒绝
+ok 193 - 真实展开 96 MiB 的包可通过隔离进程，多一个字节时拒绝
+  ---
+  duration_ms: 3040.3651
+  type: 'test'
+  ...
+# Subtest: 本地桌面读取工程目录、真实工具版本、预览状态与项目边界
+ok 194 - 本地桌面读取工程目录、真实工具版本、预览状态与项目边界
+  ---
+  duration_ms: 636.1693
+  type: 'test'
+  ...
+# Subtest: 受控终端切换目录、列文件、检索与读取文本，拒绝任意进程或工程外路径
+ok 195 - 受控终端切换目录、列文件、检索与读取文本，拒绝任意进程或工程外路径
+  ---
+  duration_ms: 393.7835
+  type: 'test'
+  ...
+# Subtest: 任务面板汇集导出、会话、录制和素材，日志脱敏、详情及停止受工程约束
+ok 196 - 任务面板汇集导出、会话、录制和素材，日志脱敏、详情及停止受工程约束
+  ---
+  duration_ms: 240.8533
+  type: 'test'
+  ...
+# Subtest: 终端只允许预览和导出两种队列参数，不透传额外配置或命令
+ok 197 - 终端只允许预览和导出两种队列参数，不透传额外配置或命令
+  ---
+  duration_ms: 52.1468
+  type: 'test'
+  ...
+# Subtest: 终端版本诊断读自动建库后的真实 Git 状态、历史与改动
+ok 198 - 终端版本诊断读自动建库后的真实 Git 状态、历史与改动
+  ---
+  duration_ms: 3334.0106
+  type: 'test'
+  ...
+# Subtest: 分享快照 · 真实 HTTP、会话存储和服务重启
+    # Subtest: 选择两轮按原顺序保存，含用户补充，不带未选消息、附件、权限和运行日志
+    ok 1 - 选择两轮按原顺序保存，含用户补充，不带未选消息、附件、权限和运行日志
+      ---
+      duration_ms: 7.4304
+      type: 'test'
+      ...
+    # Subtest: 独立页面和依赖可加载，页面与正文均禁止缓存
+    ok 2 - 独立页面和依赖可加载，页面与正文均禁止缓存
+      ---
+      duration_ms: 16.3407
+      type: 'test'
+      ...
+    # Subtest: 无效选择、重复、超量、中断、空标题与错误类型均不生成快照
+    ok 3 - 无效选择、重复、超量、中断、空标题与错误类型均不生成快照
+      ---
+      duration_ms: 27.4381
+      type: 'test'
+      ...
+    # Subtest: 项目隔离和操作范围，错误目标不影响原快照
+    ok 4 - 项目隔离和操作范围，错误目标不影响原快照
+      ---
+      duration_ms: 28.3531
+      type: 'test'
+      ...
+    # Subtest: 生成后追加、改名、归档和服务重启均不改变旧快照
+    ok 5 - 生成后追加、改名、归档和服务重启均不改变旧快照
+      ---
+      duration_ms: 539.6751
+      type: 'test'
+      ...
+    # Subtest: 标题、问题与答案统一脱敏，保留普通项目文字
+    ok 6 - 标题、问题与答案统一脱敏，保留普通项目文字
+      ---
+      duration_ms: 166.9903
+      type: 'test'
+      ...
+    # Subtest: 附件专用轮次不把默认文件名作为标题或正文公开
+    ok 7 - 附件专用轮次不把默认文件名作为标题或正文公开
+      ---
+      duration_ms: 114.5263
+      type: 'test'
+      ...
+    # Subtest: 只有显式选择才能发布本轮附件，不能跨轮、跨分享或指定其他构建
+    ok 8 - 只有显式选择才能发布本轮附件，不能跨轮、跨分享或指定其他构建
+      ---
+      duration_ms: 201.1496
+      type: 'test'
+      ...
+    # Subtest: 损坏一份文件仍可读取其他快照，并能撤销损坏项
+    ok 9 - 损坏一份文件仍可读取其他快照，并能撤销损坏项
+      ---
+      duration_ms: 19.9227
+      type: 'test'
+      ...
+    # Subtest: 撤销仅删除目标分享，旧链接重启后仍失效，源会话可读
+    ok 10 - 撤销仅删除目标分享，旧链接重启后仍失效，源会话可读
+      ---
+      duration_ms: 377.695
+      type: 'test'
+      ...
+    1..10
+ok 199 - 分享快照 · 真实 HTTP、会话存储和服务重启
+  ---
+  duration_ms: 6214.2609
+  type: 'test'
+  ...
+# Subtest: 16 项默认技能和 4 项选装技能使用本机版本锁，不借用历史摘要
+ok 200 - 16 项默认技能和 4 项选装技能使用本机版本锁，不借用历史摘要
+  ---
+  duration_ms: 208.8558
+  type: 'test'
+  ...
+# Subtest: 推荐按本地任务关键词排序，显式选择优先，自动推荐可以关闭
+ok 201 - 推荐按本地任务关键词排序，显式选择优先，自动推荐可以关闭
+  ---
+  duration_ms: 44.5371
+  type: 'test'
+  ...
+# Subtest: 消息技能数量、无效名称、失效修订以及未知技能被拒绝
+ok 202 - 消息技能数量、无效名称、失效修订以及未知技能被拒绝
+  ---
+  duration_ms: 16.7994
+  type: 'test'
+  ...
+# Subtest: 启停跨重载保持、项目隔离、忙碌锁、并发修订冲突和原站 lockHash 兼容
+ok 203 - 启停跨重载保持、项目隔离、忙碌锁、并发修订冲突和原站 lockHash 兼容
+  ---
+  duration_ms: 32.9821
+  type: 'test'
+  ...
+# Subtest: 四个额外本机技能按需导入、启用、检查和移除
+ok 204 - 四个额外本机技能按需导入、启用、检查和移除
+  ---
+  duration_ms: 428.111
+  type: 'test'
+  ...
+# Subtest: 手工编辑源文件不会改变锁定正文，同步后拒绝旧会话修订
+ok 205 - 手工编辑源文件不会改变锁定正文，同步后拒绝旧会话修订
+  ---
+  duration_ms: 116.5264
+  type: 'test'
+  ...
+# Subtest: 依赖按顺序只加载一次，检查循环和停用冲突，传递依赖改动会使固定技能失效
+ok 206 - 依赖按顺序只加载一次，检查循环和停用冲突，传递依赖改动会使固定技能失效
+  ---
+  duration_ms: 57.5542
+  type: 'test'
+  ...
+# Subtest: 坏正文、同名覆盖、错误路径、超长正文和缺少依赖均不写入项目
+ok 207 - 坏正文、同名覆盖、错误路径、超长正文和缺少依赖均不写入项目
+  ---
+  duration_ms: 112.8148
+  type: 'test'
+  ...
+# Subtest: 本地工具开关对新一轮和已获取的工具实例都生效，不接受任意命令/服务
+ok 208 - 本地工具开关对新一轮和已获取的工具实例都生效，不接受任意命令/服务
+  ---
+  duration_ms: 132.0381
+  type: 'test'
+  ...
+# Subtest: 图片和音频工具遵守只读与项目开关，候选内容只有提交后才写入工程
+ok 209 - 图片和音频工具遵守只读与项目开关，候选内容只有提交后才写入工程
+  ---
+  duration_ms: 308.7593
+  type: 'test'
+  ...
+# Subtest: 16 种内置技能均可检查当前 Cocos 工程，未构建状态不冒充已验证
+ok 210 - 16 种内置技能均可检查当前 Cocos 工程，未构建状态不冒充已验证
+  ---
+  duration_ms: 2109.419
+  type: 'test'
+  ...
+# Subtest: 语言扫描识别 17 种语言的缺失项、占位符、镜像差异和硬编码位置
+ok 211 - 语言扫描识别 17 种语言的缺失项、占位符、镜像差异和硬编码位置
+  ---
+  duration_ms: 141.6134
+  type: 'test'
+  ...
+# Subtest: 模板保护识别 SDK 方法和配置差异，忽略只在注释里出现的调用
+ok 212 - 模板保护识别 SDK 方法和配置差异，忽略只在注释里出现的调用
+  ---
+  duration_ms: 195.756
+  type: 'test'
+  ...
+# Subtest: 真实工程素材索引按格式、指纹和大小统计，忽略非游戏图片及其他工程
+ok 213 - 真实工程素材索引按格式、指纹和大小统计，忽略非游戏图片及其他工程
+  ---
+  duration_ms: 232.0362
+  type: 'test'
+  ...
+# Subtest: 预览与交付包分开，保留旧源码标记、解压大小与渠道边界
+ok 214 - 预览与交付包分开，保留旧源码标记、解压大小与渠道边界
+  ---
+  duration_ms: 0.6977
+  type: 'test'
+  ...
+# Subtest: DPR 低于设备密度触发提示，丢失报告不会产生虚假测量
+ok 215 - DPR 低于设备密度触发提示，丢失报告不会产生虚假测量
+  ---
+  duration_ms: 0.3896
+  type: 'test'
+  ...
+# Subtest: 下载版本锁可以独立核验，损坏的制品拒绝使用
+ok 216 - 下载版本锁可以独立核验，损坏的制品拒绝使用
+  ---
+  duration_ms: 114.035
+  type: 'test'
+  ...
+# Subtest: 自定义技能 ZIP 跨项目复用，将文本参考附加到明确选择的技能
+ok 217 - 自定义技能 ZIP 跨项目复用，将文本参考附加到明确选择的技能
+  ---
+  duration_ms: 30.9971
+  type: 'test'
+  ...
+# Subtest: 拒绝无正文、可执行文件、越界路径、清单摘要错误、超量和重复文件的压缩包
+ok 218 - 拒绝无正文、可执行文件、越界路径、清单摘要错误、超量和重复文件的压缩包
+  ---
+  duration_ms: 10.9639
+  type: 'test'
+  ...
+# Subtest: 读取包含 SKILL.md 与文本引用的 TGZ，验证 TAR 文件头与大小
+ok 219 - 读取包含 SKILL.md 与文本引用的 TGZ，验证 TAR 文件头与大小
+  ---
+  duration_ms: 1.8935
+  type: 'test'
+  ...
+# Subtest: 恢复历史修订、恢复缺失文件，并在磁盘已变化时拒绝覆盖
+ok 220 - 恢复历史修订、恢复缺失文件，并在磁盘已变化时拒绝覆盖
+  ---
+  duration_ms: 151.9064
+  type: 'test'
+  ...
+# Subtest: engine packages and platform declarations are pinned
+ok 221 - engine packages and platform declarations are pinned
+  ---
+  duration_ms: 9.3591
+  type: 'test'
+  ...
+# Subtest: names, IDs, channels and store links are validated before use
+ok 222 - names, IDs, channels and store links are validated before use
+  ---
+  duration_ms: 0.9907
+  type: 'test'
+  ...
+# Subtest: starter and playable create isolated Cocos projects with stable source snapshots
+ok 223 - starter and playable create isolated Cocos projects with stable source snapshots
+  ---
+  duration_ms: 913.9792
+  type: 'test'
+  ...
+# Subtest: Devkit flags missing gameplay calls and skips compilation on failure
+ok 224 - Devkit flags missing gameplay calls and skips compilation on failure
+  ---
+  duration_ms: 130.2607
+  type: 'test'
+  ...
+# Subtest: package check rejects a wrong payload, altered files, or missing zip index
+ok 225 - package check rejects a wrong payload, altered files, or missing zip index
+  ---
+  duration_ms: 7.1446
+  type: 'test'
+  ...
+# Subtest: compiled resource digest detects an altered asset or a missing bundle
+ok 226 - compiled resource digest detects an altered asset or a missing bundle
+  ---
+  duration_ms: 15.2816
+  type: 'test'
+  ...
+# Subtest: preview-only sandbox does not grant site access or change packaged content
+ok 227 - preview-only sandbox does not grant site access or change packaged content
+  ---
+  duration_ms: 0.4718
+  type: 'test'
+  ...
+# Subtest: project API persists settings, sources and tree, without automatic builds during this test
+ok 228 - project API persists settings, sources and tree, without automatic builds during this test
+  ---
+  duration_ms: 2485.369
+  type: 'test'
+  ...
+# Subtest: HTTP rejects nonlocal requests, wrong request types and missing resources
+ok 229 - HTTP rejects nonlocal requests, wrong request types and missing resources
+  ---
+  duration_ms: 10.9037
+  type: 'test'
+  ...
+# Subtest: on restart only unfinished builds are marked interrupted
+ok 230 - on restart only unfinished builds are marked interrupted
+  ---
+  duration_ms: 3.3724
+  type: 'test'
+  ...
+# Subtest: the visual click tester never treats cells on adjacent row edges as neighbors
+ok 231 - the visual click tester never treats cells on adjacent row edges as neighbors
+  ---
+  duration_ms: 0.3872
+  type: 'test'
+  ...
+# Subtest: 真实 Jelly 模板连续两轮补丁，检查点差异及恢复与 sourceHash 一致
+ok 232 - 真实 Jelly 模板连续两轮补丁，检查点差异及恢复与 sourceHash 一致
+  ---
+  duration_ms: 2093.3605
+  type: 'test'
+  ...
+# Subtest: 补丁规划约束文字、路径、引用及语法，保留 CRLF，核准前后复核工程版本
+ok 233 - 补丁规划约束文字、路径、引用及语法，保留 CRLF，核准前后复核工程版本
+  ---
+  duration_ms: 51.4505
+  type: 'test'
+  ...
+# Subtest: 同批后续文件被占用时撤回本轮更改，保留并发写入的用户内容
+ok 234 - 同批后续文件被占用时撤回本轮更改，保留并发写入的用户内容
+  ---
+  duration_ms: 76.4687
+  type: 'test'
+  ...
+# Subtest: 真实 Jelly 备份解析，多分支与单次票据，选择非 HEAD 分支原样恢复
+ok 235 - 真实 Jelly 备份解析，多分支与单次票据，选择非 HEAD 分支原样恢复
+  ---
+  duration_ms: 7082.198
+  type: 'test'
+  ...
+# 恢复 main cd2aba069150，保留 feature/预览 9808b762b2b8，源工程摘要不变
+# Subtest: 仅完整 v2 历史可审阅，拒绝无关引用、缺损包和越限声明，不留项目数据
+ok 236 - 仅完整 v2 历史可审阅，拒绝无关引用、缺损包和越限声明，不留项目数据
+  ---
+  duration_ms: 2655.3982
+  type: 'test'
+  ...
+# Subtest: 校验每个历史树和未选中的分支，修改过的受保护模板或构建配置不会进入恢复流程
+ok 237 - 校验每个历史树和未选中的分支，修改过的受保护模板或构建配置不会进入恢复流程
+  ---
+  duration_ms: 13932.791
+  type: 'test'
+  ...
+# Subtest: 票据隔离、取消、过期和失败回滚，不覆盖同名工程或写入已存在的版本库
+ok 238 - 票据隔离、取消、过期和失败回滚，不覆盖同名工程或写入已存在的版本库
+  ---
+  duration_ms: 6519.4362
+  type: 'test'
+  ...
+# Subtest: HTTP 下载、审阅、确认后创建独立新工程，重启后分支、历史、二进制与工作树仍一致
+ok 239 - HTTP 下载、审阅、确认后创建独立新工程，重启后分支、历史、二进制与工作树仍一致
+  ---
+  duration_ms: 15241.7795
+  type: 'test'
+  ...
+# HTTP 备份 1024876 字节，选定提交 8df7922328a0，恢复摘要 449569f01d09，重启和切分支成功
+# Subtest: Git 不可用时清晰降级，普通文件操作保持可用
+ok 240 - Git 不可用时清晰降级，普通文件操作保持可用
+  ---
+  duration_ms: 15.4331
+  type: 'test'
+  ...
+# Subtest: 真实 Git 初始化、暂存/撤销、文件和历史差异、部分提交与全量提交
+ok 241 - 真实 Git 初始化、暂存/撤销、文件和历史差异、部分提交与全量提交
+  ---
+  duration_ms: 12483.5308
+  type: 'test'
+  ...
+# Subtest: 真实分支切换、冲突三方读取、选择本地或合入、合并中止和二进制解决
+ok 242 - 真实分支切换、冲突三方读取、选择本地或合入、合并中止和二进制解决
+  ---
+  duration_ms: 14438.4502
+  type: 'test'
+  ...
+# Subtest: 删除/编辑冲突接受删除，选择性历史还原与快进到本地备份
+ok 243 - 删除/编辑冲突接受删除，选择性历史还原与快进到本地备份
+  ---
+  duration_ms: 18719.8719
+  type: 'test'
+  ...
+# Subtest: 忽略工程自带 Git 设置，限制跨项目、路径和指令参数、隔离仓库配置
+ok 244 - 忽略工程自带 Git 设置，限制跨项目、路径和指令参数、隔离仓库配置
+  ---
+  duration_ms: 6105.3535
+  type: 'test'
+  ...
+# Subtest: 独立裸仓真实推送、离线获取和快进，原有备份引用独立保留
+ok 245 - 独立裸仓真实推送、离线获取和快进，原有备份引用独立保留
+  ---
+  duration_ms: 16798.4066
+  type: 'test'
+  ...
+# 原始提交 b890a1872b6f，独立仓库快进至 75428bb840b5，原备份未被修改
+# Subtest: 分叉不覆盖，接收分支可人工解决冲突，合并提交可正常推送
+ok 246 - 分叉不覆盖，接收分支可人工解决冲突，合并提交可正常推送
+  ---
+  duration_ms: 18066.9016
+  type: 'test'
+  ...
+# 接收分支 incoming/63adc59afb39，合并后两端一致 c33b27ab83ef
+# Subtest: 仅接收已复核的组件版本，拒绝外部地址、并行锁、跨工程和已更改的裸仓配置
+ok 247 - 仅接收已复核的组件版本，拒绝外部地址、并行锁、跨工程和已更改的裸仓配置
+  ---
+  duration_ms: 6219.2519
+  type: 'test'
+  ...
+# Subtest: 不导入链接，不为未验证的提交创建引用，原文件与历史可用
+ok 248 - 不导入链接，不为未验证的提交创建引用，原文件与历史可用
+  ---
+  duration_ms: 6941.5963
+  type: 'test'
+  ...
+# Subtest: HTTP 导出可移植 Git bundle，可独立恢复多个已提交分支且不包含工作区草稿
+ok 249 - HTTP 导出可移植 Git bundle，可独立恢复多个已提交分支且不包含工作区草稿
+  ---
+  duration_ms: 7982.9387
+  type: 'test'
+  ...
+# bundle 共 1017801 字节，SHA-256 0390e6deb690f274095b0f21db4a2a466c5447cf0988b3c9f9c5d7abab5e9e12，独立版本库验证并解包两个分支成功
+# Subtest: 文本保存按原始字节计算版本并在路径检索中保持行、列和大小写
+ok 250 - 文本保存按原始字节计算版本并在路径检索中保持行、列和大小写
+  ---
+  duration_ms: 43.9825
+  type: 'test'
+  ...
+# Subtest: 文件上传、二进制预览、单区间请求、危险内容作为纯文本返回和下载名
+ok 251 - 文件上传、二进制预览、单区间请求、危险内容作为纯文本返回和下载名
+  ---
+  duration_ms: 189.6889
+  type: 'test'
+  ...
+# Subtest: 移动与回收站携带 Cocos .meta，恢复不会覆盖同名内容
+ok 252 - 移动与回收站携带 Cocos .meta，恢复不会覆盖同名内容
+  ---
+  duration_ms: 118.388
+  type: 'test'
+  ...
+# Subtest: Codex 前后检查点管理文本、二进制、空目录并支持单文件还原及撤销
+ok 253 - Codex 前后检查点管理文本、二进制、空目录并支持单文件还原及撤销
+  ---
+  duration_ms: 114.2163
+  type: 'test'
+  ...
+# Subtest: 文件和目录互换、损坏的历史对象和隐藏文件不会导致部分覆盖
+ok 254 - 文件和目录互换、损坏的历史对象和隐藏文件不会导致部分覆盖
+  ---
+  duration_ms: 63.1918
+  type: 'test'
+  ...
+# Subtest: 限制工作目录、链接、别名、系统配置，且不读取其他工程
+ok 255 - 限制工作目录、链接、别名、系统配置，且不读取其他工程
+  ---
+  duration_ms: 10.7712
+  type: 'test'
+  ...
+# 已在临时工程间创建实际硬链接，nlink=2
+# 已在临时工程间创建实际目录链接
+# Subtest: 编辑器、模型、检查点、源码 ZIP 和构建共用文件清单与摘要
+ok 256 - 编辑器、模型、检查点、源码 ZIP 和构建共用文件清单与摘要
+  ---
+  duration_ms: 28.1744
+  type: 'test'
+  ...
+# Subtest: 本机 HTTP 与果冻示例真实集成，重启保留检查点、二进制、Git 和源码压缩包
+ok 257 - 本机 HTTP 与果冻示例真实集成，重启保留检查点、二进制、Git 和源码压缩包
+  ---
+  duration_ms: 5864.0558
+  type: 'test'
+  ...
+# 已验证 104 项真实模板内容，上传 81920 字节，原摘要 413a4534cec7，恢复一致
+1..257
+# tests 267
+# suites 0
+# pass 267
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 158578.5308

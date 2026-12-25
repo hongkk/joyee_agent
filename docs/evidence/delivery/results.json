@@ -1,0 +1,2032 @@
+{
+  "generatedAt": "2026-12-23T19:13:34.810Z",
+  "missingLogoRequests": 0,
+  "distinctChannelVersions": 142,
+  "browserRuntimeCases": 258,
+  "scope": "Offline Cocos/Devkit fixture. Raw ZIP/HTML files and isolated previews. No ad platform or store contacted.",
+  "channels": [
+    {
+      "id": "applovin",
+      "format": "html",
+      "protocol": "mraid",
+      "sdkNetwork": "applovin"
+    },
+    {
+      "id": "google",
+      "format": "zip",
+      "protocol": "none",
+      "sdkNetwork": "google"
+    },
+    {
+      "id": "tiktok",
+      "format": "zip",
+      "protocol": "none",
+      "sdkNetwork": "tiktok"
+    },
+    {
+      "id": "facebook",
+      "format": "zip",
+      "protocol": "none",
+      "sdkNetwork": "facebook"
+    },
+    {
+      "id": "ironsource",
+      "format": "html",
+      "protocol": "mraid",
+      "sdkNetwork": "ironsource"
+    },
+    {
+      "id": "unity",
+      "format": "html",
+      "protocol": "mraid",
+      "sdkNetwork": "unity"
+    },
+    {
+      "id": "liftoff",
+      "format": "zip",
+      "protocol": "mraid",
+      "sdkNetwork": "liftoff"
+    },
+    {
+      "id": "moloco",
+      "format": "html",
+      "protocol": "none",
+      "sdkNetwork": "facebook"
+    },
+    {
+      "id": "bigo",
+      "format": "zip",
+      "protocol": "none",
+      "sdkNetwork": "bigoads"
+    },
+    {
+      "id": "snapchat",
+      "format": "zip",
+      "protocol": "none",
+      "sdkNetwork": "snapchat"
+    },
+    {
+      "id": "inmobi",
+      "format": "zip",
+      "protocol": "mraid",
+      "sdkNetwork": "inmobi"
+    },
+    {
+      "id": "adikteev",
+      "format": "zip",
+      "protocol": "mraid",
+      "sdkNetwork": "adikteev"
+    },
+    {
+      "id": "remerge",
+      "format": "zip",
+      "protocol": "mraid",
+      "sdkNetwork": "remerge"
+    },
+    {
+      "id": "mintegral",
+      "format": "zip",
+      "protocol": "none",
+      "sdkNetwork": "mintegral"
+    }
+  ],
+  "raw": {
+    "compressed": {
+      "mode": "raw",
+      "compressed": true,
+      "obfuscated": false,
+      "optimization": {
+        "images": 0,
+        "webp": 0,
+        "imageBytesSaved": 0,
+        "js": 0,
+        "css": 0,
+        "skipped": 0
+      },
+      "generated": 14,
+      "staticallyChecked": 14,
+      "initialRuntimePassed": 14,
+      "firstFailures": [],
+      "finalRuntimePassed": 14,
+      "channels": {
+        "applovin": {
+          "bytes": 815133,
+          "digest": "6e01a44b5d1663b6"
+        },
+        "google": {
+          "bytes": 601468,
+          "digest": "c3b5e838ff1428b2"
+        },
+        "tiktok": {
+          "bytes": 601567,
+          "digest": "d7cd2170e5d1d053"
+        },
+        "facebook": {
+          "bytes": 601322,
+          "digest": "59e7e17ecc58b782"
+        },
+        "ironsource": {
+          "bytes": 815212,
+          "digest": "0dbd2cff239a1ffb"
+        },
+        "unity": {
+          "bytes": 815212,
+          "digest": "ccda6f5bb6d4da79"
+        },
+        "liftoff": {
+          "bytes": 601394,
+          "digest": "091ba3b5e77fa1c1"
+        },
+        "moloco": {
+          "bytes": 815133,
+          "digest": "05c2abfe7ceb44d2"
+        },
+        "bigo": {
+          "bytes": 601586,
+          "digest": "ece7338bc55875ad"
+        },
+        "snapchat": {
+          "bytes": 601592,
+          "digest": "99145aba292304d4"
+        },
+        "inmobi": {
+          "bytes": 601588,
+          "digest": "c85edfefb1666e2f"
+        },
+        "adikteev": {
+          "bytes": 601051,
+          "digest": "f358846fab03b9c3"
+        },
+        "remerge": {
+          "bytes": 601361,
+          "digest": "1c7da4ce93564bb1"
+        },
+        "mintegral": {
+          "bytes": 601323,
+          "digest": "f3c162dbc55132ad"
+        }
+      }
+    },
+    "plain": {
+      "mode": "raw",
+      "compressed": false,
+      "obfuscated": false,
+      "optimization": {
+        "images": 0,
+        "webp": 0,
+        "imageBytesSaved": 0,
+        "js": 0,
+        "css": 0,
+        "skipped": 0
+      },
+      "generated": 14,
+      "staticallyChecked": 14,
+      "initialRuntimePassed": 14,
+      "firstFailures": [],
+      "finalRuntimePassed": 14,
+      "channels": {
+        "applovin": {
+          "bytes": 2244435,
+          "digest": "d8d03205246e90b0"
+        },
+        "google": {
+          "bytes": 567408,
+          "digest": "3a1b228a49b43691"
+        },
+        "tiktok": {
+          "bytes": 567519,
+          "digest": "43bf2dd8140a4a9a"
+        },
+        "facebook": {
+          "bytes": 567304,
+          "digest": "a7ea68a7088fac9e"
+        },
+        "ironsource": {
+          "bytes": 2244492,
+          "digest": "e8ebb9ff44800a7c"
+        },
+        "unity": {
+          "bytes": 2244487,
+          "digest": "c34a6a98be4253c7"
+        },
+        "liftoff": {
+          "bytes": 567367,
+          "digest": "ee1cdd7c4df63eb8"
+        },
+        "moloco": {
+          "bytes": 2244434,
+          "digest": "3a654fd8dd682599"
+        },
+        "bigo": {
+          "bytes": 567507,
+          "digest": "8e5762542afa9872"
+        },
+        "snapchat": {
+          "bytes": 567646,
+          "digest": "08509d89d0899cd2"
+        },
+        "inmobi": {
+          "bytes": 567614,
+          "digest": "a923d2852536b198"
+        },
+        "adikteev": {
+          "bytes": 588445,
+          "digest": "b392114b1518edca"
+        },
+        "remerge": {
+          "bytes": 567322,
+          "digest": "57e544f28d4fcae9"
+        },
+        "mintegral": {
+          "bytes": 567348,
+          "digest": "719e80b0bf93d8b9"
+        }
+      }
+    },
+    "obfuscated": {
+      "mode": "raw",
+      "compressed": true,
+      "obfuscated": true,
+      "optimization": {
+        "images": 0,
+        "webp": 0,
+        "imageBytesSaved": 0,
+        "js": 0,
+        "css": 0,
+        "skipped": 0
+      },
+      "generated": 14,
+      "staticallyChecked": 14,
+      "initialRuntimePassed": 14,
+      "firstFailures": [],
+      "finalRuntimePassed": 14,
+      "channels": {
+        "applovin": {
+          "bytes": 854741,
+          "digest": "d133dee11f4aead7"
+        },
+        "google": {
+          "bytes": 631161,
+          "digest": "8b1f680857d77ae9"
+        },
+        "tiktok": {
+          "bytes": 631260,
+          "digest": "1318a1ca04711b98"
+        },
+        "facebook": {
+          "bytes": 631040,
+          "digest": "8e6ac72747c4f23c"
+        },
+        "ironsource": {
+          "bytes": 854812,
+          "digest": "a022726fdac23750"
+        },
+        "unity": {
+          "bytes": 854816,
+          "digest": "7de14eaca5791277"
+        },
+        "liftoff": {
+          "bytes": 631101,
+          "digest": "a10ee1e963703bdb"
+        },
+        "moloco": {
+          "bytes": 854745,
+          "digest": "5bdbc0508323d07d"
+        },
+        "bigo": {
+          "bytes": 631275,
+          "digest": "c836a6067499fc04"
+        },
+        "snapchat": {
+          "bytes": 631265,
+          "digest": "09d63f86ce8350b5"
+        },
+        "inmobi": {
+          "bytes": 631268,
+          "digest": "c818b9cfe8802c8b"
+        },
+        "adikteev": {
+          "bytes": 630718,
+          "digest": "caf5cc77f45f5d7a"
+        },
+        "remerge": {
+          "bytes": 631040,
+          "digest": "1a1c0f98167f487a"
+        },
+        "mintegral": {
+          "bytes": 631039,
+          "digest": "9719d619da07fe17"
+        }
+      }
+    },
+    "optimized": {
+      "mode": "raw",
+      "compressed": true,
+      "obfuscated": false,
+      "optimization": {
+        "images": 0,
+        "webp": 0,
+        "imageBytesSaved": 0,
+        "js": 3,
+        "css": 1,
+        "skipped": 0
+      },
+      "generated": 14,
+      "staticallyChecked": 14,
+      "initialRuntimePassed": 14,
+      "firstFailures": [],
+      "finalRuntimePassed": 14,
+      "channels": {
+        "applovin": {
+          "bytes": 814641,
+          "digest": "76afec158b27e7fc"
+        },
+        "google": {
+          "bytes": 601073,
+          "digest": "e3cf504eeb3fb786"
+        },
+        "tiktok": {
+          "bytes": 601120,
+          "digest": "f1c64de98b4ae7f2"
+        },
+        "facebook": {
+          "bytes": 600898,
+          "digest": "8519c0361e0a57b8"
+        },
+        "ironsource": {
+          "bytes": 814716,
+          "digest": "749e34191a1aa9c5"
+        },
+        "unity": {
+          "bytes": 814712,
+          "digest": "a4cd71b59f039a2a"
+        },
+        "liftoff": {
+          "bytes": 600948,
+          "digest": "e7ebec771045ed2f"
+        },
+        "moloco": {
+          "bytes": 814641,
+          "digest": "4be7ffb7c1019345"
+        },
+        "bigo": {
+          "bytes": 601123,
+          "digest": "e163658fa671163c"
+        },
+        "snapchat": {
+          "bytes": 601301,
+          "digest": "c87388ce3b1f3674"
+        },
+        "inmobi": {
+          "bytes": 601284,
+          "digest": "aeb6c3469576a07d"
+        },
+        "adikteev": {
+          "bytes": 600604,
+          "digest": "3dce1b0b4e3ff79e"
+        },
+        "remerge": {
+          "bytes": 600898,
+          "digest": "128b53467ef6ec3f"
+        },
+        "mintegral": {
+          "bytes": 600899,
+          "digest": "785a0745b3f03792"
+        }
+      }
+    }
+  },
+  "mixed": {
+    "mode": "preview",
+    "compressed": true,
+    "obfuscated": false,
+    "optimization": {
+      "images": 0,
+      "webp": 0,
+      "imageBytesSaved": 0,
+      "js": 0,
+      "css": 0,
+      "skipped": 0
+    },
+    "generated": 84,
+    "staticallyChecked": 84,
+    "initialRuntimePassed": 84,
+    "firstFailures": [],
+    "finalRuntimePassed": 84,
+    "results": [
+      {
+        "id": "applovin",
+        "format": "html",
+        "bytes": 815133,
+        "digest": "e2ee6f3037fbb9a0",
+        "result": "gameplay",
+        "events": [
+          "LOADING",
+          "LOADED",
+          "DISPLAYED",
+          "CHALLENGE_STARTED"
+        ]
+      },
+      {
+        "id": "applovin-REDIRECT",
+        "format": "html",
+        "bytes": 793081,
+        "digest": "9ce9182c59cd6103",
+        "result": "auto-blocked"
+      },
+      {
+        "id": "applovin-1CLICK",
+        "format": "html",
+        "bytes": 793085,
+        "digest": "869aec019cbeab9c",
+        "result": "protected-first-tap-then-install"
+      },
+      {
+        "id": "applovin-2CLICKS",
+        "format": "html",
+        "bytes": 793085,
+        "digest": "f83812d1e17f70f0",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "applovin-1SHOT",
+        "format": "html",
+        "bytes": 793077,
+        "digest": "cfc67d7fbb4b9391",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "applovin-1S",
+        "format": "html",
+        "bytes": 793077,
+        "digest": "bcadaa33c897021e",
+        "result": "protected-first-tap-then-install"
+      },
+      {
+        "id": "google",
+        "format": "zip",
+        "bytes": 601468,
+        "digest": "634fc508dbc0fac7",
+        "result": "gameplay"
+      },
+      {
+        "id": "google-REDIRECT",
+        "format": "zip",
+        "bytes": 600601,
+        "digest": "37d83180bb1f8e05",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "google-1CLICK",
+        "format": "zip",
+        "bytes": 600577,
+        "digest": "d899a441a6c93eb9",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "google-2CLICKS",
+        "format": "zip",
+        "bytes": 600622,
+        "digest": "7824297e9a95c6c7",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "google-1SHOT",
+        "format": "zip",
+        "bytes": 600617,
+        "digest": "831b17d3e9ccf7e1",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "google-1S",
+        "format": "zip",
+        "bytes": 600625,
+        "digest": "c7e5fbd8116c6e43",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "tiktok",
+        "format": "zip",
+        "bytes": 601572,
+        "digest": "bcee9d240fa2f571",
+        "result": "gameplay"
+      },
+      {
+        "id": "tiktok-REDIRECT",
+        "format": "zip",
+        "bytes": 600716,
+        "digest": "f9e164133b4ecf29",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "tiktok-1CLICK",
+        "format": "zip",
+        "bytes": 600648,
+        "digest": "6249289c3d2ce66d",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "tiktok-2CLICKS",
+        "format": "zip",
+        "bytes": 600660,
+        "digest": "7018d80044a6ce9a",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "tiktok-1SHOT",
+        "format": "zip",
+        "bytes": 600754,
+        "digest": "b8d585e8afb717f9",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "tiktok-1S",
+        "format": "zip",
+        "bytes": 600674,
+        "digest": "0d738ff9e916a805",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "facebook",
+        "format": "zip",
+        "bytes": 601304,
+        "digest": "43bcca8c5ff4f939",
+        "result": "gameplay"
+      },
+      {
+        "id": "facebook-REDIRECT",
+        "format": "zip",
+        "bytes": 600490,
+        "digest": "dd6d0b127197f2a0",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "facebook-1CLICK",
+        "format": "zip",
+        "bytes": 600516,
+        "digest": "f58a82f542d3f320",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "facebook-2CLICKS",
+        "format": "zip",
+        "bytes": 600467,
+        "digest": "53a01713f5f69648",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "facebook-1SHOT",
+        "format": "zip",
+        "bytes": 600552,
+        "digest": "91632b80c0c3d1d8",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "facebook-1S",
+        "format": "zip",
+        "bytes": 600489,
+        "digest": "aea0a6ab6ad4e37c",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "ironsource",
+        "format": "html",
+        "bytes": 815212,
+        "digest": "6fb4c5065bd2deef",
+        "result": "gameplay"
+      },
+      {
+        "id": "ironsource-REDIRECT",
+        "format": "html",
+        "bytes": 793168,
+        "digest": "96b9430d8f585109",
+        "result": "auto-blocked"
+      },
+      {
+        "id": "ironsource-1CLICK",
+        "format": "html",
+        "bytes": 793168,
+        "digest": "6140b10ccdcac28a",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "ironsource-2CLICKS",
+        "format": "html",
+        "bytes": 793168,
+        "digest": "012c010cb2f2f370",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "ironsource-1SHOT",
+        "format": "html",
+        "bytes": 793164,
+        "digest": "4bd5a5bb8518ff0e",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "ironsource-1S",
+        "format": "html",
+        "bytes": 793160,
+        "digest": "89ac2077395b145b",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "unity",
+        "format": "html",
+        "bytes": 815212,
+        "digest": "558967be4a62a121",
+        "result": "gameplay"
+      },
+      {
+        "id": "unity-REDIRECT",
+        "format": "html",
+        "bytes": 793156,
+        "digest": "8a9259a443a9e718",
+        "result": "auto-blocked"
+      },
+      {
+        "id": "unity-1CLICK",
+        "format": "html",
+        "bytes": 793160,
+        "digest": "8d9bc01328a866c3",
+        "result": "protected-first-tap-then-install"
+      },
+      {
+        "id": "unity-2CLICKS",
+        "format": "html",
+        "bytes": 793160,
+        "digest": "e123c5ec035b6661",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "unity-1SHOT",
+        "format": "html",
+        "bytes": 793152,
+        "digest": "7d172e8677d0fd6d",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "unity-1S",
+        "format": "html",
+        "bytes": 793148,
+        "digest": "4eaeaf7c4a2b37e1",
+        "result": "protected-first-tap-then-install"
+      },
+      {
+        "id": "liftoff",
+        "format": "zip",
+        "bytes": 601395,
+        "digest": "57343a4006729e80",
+        "result": "gameplay"
+      },
+      {
+        "id": "liftoff-REDIRECT",
+        "format": "zip",
+        "bytes": 600634,
+        "digest": "866a47a61799069c",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "liftoff-1CLICK",
+        "format": "zip",
+        "bytes": 600606,
+        "digest": "02b4775ffa49024a",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "liftoff-2CLICKS",
+        "format": "zip",
+        "bytes": 600554,
+        "digest": "6d42ca0aa2c3faba",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "liftoff-1SHOT",
+        "format": "zip",
+        "bytes": 600636,
+        "digest": "2ffff97203bda689",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "liftoff-1S",
+        "format": "zip",
+        "bytes": 600602,
+        "digest": "6302626370860b75",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "moloco",
+        "format": "html",
+        "bytes": 815133,
+        "digest": "ac345c22b8ddf27f",
+        "result": "gameplay"
+      },
+      {
+        "id": "moloco-REDIRECT",
+        "format": "html",
+        "bytes": 793089,
+        "digest": "bd77b96e3d54489d",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "moloco-1CLICK",
+        "format": "html",
+        "bytes": 793089,
+        "digest": "e60f6cfc45f223a6",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "moloco-2CLICKS",
+        "format": "html",
+        "bytes": 793093,
+        "digest": "36d7a0da3450cd97",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "moloco-1SHOT",
+        "format": "html",
+        "bytes": 793081,
+        "digest": "4552881ad03d6c3c",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "moloco-1S",
+        "format": "html",
+        "bytes": 793081,
+        "digest": "a1ef4c607d3193cf",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "bigo",
+        "format": "zip",
+        "bytes": 601583,
+        "digest": "8e7a3e270cdcd53c",
+        "result": "gameplay"
+      },
+      {
+        "id": "bigo-REDIRECT",
+        "format": "zip",
+        "bytes": 600754,
+        "digest": "7e1f0e7a32248dc9",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "bigo-1CLICK",
+        "format": "zip",
+        "bytes": 600784,
+        "digest": "6dddc64317133e2c",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "bigo-2CLICKS",
+        "format": "zip",
+        "bytes": 600721,
+        "digest": "70e45c95d0fe0201",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "bigo-1SHOT",
+        "format": "zip",
+        "bytes": 600741,
+        "digest": "4c988129eb123535",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "bigo-1S",
+        "format": "zip",
+        "bytes": 600796,
+        "digest": "272ecff2f4508397",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "snapchat",
+        "format": "zip",
+        "bytes": 601606,
+        "digest": "0f2f5522316041ca",
+        "result": "gameplay"
+      },
+      {
+        "id": "snapchat-REDIRECT",
+        "format": "zip",
+        "bytes": 600589,
+        "digest": "07469193d5751f77",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "snapchat-1CLICK",
+        "format": "zip",
+        "bytes": 600660,
+        "digest": "33fafd110c67c1b3",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "snapchat-2CLICKS",
+        "format": "zip",
+        "bytes": 600660,
+        "digest": "6b8d462f298dc732",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "snapchat-1SHOT",
+        "format": "zip",
+        "bytes": 600621,
+        "digest": "6420c48eb5644f24",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "snapchat-1S",
+        "format": "zip",
+        "bytes": 600599,
+        "digest": "df2d3820dfa689a0",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "inmobi",
+        "format": "zip",
+        "bytes": 601579,
+        "digest": "e9f9c1ecfcf9c8ea",
+        "result": "gameplay",
+        "events": [
+          "Ad_Load_Start",
+          "Ad_Viewable",
+          "First_Engagement"
+        ]
+      },
+      {
+        "id": "inmobi-REDIRECT",
+        "format": "zip",
+        "bytes": 600752,
+        "digest": "478ef2ed107bcc23",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "inmobi-1CLICK",
+        "format": "zip",
+        "bytes": 600737,
+        "digest": "1e12435fe86601f5",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "inmobi-2CLICKS",
+        "format": "zip",
+        "bytes": 600768,
+        "digest": "2a281ab31ffa4a25",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "inmobi-1SHOT",
+        "format": "zip",
+        "bytes": 600738,
+        "digest": "39ae72e6f7504efc",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "inmobi-1S",
+        "format": "zip",
+        "bytes": 600754,
+        "digest": "6f6aade7653b4f70",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "adikteev",
+        "format": "zip",
+        "bytes": 601045,
+        "digest": "c17eb01aaa97d872",
+        "result": "gameplay"
+      },
+      {
+        "id": "adikteev-REDIRECT",
+        "format": "zip",
+        "bytes": 600064,
+        "digest": "5096c8b052e8d246",
+        "result": "auto-blocked"
+      },
+      {
+        "id": "adikteev-1CLICK",
+        "format": "zip",
+        "bytes": 600114,
+        "digest": "df905482df38e91a",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "adikteev-2CLICKS",
+        "format": "zip",
+        "bytes": 600155,
+        "digest": "4e4f7352e879a50c",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "adikteev-1SHOT",
+        "format": "zip",
+        "bytes": 600155,
+        "digest": "af7d57c3b62e02cb",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "adikteev-1S",
+        "format": "zip",
+        "bytes": 600118,
+        "digest": "4e850cc775b8ff05",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "remerge",
+        "format": "zip",
+        "bytes": 601341,
+        "digest": "5f334e06f10afefb",
+        "result": "gameplay"
+      },
+      {
+        "id": "remerge-REDIRECT",
+        "format": "zip",
+        "bytes": 600541,
+        "digest": "187e6e3e38d930ac",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "remerge-1CLICK",
+        "format": "zip",
+        "bytes": 600515,
+        "digest": "e0a7fb562572b14c",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "remerge-2CLICKS",
+        "format": "zip",
+        "bytes": 600457,
+        "digest": "5d70a465ccd2bca2",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "remerge-1SHOT",
+        "format": "zip",
+        "bytes": 600512,
+        "digest": "5349d646cc746c6e",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "remerge-1S",
+        "format": "zip",
+        "bytes": 600507,
+        "digest": "e3123597878c4d40",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "mintegral",
+        "format": "zip",
+        "bytes": 601355,
+        "digest": "d47908ac1c9a3df4",
+        "result": "gameplay",
+        "events": [
+          "action1",
+          "action2"
+        ]
+      },
+      {
+        "id": "mintegral-REDIRECT",
+        "format": "zip",
+        "bytes": 600481,
+        "digest": "0ae295acbcbb5678",
+        "result": "auto-blocked"
+      },
+      {
+        "id": "mintegral-1CLICK",
+        "format": "zip",
+        "bytes": 600433,
+        "digest": "5b079c95a4cca700",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "mintegral-2CLICKS",
+        "format": "zip",
+        "bytes": 600476,
+        "digest": "e2d9c6145c02db90",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "mintegral-1SHOT",
+        "format": "zip",
+        "bytes": 600444,
+        "digest": "d06f1c5668462fc7",
+        "result": "install-intercepted"
+      },
+      {
+        "id": "mintegral-1S",
+        "format": "zip",
+        "bytes": 600454,
+        "digest": "198d8597ac0f0547",
+        "result": "install-intercepted"
+      }
+    ]
+  },
+  "batch": {
+    "sourceTracking": {
+      "scripts": 12,
+      "required": [
+        {
+          "method": "onPlaycraftTrackingInit",
+          "found": true
+        },
+        {
+          "method": "onPlaycraftTrackingLoading",
+          "found": true
+        },
+        {
+          "method": "onPlaycraftTrackingLoaded",
+          "found": true
+        },
+        {
+          "method": "onPlaycraftChallengeStart",
+          "found": true
+        },
+        {
+          "method": "onPlaycraftChallengeSuccess",
+          "found": true
+        },
+        {
+          "method": "onPlaycraftInstall",
+          "found": true
+        }
+      ]
+    },
+    "realPlatformIngestion": "not-tested",
+    "mode": "preview",
+    "compressed": true,
+    "obfuscated": false,
+    "optimization": {
+      "images": 0,
+      "webp": 0,
+      "imageBytesSaved": 0,
+      "js": 0,
+      "css": 0,
+      "skipped": 0
+    },
+    "generated": 112,
+    "staticallyChecked": 112,
+    "initialRuntimePassed": 112,
+    "firstFailures": [],
+    "finalRuntimePassed": 112,
+    "results": [
+      {
+        "id": "applovin",
+        "format": "html",
+        "bytes": 815133,
+        "digest": "0d8cd4f5d9892ce2",
+        "result": "gameplay",
+        "events": [
+          "LOADING",
+          "LOADED",
+          "DISPLAYED",
+          "CHALLENGE_STARTED"
+        ],
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "applovin-REDIRECT",
+        "format": "html",
+        "bytes": 793081,
+        "digest": "f16cace9acb73a88",
+        "result": "auto-blocked",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "applovin-1CLICK",
+        "format": "html",
+        "bytes": 793085,
+        "digest": "f95695e76ad8cbc3",
+        "result": "protected-first-tap-then-install",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "applovin-2CLICKS",
+        "format": "html",
+        "bytes": 793089,
+        "digest": "e196a8c7f104645e",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "applovin-3CLICKS",
+        "format": "html",
+        "bytes": 793089,
+        "digest": "69ece67a9cd275b9",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "applovin-4CLICKS",
+        "format": "html",
+        "bytes": 793089,
+        "digest": "42a9f23436920fcb",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "applovin-5CLICKS",
+        "format": "html",
+        "bytes": 793085,
+        "digest": "b7561c3fbc668018",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "applovin-30S",
+        "format": "html",
+        "bytes": 793081,
+        "digest": "1f2a035971ec58b6",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "google",
+        "format": "zip",
+        "bytes": 601506,
+        "digest": "e26e7f6b63918d7b",
+        "result": "gameplay",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "google-REDIRECT",
+        "format": "zip",
+        "bytes": 600651,
+        "digest": "a7e11189b4f61902",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "google-1CLICK",
+        "format": "zip",
+        "bytes": 600609,
+        "digest": "28d9ca47c2f8cfb0",
+        "result": "install-intercepted",
+        "rawFirstTap": "sdk-install-request"
+      },
+      {
+        "id": "google-2CLICKS",
+        "format": "zip",
+        "bytes": 600608,
+        "digest": "b2095fb83f0651a1",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "google-3CLICKS",
+        "format": "zip",
+        "bytes": 600606,
+        "digest": "3d6a4f51215cf463",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "google-4CLICKS",
+        "format": "zip",
+        "bytes": 600607,
+        "digest": "e5ca709f7198c315",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "google-5CLICKS",
+        "format": "zip",
+        "bytes": 600623,
+        "digest": "7153bcd5d6c55c15",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "google-30S",
+        "format": "zip",
+        "bytes": 600613,
+        "digest": "05847e6e56b59839",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "tiktok",
+        "format": "zip",
+        "bytes": 601604,
+        "digest": "5e2e7de1bf9b1ea7",
+        "result": "gameplay",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "tiktok-REDIRECT",
+        "format": "zip",
+        "bytes": 600634,
+        "digest": "7664b93573a785b2",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "tiktok-1CLICK",
+        "format": "zip",
+        "bytes": 600656,
+        "digest": "7db896d236c9b932",
+        "result": "install-intercepted",
+        "rawFirstTap": "sdk-install-request"
+      },
+      {
+        "id": "tiktok-2CLICKS",
+        "format": "zip",
+        "bytes": 600700,
+        "digest": "a5a2fb7fa373205a",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "tiktok-3CLICKS",
+        "format": "zip",
+        "bytes": 600699,
+        "digest": "720ebc048fa5bb19",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "tiktok-4CLICKS",
+        "format": "zip",
+        "bytes": 600699,
+        "digest": "c41dc580e610a934",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "tiktok-5CLICKS",
+        "format": "zip",
+        "bytes": 600666,
+        "digest": "07a027de859fdcb3",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "tiktok-30S",
+        "format": "zip",
+        "bytes": 600728,
+        "digest": "53b3c4a9c7343c74",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "facebook",
+        "format": "zip",
+        "bytes": 601324,
+        "digest": "5c986505de496d36",
+        "result": "gameplay",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "facebook-REDIRECT",
+        "format": "zip",
+        "bytes": 600424,
+        "digest": "eaf757131925ca2d",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "facebook-1CLICK",
+        "format": "zip",
+        "bytes": 600545,
+        "digest": "0a272c150b0e1ff1",
+        "result": "install-intercepted",
+        "rawFirstTap": "sdk-install-request"
+      },
+      {
+        "id": "facebook-2CLICKS",
+        "format": "zip",
+        "bytes": 600449,
+        "digest": "bc7259e993658a9f",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "facebook-3CLICKS",
+        "format": "zip",
+        "bytes": 600449,
+        "digest": "aaca6af02bfe3ef5",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "facebook-4CLICKS",
+        "format": "zip",
+        "bytes": 600448,
+        "digest": "61cb77bc8ff2b3e7",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "facebook-5CLICKS",
+        "format": "zip",
+        "bytes": 600513,
+        "digest": "f18f54c78ed71b59",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "facebook-30S",
+        "format": "zip",
+        "bytes": 600504,
+        "digest": "920d61a432740cb5",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "ironsource",
+        "format": "html",
+        "bytes": 815212,
+        "digest": "19d530b0cade41b0",
+        "result": "gameplay",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "ironsource-REDIRECT",
+        "format": "html",
+        "bytes": 793164,
+        "digest": "3540e50ddb63e7d7",
+        "result": "auto-blocked",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "ironsource-1CLICK",
+        "format": "html",
+        "bytes": 793168,
+        "digest": "d4393e980137e629",
+        "result": "install-intercepted",
+        "rawFirstTap": "sdk-install-request"
+      },
+      {
+        "id": "ironsource-2CLICKS",
+        "format": "html",
+        "bytes": 793168,
+        "digest": "e6570225fb624473",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "ironsource-3CLICKS",
+        "format": "html",
+        "bytes": 793168,
+        "digest": "06192b8b94b3402f",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "ironsource-4CLICKS",
+        "format": "html",
+        "bytes": 793168,
+        "digest": "8e2a353a8251d95b",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "ironsource-5CLICKS",
+        "format": "html",
+        "bytes": 793168,
+        "digest": "c19015ae085339c3",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "ironsource-30S",
+        "format": "html",
+        "bytes": 793164,
+        "digest": "ec820cb481fbbf90",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "unity",
+        "format": "html",
+        "bytes": 815212,
+        "digest": "1c8101cefe0b9362",
+        "result": "gameplay",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "unity-REDIRECT",
+        "format": "html",
+        "bytes": 793156,
+        "digest": "570e58c1fce20967",
+        "result": "auto-blocked",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "unity-1CLICK",
+        "format": "html",
+        "bytes": 793160,
+        "digest": "31203e7b4a6327c1",
+        "result": "protected-first-tap-then-install",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "unity-2CLICKS",
+        "format": "html",
+        "bytes": 793164,
+        "digest": "d99ae762ec33bdb7",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "unity-3CLICKS",
+        "format": "html",
+        "bytes": 793164,
+        "digest": "18ac28c67fafd690",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "unity-4CLICKS",
+        "format": "html",
+        "bytes": 793164,
+        "digest": "770bb2f3af222d90",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "unity-5CLICKS",
+        "format": "html",
+        "bytes": 793160,
+        "digest": "d31765d941f6be19",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "unity-30S",
+        "format": "html",
+        "bytes": 793156,
+        "digest": "9c7d674d2c170b79",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "liftoff",
+        "format": "zip",
+        "bytes": 601372,
+        "digest": "229f68432fc0bc65",
+        "result": "gameplay",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "liftoff-REDIRECT",
+        "format": "zip",
+        "bytes": 600593,
+        "digest": "1080fe92e4386c6e",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "liftoff-1CLICK",
+        "format": "zip",
+        "bytes": 600555,
+        "digest": "729a20a0ab9a4356",
+        "result": "install-intercepted",
+        "rawFirstTap": "sdk-install-request"
+      },
+      {
+        "id": "liftoff-2CLICKS",
+        "format": "zip",
+        "bytes": 600656,
+        "digest": "0c59ac0cda850fb4",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "liftoff-3CLICKS",
+        "format": "zip",
+        "bytes": 600657,
+        "digest": "1e9c14d1f36ee612",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "liftoff-4CLICKS",
+        "format": "zip",
+        "bytes": 600656,
+        "digest": "52fc7c2349432ce4",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "liftoff-5CLICKS",
+        "format": "zip",
+        "bytes": 600581,
+        "digest": "4a3b466655075325",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "liftoff-30S",
+        "format": "zip",
+        "bytes": 600636,
+        "digest": "68003ee88ba5c481",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "moloco",
+        "format": "html",
+        "bytes": 815133,
+        "digest": "5e5e3a4e93fa5305",
+        "result": "gameplay",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "moloco-REDIRECT",
+        "format": "html",
+        "bytes": 793089,
+        "digest": "e1447a4c6773b8af",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "moloco-1CLICK",
+        "format": "html",
+        "bytes": 793089,
+        "digest": "9812bad9c0b31502",
+        "result": "install-intercepted",
+        "rawFirstTap": "sdk-install-request"
+      },
+      {
+        "id": "moloco-2CLICKS",
+        "format": "html",
+        "bytes": 793089,
+        "digest": "ce0e49489b4e3ee6",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "moloco-3CLICKS",
+        "format": "html",
+        "bytes": 793089,
+        "digest": "c1cbf0089263dd46",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "moloco-4CLICKS",
+        "format": "html",
+        "bytes": 793089,
+        "digest": "e4de423f4f87f5c8",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "moloco-5CLICKS",
+        "format": "html",
+        "bytes": 793085,
+        "digest": "cf3823759772bc87",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "moloco-30S",
+        "format": "html",
+        "bytes": 793085,
+        "digest": "d1aa705d6f641a75",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "bigo",
+        "format": "zip",
+        "bytes": 601592,
+        "digest": "defc54b00c0930eb",
+        "result": "gameplay",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "bigo-REDIRECT",
+        "format": "zip",
+        "bytes": 600740,
+        "digest": "eded3771abfab525",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "bigo-1CLICK",
+        "format": "zip",
+        "bytes": 600766,
+        "digest": "43a7c7d5bf651df0",
+        "result": "install-intercepted",
+        "rawFirstTap": "sdk-install-request"
+      },
+      {
+        "id": "bigo-2CLICKS",
+        "format": "zip",
+        "bytes": 600636,
+        "digest": "1fdf59719312489b",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "bigo-3CLICKS",
+        "format": "zip",
+        "bytes": 600636,
+        "digest": "eabbfadc9ffa60ac",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "bigo-4CLICKS",
+        "format": "zip",
+        "bytes": 600636,
+        "digest": "909d436f80681244",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "bigo-5CLICKS",
+        "format": "zip",
+        "bytes": 600779,
+        "digest": "e0c602d49d9bd67b",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "bigo-30S",
+        "format": "zip",
+        "bytes": 600738,
+        "digest": "ac84ca5afc963197",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "snapchat",
+        "format": "zip",
+        "bytes": 601589,
+        "digest": "c4a4f0dcc0473ccd",
+        "result": "gameplay",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "snapchat-REDIRECT",
+        "format": "zip",
+        "bytes": 600618,
+        "digest": "ea7e87a1aadf2cc0",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "snapchat-1CLICK",
+        "format": "zip",
+        "bytes": 600676,
+        "digest": "5bd141e903b0410a",
+        "result": "install-intercepted",
+        "rawFirstTap": "sdk-install-request"
+      },
+      {
+        "id": "snapchat-2CLICKS",
+        "format": "zip",
+        "bytes": 600632,
+        "digest": "909bdd3915efdb8d",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "snapchat-3CLICKS",
+        "format": "zip",
+        "bytes": 600633,
+        "digest": "6ff4cfa276b92bc1",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "snapchat-4CLICKS",
+        "format": "zip",
+        "bytes": 600633,
+        "digest": "14b7b132d01e55d3",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "snapchat-5CLICKS",
+        "format": "zip",
+        "bytes": 600664,
+        "digest": "9f4445dc5abd9ab8",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "snapchat-30S",
+        "format": "zip",
+        "bytes": 600617,
+        "digest": "ae2e74c47d7d3d84",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "inmobi",
+        "format": "zip",
+        "bytes": 601587,
+        "digest": "517c876800e27dff",
+        "result": "gameplay",
+        "events": [
+          "Ad_Load_Start",
+          "Ad_Viewable",
+          "First_Engagement",
+          "Spent_5_Seconds"
+        ],
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "inmobi-REDIRECT",
+        "format": "zip",
+        "bytes": 600734,
+        "digest": "b5cb6e5bc86865f8",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "inmobi-1CLICK",
+        "format": "zip",
+        "bytes": 600698,
+        "digest": "0ce1cdde1da7dc1b",
+        "result": "install-intercepted",
+        "rawFirstTap": "sdk-install-request"
+      },
+      {
+        "id": "inmobi-2CLICKS",
+        "format": "zip",
+        "bytes": 600753,
+        "digest": "783dc23b4cca3c86",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "inmobi-3CLICKS",
+        "format": "zip",
+        "bytes": 600771,
+        "digest": "7c387b5dc446ecd0",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "inmobi-4CLICKS",
+        "format": "zip",
+        "bytes": 600771,
+        "digest": "87b6715749f15d25",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "inmobi-5CLICKS",
+        "format": "zip",
+        "bytes": 600788,
+        "digest": "860c53df9bff5841",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "inmobi-30S",
+        "format": "zip",
+        "bytes": 600807,
+        "digest": "84f756d857db0c48",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "adikteev",
+        "format": "zip",
+        "bytes": 601035,
+        "digest": "e4a739e00686bda0",
+        "result": "gameplay",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "adikteev-REDIRECT",
+        "format": "zip",
+        "bytes": 600131,
+        "digest": "e88beccc3c62b5c5",
+        "result": "auto-blocked",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "adikteev-1CLICK",
+        "format": "zip",
+        "bytes": 600112,
+        "digest": "8b748894c766846c",
+        "result": "install-intercepted",
+        "rawFirstTap": "sdk-install-request"
+      },
+      {
+        "id": "adikteev-2CLICKS",
+        "format": "zip",
+        "bytes": 600075,
+        "digest": "e3130fae52ffa527",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "adikteev-3CLICKS",
+        "format": "zip",
+        "bytes": 600075,
+        "digest": "d9aa318b5a2b531d",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "adikteev-4CLICKS",
+        "format": "zip",
+        "bytes": 600075,
+        "digest": "e3d91d459904686d",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "adikteev-5CLICKS",
+        "format": "zip",
+        "bytes": 600116,
+        "digest": "3de5a105af5e3918",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "adikteev-30S",
+        "format": "zip",
+        "bytes": 600121,
+        "digest": "f9fb915854663ceb",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "remerge",
+        "format": "zip",
+        "bytes": 601341,
+        "digest": "b1455238906465ed",
+        "result": "gameplay",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "remerge-REDIRECT",
+        "format": "zip",
+        "bytes": 600507,
+        "digest": "a676559f685c9b77",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "remerge-1CLICK",
+        "format": "zip",
+        "bytes": 600545,
+        "digest": "8019fb4e42fb0b05",
+        "result": "install-intercepted",
+        "rawFirstTap": "sdk-install-request"
+      },
+      {
+        "id": "remerge-2CLICKS",
+        "format": "zip",
+        "bytes": 600476,
+        "digest": "a546cec1fdb3ac5b",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "remerge-3CLICKS",
+        "format": "zip",
+        "bytes": 600477,
+        "digest": "aa40e2f7242349fb",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "remerge-4CLICKS",
+        "format": "zip",
+        "bytes": 600477,
+        "digest": "746a8484ea37cd54",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "remerge-5CLICKS",
+        "format": "zip",
+        "bytes": 600446,
+        "digest": "854142d27768203c",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "remerge-30S",
+        "format": "zip",
+        "bytes": 600541,
+        "digest": "d1d8dc2f8c2aadc6",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "mintegral",
+        "format": "zip",
+        "bytes": 601332,
+        "digest": "6d32b9da506f57af",
+        "result": "gameplay",
+        "events": [
+          "action1",
+          "action2"
+        ],
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "mintegral-REDIRECT",
+        "format": "zip",
+        "bytes": 600495,
+        "digest": "6bc49ac9c1cc175b",
+        "result": "auto-blocked",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "mintegral-1CLICK",
+        "format": "zip",
+        "bytes": 600517,
+        "digest": "f6fa539b89f319f7",
+        "result": "install-intercepted",
+        "rawFirstTap": "sdk-install-request"
+      },
+      {
+        "id": "mintegral-2CLICKS",
+        "format": "zip",
+        "bytes": 600482,
+        "digest": "8e554b5c368e3dd0",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "mintegral-3CLICKS",
+        "format": "zip",
+        "bytes": 600479,
+        "digest": "a2471a68655d2e30",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "mintegral-4CLICKS",
+        "format": "zip",
+        "bytes": 600481,
+        "digest": "bd041da900233603",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "mintegral-5CLICKS",
+        "format": "zip",
+        "bytes": 600469,
+        "digest": "66a66f99a5001a46",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      },
+      {
+        "id": "mintegral-30S",
+        "format": "zip",
+        "bytes": 600544,
+        "digest": "39c531694a18abac",
+        "result": "install-intercepted",
+        "rawFirstTap": "gameplay"
+      }
+    ],
+    "rawFirstTap": {
+      "count": 112,
+      "passed": 112,
+      "sdkInstallRequested": 12,
+      "blockedPopups": 11,
+      "unexpectedConsoleErrors": []
+    }
+  },
+  "ui": {
+    "steps": [
+      "delivery",
+      "batch",
+      "batch-mobile",
+      "confirm-mobile",
+      "confirm",
+      "spec-adikteev",
+      "records",
+      "detail",
+      "112-artifact-archive",
+      "browser-download-batch-raw-report",
+      "records-light",
+      "cancel-from-record",
+      "restore-settings",
+      "production-tabs-and-single-export"
+    ],
+    "errors": [],
+    "comparisons": {
+      "delivery": {
+        "width": 960,
+        "height": 1202,
+        "meanAbsoluteRGBError": 1.655,
+        "percentOver32": 0.611
+      },
+      "batch": {
+        "width": 960,
+        "height": 1202,
+        "meanAbsoluteRGBError": 3.661,
+        "percentOver32": 2.647
+      }
+    },
+    "playback": [
+      "applovin",
+      "applovin-2SHOTS",
+      "applovin-30S",
+      "google",
+      "google-2SHOTS",
+      "google-30S"
+    ]
+  }
+}

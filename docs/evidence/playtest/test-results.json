@@ -1,0 +1,1406 @@
+{
+  "project": {
+    "runs": [
+      {
+        "id": "135db3c365ba",
+        "jobId": "db67ac898935",
+        "channel": "applovin",
+        "created": 1798052693443,
+        "mode": "record",
+        "status": "failed",
+        "ok": false,
+        "endingReached": false,
+        "steps": {
+          "passed": 1,
+          "total": 6
+        },
+        "durationMs": 18,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "frameWidth": 390,
+          "frameHeight": 844,
+          "dpr": 1,
+          "canvasWidth": 390,
+          "canvasHeight": 844,
+          "canvasRect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844
+          }
+        },
+        "error": "无法启动 FFmpeg，请安装支持 H.264 的 FFmpeg 或配置 FFMPEG_PATH。",
+        "reportUrl": "/api/projects/036990021e3f/playtest/runs/135db3c365ba/report.json",
+        "recordingSpec": null,
+        "coverUrl": "/api/projects/036990021e3f/playtest/runs/135db3c365ba/cover.jpg"
+      },
+      {
+        "id": "dcee76e518c6",
+        "jobId": "db67ac898935",
+        "channel": "applovin",
+        "created": 1798052690332,
+        "mode": "dry-run",
+        "status": "cancelled",
+        "ok": false,
+        "endingReached": false,
+        "steps": {
+          "passed": 0,
+          "total": 6
+        },
+        "durationMs": 73,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "frameWidth": 390,
+          "frameHeight": 844,
+          "dpr": 1,
+          "canvasWidth": 390,
+          "canvasHeight": 844,
+          "canvasRect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844
+          }
+        },
+        "error": "试玩已取消",
+        "reportUrl": "/api/projects/036990021e3f/playtest/runs/dcee76e518c6/report.json",
+        "recordingSpec": null,
+        "coverUrl": "/api/projects/036990021e3f/playtest/runs/dcee76e518c6/cover.jpg"
+      },
+      {
+        "id": "db56c0baa019",
+        "jobId": "db67ac898935",
+        "channel": "applovin",
+        "created": 1798052683097,
+        "mode": "record",
+        "status": "failed",
+        "ok": false,
+        "endingReached": false,
+        "steps": {
+          "passed": 3,
+          "total": 6
+        },
+        "durationMs": 915,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "frameWidth": 390,
+          "frameHeight": 844,
+          "dpr": 1,
+          "canvasWidth": 390,
+          "canvasHeight": 844,
+          "canvasRect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844
+          }
+        },
+        "error": "第 4 步失败 · 未在 200 ms 内观察到 NEVER_OBSERVED",
+        "reportUrl": "/api/projects/036990021e3f/playtest/runs/db56c0baa019/report.json",
+        "recordingSpec": null,
+        "coverUrl": "/api/projects/036990021e3f/playtest/runs/db56c0baa019/cover.jpg"
+      },
+      {
+        "id": "38a3b1471fe2",
+        "jobId": "db67ac898935",
+        "channel": "applovin",
+        "created": 1798052673491,
+        "mode": "record",
+        "status": "completed",
+        "ok": true,
+        "endingReached": false,
+        "steps": {
+          "passed": 6,
+          "total": 6
+        },
+        "durationMs": 1667,
+        "viewport": {
+          "width": 390,
+          "height": 844,
+          "frameWidth": 390,
+          "frameHeight": 844,
+          "dpr": 1,
+          "canvasWidth": 390,
+          "canvasHeight": 844,
+          "canvasRect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844
+          }
+        },
+        "reportUrl": "/api/projects/036990021e3f/playtest/runs/38a3b1471fe2/report.json",
+        "recordingSpec": null,
+        "coverUrl": "/api/projects/036990021e3f/playtest/runs/38a3b1471fe2/cover.jpg",
+        "url": "/api/projects/036990021e3f/playtest/runs/38a3b1471fe2/playtest.mp4",
+        "sha256": "480c59afaca9356c639fda7db36532b7b0af1c533253dee59e60102e3840a931",
+        "bytes": 84629
+      }
+    ],
+    "coverBytes": 89954,
+    "missingRecording": {
+      "id": "38a3b1471fe2",
+      "jobId": "db67ac898935",
+      "channel": "applovin",
+      "created": 1798052673491,
+      "mode": "record",
+      "status": "failed",
+      "ok": false,
+      "endingReached": false,
+      "steps": {
+        "passed": 6,
+        "total": 6
+      },
+      "durationMs": 1667,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "frameWidth": 390,
+        "frameHeight": 844,
+        "dpr": 1,
+        "canvasWidth": 390,
+        "canvasHeight": 844,
+        "canvasRect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        }
+      },
+      "error": "本地录像已丢失、已改变或无法读取，请重新录制。",
+      "reportUrl": "/api/projects/036990021e3f/playtest/runs/38a3b1471fe2/report.json",
+      "recordingSpec": null,
+      "coverUrl": "/api/projects/036990021e3f/playtest/runs/38a3b1471fe2/cover.jpg"
+    },
+    "restored": "480c59afaca9356c639fda7db36532b7b0af1c533253dee59e60102e3840a931",
+    "taskEvents": [
+      {
+        "title": "步骤 1 · assert",
+        "status": "completed",
+        "detail": ""
+      },
+      {
+        "title": "步骤 2 · tap",
+        "status": "completed",
+        "detail": ""
+      },
+      {
+        "title": "步骤 3 · wait",
+        "status": "completed",
+        "detail": ""
+      },
+      {
+        "title": "步骤 4 · assert",
+        "status": "failed",
+        "detail": "未在 200 ms 内观察到 NEVER_OBSERVED"
+      }
+    ]
+  },
+  "browser": {
+    "report": [
+      {
+        "check": "trusted capture and save",
+        "plan": {
+          "width": 375,
+          "height": 734,
+          "dpr": 1,
+          "steps": [
+            {
+              "action": "wait",
+              "ms": 38
+            },
+            {
+              "action": "tap",
+              "x": 0.4262,
+              "y": 0.5591,
+              "ms": 4
+            },
+            {
+              "action": "wait",
+              "ms": 520
+            },
+            {
+              "action": "press",
+              "key": "ArrowRight",
+              "ms": 60
+            },
+            {
+              "action": "drag",
+              "x": 0.2382,
+              "y": 0.8291,
+              "x2": 0.6782,
+              "y2": 0.8591,
+              "ms": 149
+            }
+          ]
+        }
+      },
+      {
+        "check": "plan JSON download, import, add, reorder, duplicate, delete, restore"
+      },
+      {
+        "check": "resume after interrupted state and history requests, no duplicate submission"
+      },
+      {
+        "check": "MP4, playback, download, byte ranges, open artifact",
+        "result": {
+          "id": "1c75e8d2f407",
+          "jobId": "ecaea493c171",
+          "channel": "applovin",
+          "created": 1798051962848,
+          "mode": "record",
+          "status": "completed",
+          "ok": true,
+          "endingReached": false,
+          "steps": {
+            "passed": 7,
+            "total": 7
+          },
+          "durationMs": 1667,
+          "viewport": {
+            "width": 375,
+            "height": 734,
+            "frameWidth": 375,
+            "frameHeight": 734,
+            "dpr": 1,
+            "canvasWidth": 375,
+            "canvasHeight": 734,
+            "canvasRect": {
+              "x": 0,
+              "y": 0,
+              "width": 375,
+              "height": 734
+            }
+          },
+          "reportUrl": "/api/projects/e32d4c7da24d/playtest/runs/1c75e8d2f407/report.json",
+          "recordingSpec": null,
+          "coverUrl": "/api/projects/e32d4c7da24d/playtest/runs/1c75e8d2f407/cover.jpg",
+          "url": "/api/projects/e32d4c7da24d/playtest/runs/1c75e8d2f407/playtest.mp4",
+          "sha256": "9dcf10c82632e4515e043f3372c2dd2bfa37715a6fd7a67ed51fc1fcee8e0dde",
+          "bytes": 78700
+        }
+      },
+      {
+        "check": "cancel the new run from the progress panel"
+      },
+      {
+        "check": "failed event is localized and original step can be edited"
+      },
+      {
+        "check": "export video dialog",
+        "exported": {
+          "id": "23f9c75fd5ff",
+          "jobId": "ecaea493c171",
+          "channel": "applovin",
+          "created": 1798051977364,
+          "mode": "record",
+          "status": "completed",
+          "ok": true,
+          "endingReached": false,
+          "steps": {
+            "passed": 7,
+            "total": 7
+          },
+          "durationMs": 5000,
+          "viewport": {
+            "width": 360,
+            "height": 704,
+            "frameWidth": 360,
+            "frameHeight": 704,
+            "dpr": 1,
+            "canvasWidth": 360,
+            "canvasHeight": 704,
+            "canvasRect": {
+              "x": 0,
+              "y": 0,
+              "width": 360,
+              "height": 704
+            }
+          },
+          "reportUrl": "/api/projects/e32d4c7da24d/playtest/runs/23f9c75fd5ff/report.json",
+          "recordingSpec": {
+            "quality": "360p",
+            "frameRate": 30,
+            "duration": 5,
+            "width": 360,
+            "height": 704,
+            "renderMode": "offline"
+          },
+          "coverUrl": "/api/projects/e32d4c7da24d/playtest/runs/23f9c75fd5ff/cover.jpg",
+          "url": "/api/projects/e32d4c7da24d/playtest/runs/23f9c75fd5ff/playtest.mp4",
+          "sha256": "6adf4165f91690f5caf0635c378f8912a44b6a3e71633e384e7f33324a6e66ce",
+          "bytes": 73591
+        }
+      },
+      {
+        "check": "responsive",
+        "width": 790,
+        "bounds": {
+          "available": 329,
+          "actual": 329,
+          "height": 750,
+          "body": 790,
+          "inner": 329,
+          "top": 0,
+          "bottom": 750
+        }
+      },
+      {
+        "check": "responsive",
+        "width": 500,
+        "bounds": {
+          "available": 500,
+          "actual": 500,
+          "height": 314,
+          "body": 500,
+          "inner": 500,
+          "top": 436,
+          "bottom": 750
+        }
+      },
+      {
+        "check": "responsive",
+        "width": 340,
+        "bounds": {
+          "available": 340,
+          "actual": 340,
+          "height": 314,
+          "body": 340,
+          "inner": 340,
+          "top": 436,
+          "bottom": 750
+        }
+      }
+    ],
+    "errors": []
+  },
+  "studio": {
+    "hud": {
+      "goal": 28,
+      "remaining": 11
+    },
+    "item": {
+      "id": "f70e8914bb15",
+      "jobId": "cc61adfb6532",
+      "channel": "applovin",
+      "created": 1798052554199,
+      "mode": "record",
+      "status": "completed",
+      "ok": true,
+      "endingReached": true,
+      "steps": {
+        "passed": 31,
+        "total": 31
+      },
+      "durationMs": 10133,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "frameWidth": 390,
+        "frameHeight": 844,
+        "dpr": 1,
+        "canvasWidth": 390,
+        "canvasHeight": 844,
+        "canvasRect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        }
+      },
+      "reportUrl": "/api/projects/ff01b42f4e7e/playtest/runs/f70e8914bb15/report.json",
+      "recordingSpec": null,
+      "coverUrl": "/api/projects/ff01b42f4e7e/playtest/runs/f70e8914bb15/cover.jpg",
+      "url": "/api/projects/ff01b42f4e7e/playtest/runs/f70e8914bb15/playtest.mp4",
+      "sha256": "c994e5dd46d31348cdc4e30b6cbedc0b1d092e72c346accfc51c952a54172662",
+      "bytes": 310736
+    },
+    "errors": [],
+    "blocked": [],
+    "decoded": [
+      {
+        "time": 9.992999999999999,
+        "width": 390,
+        "height": 844,
+        "kind": "goal",
+        "value": 28,
+        "text": "0 / 28",
+        "score": 0.9649,
+        "second": {
+          "value": 26,
+          "text": "0 / 26",
+          "score": 0.9499
+        },
+        "confident": true
+      },
+      {
+        "time": 8.054,
+        "width": 390,
+        "height": 844,
+        "kind": "result",
+        "value": "win",
+        "text": "挑战成功！",
+        "score": 0.9683,
+        "second": {
+          "value": "loss",
+          "text": "Try again",
+          "score": 0.5156
+        },
+        "confident": true
+      }
+    ]
+  },
+  "dpr": [
+    {
+      "id": "4ba473fa2f4e",
+      "ok": true,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "frameWidth": 390,
+        "frameHeight": 844,
+        "dpr": 1,
+        "canvasWidth": 390,
+        "canvasHeight": 844,
+        "canvasRect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        }
+      },
+      "events": [
+        {
+          "name": "loaded",
+          "at": -1297,
+          "source": "studioHost"
+        },
+        {
+          "name": "LOADING",
+          "at": -981,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "LOADED",
+          "at": -981,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "DISPLAYED",
+          "at": -981,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "playcraftInit",
+          "at": -981,
+          "source": "playcraftInit"
+        },
+        {
+          "name": "CHALLENGE_STARTED",
+          "at": 210,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        }
+      ]
+    },
+    {
+      "id": "ae7079064deb",
+      "ok": true,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "frameWidth": 390,
+        "frameHeight": 844,
+        "dpr": 2,
+        "canvasWidth": 780,
+        "canvasHeight": 1688,
+        "canvasRect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        }
+      },
+      "events": [
+        {
+          "name": "loaded",
+          "at": -1290,
+          "source": "studioHost"
+        },
+        {
+          "name": "LOADING",
+          "at": -982,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "LOADED",
+          "at": -981,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "DISPLAYED",
+          "at": -981,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "playcraftInit",
+          "at": -981,
+          "source": "playcraftInit"
+        },
+        {
+          "name": "CHALLENGE_STARTED",
+          "at": 260,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        }
+      ]
+    },
+    {
+      "id": "f7287759aa09",
+      "ok": true,
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "frameWidth": 390,
+        "frameHeight": 844,
+        "dpr": 3,
+        "canvasWidth": 780,
+        "canvasHeight": 1688,
+        "canvasRect": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        }
+      },
+      "events": [
+        {
+          "name": "loaded",
+          "at": -1116,
+          "source": "studioHost"
+        },
+        {
+          "name": "LOADING",
+          "at": -986,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "LOADED",
+          "at": -986,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "DISPLAYED",
+          "at": -986,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "playcraftInit",
+          "at": -985,
+          "source": "playcraftInit"
+        },
+        {
+          "name": "CHALLENGE_STARTED",
+          "at": 345,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        }
+      ],
+      "video": {
+        "relativePath": "dist/recordings/playtest.mp4",
+        "bytes": 85700,
+        "sha256": "8c618e9a3a48ff8171d7918f197177bfb99e90beb17fddefa067aaa8e66893da",
+        "durationMs": 1567,
+        "fps": 30,
+        "samples": 38,
+        "received": 78,
+        "duplicatedFrames": 9,
+        "renderMode": "realtime",
+        "wallTimeMs": 1736,
+        "captureFps": 24.3,
+        "audio": false,
+        "width": 390,
+        "height": 844
+      }
+    },
+    {
+      "id": "d039f01db222",
+      "ok": true,
+      "viewport": {
+        "width": 844,
+        "height": 390,
+        "frameWidth": 844,
+        "frameHeight": 390,
+        "dpr": 2,
+        "canvasWidth": 1688,
+        "canvasHeight": 780,
+        "canvasRect": {
+          "x": 0,
+          "y": 0,
+          "width": 844,
+          "height": 390
+        }
+      },
+      "events": [
+        {
+          "name": "loaded",
+          "at": -1452,
+          "source": "studioHost"
+        },
+        {
+          "name": "LOADING",
+          "at": -1050,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "LOADED",
+          "at": -1028,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "DISPLAYED",
+          "at": -1028,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "playcraftInit",
+          "at": -1027,
+          "source": "playcraftInit"
+        },
+        {
+          "name": "CHALLENGE_STARTED",
+          "at": 294,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        }
+      ]
+    }
+  ],
+  "original": [
+    {
+      "goal": 28,
+      "turns": 12,
+      "remaining": 11,
+      "results": [
+        {
+          "outcome": "win",
+          "cta": true,
+          "retry": true
+        },
+        {
+          "outcome": "loss",
+          "cta": true,
+          "retry": true
+        }
+      ],
+      "attempts": [
+        {
+          "wanted": "win",
+          "attempt": 1,
+          "outcome": "win",
+          "moves": [
+            {
+              "index": 3,
+              "size": 8
+            },
+            {
+              "index": 2,
+              "size": 6
+            },
+            {
+              "index": 22,
+              "size": 5
+            },
+            {
+              "index": 12,
+              "size": 4
+            },
+            {
+              "index": 12,
+              "size": 3
+            }
+          ]
+        },
+        {
+          "wanted": "loss",
+          "attempt": 1,
+          "outcome": "loss",
+          "moves": [
+            {
+              "index": 31,
+              "size": 2
+            },
+            {
+              "index": 12,
+              "size": 2
+            },
+            {
+              "index": 0,
+              "size": 2
+            },
+            {
+              "index": 12,
+              "size": 2
+            },
+            {
+              "index": 18,
+              "size": 2
+            },
+            {
+              "index": 7,
+              "size": 2
+            },
+            {
+              "index": 7,
+              "size": 2
+            },
+            {
+              "index": 8,
+              "size": 2
+            },
+            {
+              "index": 17,
+              "size": 2
+            },
+            {
+              "index": 24,
+              "size": 2
+            },
+            {
+              "index": 6,
+              "size": 2
+            },
+            {
+              "index": 22,
+              "size": 3
+            }
+          ]
+        }
+      ],
+      "readings": {
+        "before": {
+          "width": 391,
+          "height": 845,
+          "kind": "goal",
+          "value": 28,
+          "text": "0 / 28",
+          "score": 0.9667,
+          "second": {
+            "value": 26,
+            "text": "0 / 26",
+            "score": 0.9514
+          },
+          "confident": true
+        },
+        "after": {
+          "width": 391,
+          "height": 845,
+          "kind": "remaining",
+          "value": 11,
+          "text": "剩余 11 步",
+          "score": 0.9352,
+          "second": {
+            "value": 17,
+            "text": "剩余 17 步",
+            "score": 0.9024
+          },
+          "confident": true
+        },
+        "win": {
+          "width": 391,
+          "height": 845,
+          "kind": "result",
+          "value": "win",
+          "text": "挑战成功！",
+          "score": 0.9621,
+          "second": {
+            "value": "loss",
+            "text": "Try again",
+            "score": 0.4929
+          },
+          "confident": true
+        },
+        "win-retry": {
+          "width": 391,
+          "height": 845,
+          "kind": "goal",
+          "value": 28,
+          "text": "0 / 28",
+          "score": 0.9667,
+          "second": {
+            "value": 26,
+            "text": "0 / 26",
+            "score": 0.9514
+          },
+          "confident": true
+        },
+        "loss": {
+          "width": 391,
+          "height": 845,
+          "kind": "result",
+          "value": "loss",
+          "text": "再试一次",
+          "score": 0.9669,
+          "second": {
+            "value": "win",
+            "text": "挑战成功！",
+            "score": 0.5003
+          },
+          "confident": true
+        },
+        "loss-retry": {
+          "width": 391,
+          "height": 845,
+          "kind": "goal",
+          "value": 28,
+          "text": "0 / 28",
+          "score": 0.9667,
+          "second": {
+            "value": 26,
+            "text": "0 / 26",
+            "score": 0.9514
+          },
+          "confident": true
+        }
+      },
+      "events": [
+        "bridgeReady",
+        "loaded",
+        "LOADING",
+        "LOADED",
+        "DISPLAYED",
+        "CHALLENGE_STARTED",
+        "CHALLENGE_PASS_25",
+        "CHALLENGE_PASS_50",
+        "CHALLENGE_PASS_75",
+        "CHALLENGE_SOLVED",
+        "close",
+        "ENDCARD_SHOWN",
+        "CTA_CLICKED",
+        "install",
+        "CHALLENGE_RETRY",
+        "CHALLENGE_STARTED",
+        "CHALLENGE_FAILED",
+        "close",
+        "CTA_CLICKED",
+        "install"
+      ]
+    },
+    {
+      "goal": 28,
+      "turns": 12,
+      "remaining": 11,
+      "results": [],
+      "attempts": [],
+      "readings": {
+        "before": {
+          "width": 263,
+          "height": 513,
+          "kind": "goal",
+          "value": 28,
+          "text": "0 / 28",
+          "score": 0.9346,
+          "second": {
+            "value": 20,
+            "text": "0 / 20",
+            "score": 0.9192
+          },
+          "confident": true
+        },
+        "after": {
+          "width": 263,
+          "height": 513,
+          "kind": "remaining",
+          "value": 11,
+          "text": "剩余 11 步",
+          "score": 0.8791,
+          "second": {
+            "value": 17,
+            "text": "剩余 17 步",
+            "score": 0.8484
+          },
+          "confident": true
+        }
+      },
+      "events": [
+        "bridgeReady",
+        "loaded",
+        "LOADING",
+        "LOADED",
+        "DISPLAYED",
+        "CHALLENGE_STARTED"
+      ]
+    },
+    {
+      "goal": 28,
+      "turns": 12,
+      "remaining": 11,
+      "results": [],
+      "attempts": [],
+      "readings": {
+        "before": {
+          "width": 200,
+          "height": 391,
+          "kind": "goal",
+          "value": 28,
+          "text": "0 / 28",
+          "score": 0.906,
+          "second": {
+            "value": 78,
+            "text": "0 / 78",
+            "score": 0.8974
+          },
+          "confident": true
+        },
+        "after": {
+          "width": 200,
+          "height": 391,
+          "kind": "remaining",
+          "value": 11,
+          "text": "剩余 11 步",
+          "score": 0.9191,
+          "second": {
+            "value": 71,
+            "text": "剩余 71 步",
+            "score": 0.893
+          },
+          "confident": true
+        }
+      },
+      "events": [
+        "bridgeReady",
+        "loaded",
+        "LOADING",
+        "LOADED",
+        "DISPLAYED",
+        "CHALLENGE_STARTED"
+      ]
+    },
+    {
+      "goal": 28,
+      "turns": 12,
+      "remaining": 11,
+      "results": [],
+      "attempts": [],
+      "readings": {
+        "before": {
+          "width": 845,
+          "height": 391,
+          "kind": "goal",
+          "value": 28,
+          "text": "0 / 28",
+          "score": 0.9638,
+          "second": {
+            "value": 26,
+            "text": "0 / 26",
+            "score": 0.9459
+          },
+          "confident": true
+        },
+        "after": {
+          "width": 845,
+          "height": 391,
+          "kind": "remaining",
+          "value": 11,
+          "text": "剩余 11 步",
+          "score": 0.9493,
+          "second": {
+            "value": 71,
+            "text": "剩余 71 步",
+            "score": 0.9129
+          },
+          "confident": true
+        }
+      },
+      "events": [
+        "bridgeReady",
+        "loaded",
+        "LOADING",
+        "LOADED",
+        "DISPLAYED",
+        "CHALLENGE_STARTED"
+      ]
+    }
+  ],
+  "modified": [
+    {
+      "goal": 35,
+      "turns": 15,
+      "remaining": 14,
+      "results": [
+        {
+          "outcome": "win",
+          "cta": true,
+          "retry": true
+        },
+        {
+          "outcome": "loss",
+          "cta": true,
+          "retry": true
+        }
+      ],
+      "attempts": [
+        {
+          "wanted": "win",
+          "attempt": 1,
+          "outcome": "win",
+          "moves": [
+            {
+              "index": 15,
+              "size": 5
+            },
+            {
+              "index": 21,
+              "size": 6
+            },
+            {
+              "index": 12,
+              "size": 4
+            },
+            {
+              "index": 12,
+              "size": 4
+            },
+            {
+              "index": 18,
+              "size": 6
+            },
+            {
+              "index": 14,
+              "size": 5
+            },
+            {
+              "index": 2,
+              "size": 5
+            }
+          ]
+        },
+        {
+          "wanted": "loss",
+          "attempt": 1,
+          "outcome": "loss",
+          "moves": [
+            {
+              "index": 31,
+              "size": 2
+            },
+            {
+              "index": 12,
+              "size": 2
+            },
+            {
+              "index": 0,
+              "size": 2
+            },
+            {
+              "index": 0,
+              "size": 2
+            },
+            {
+              "index": 0,
+              "size": 2
+            },
+            {
+              "index": 24,
+              "size": 2
+            },
+            {
+              "index": 1,
+              "size": 2
+            },
+            {
+              "index": 1,
+              "size": 2
+            },
+            {
+              "index": 25,
+              "size": 2
+            },
+            {
+              "index": 0,
+              "size": 2
+            },
+            {
+              "index": 8,
+              "size": 2
+            },
+            {
+              "index": 17,
+              "size": 2
+            },
+            {
+              "index": 22,
+              "size": 3
+            },
+            {
+              "index": 11,
+              "size": 2
+            },
+            {
+              "index": 3,
+              "size": 2
+            }
+          ]
+        }
+      ],
+      "readings": {
+        "before": {
+          "width": 391,
+          "height": 845,
+          "kind": "goal",
+          "value": 35,
+          "text": "0 / 35",
+          "score": 0.946,
+          "second": {
+            "value": 36,
+            "text": "0 / 36",
+            "score": 0.932
+          },
+          "confident": true
+        },
+        "after": {
+          "width": 391,
+          "height": 845,
+          "kind": "remaining",
+          "value": 14,
+          "text": "剩余 14 步",
+          "score": 0.9311,
+          "second": {
+            "value": 18,
+            "text": "剩余 18 步",
+            "score": 0.9068
+          },
+          "confident": true
+        },
+        "win": {
+          "width": 391,
+          "height": 845,
+          "kind": "result",
+          "value": "win",
+          "text": "挑战成功！",
+          "score": 0.9621,
+          "second": {
+            "value": "loss",
+            "text": "Try again",
+            "score": 0.4929
+          },
+          "confident": true
+        },
+        "win-retry": {
+          "width": 391,
+          "height": 845,
+          "kind": "goal",
+          "value": 35,
+          "text": "0 / 35",
+          "score": 0.946,
+          "second": {
+            "value": 36,
+            "text": "0 / 36",
+            "score": 0.932
+          },
+          "confident": true
+        },
+        "loss": {
+          "width": 391,
+          "height": 845,
+          "kind": "result",
+          "value": "loss",
+          "text": "再试一次",
+          "score": 0.9669,
+          "second": {
+            "value": "win",
+            "text": "挑战成功！",
+            "score": 0.5003
+          },
+          "confident": true
+        },
+        "loss-retry": {
+          "width": 391,
+          "height": 845,
+          "kind": "goal",
+          "value": 35,
+          "text": "0 / 35",
+          "score": 0.946,
+          "second": {
+            "value": 36,
+            "text": "0 / 36",
+            "score": 0.932
+          },
+          "confident": true
+        }
+      },
+      "events": [
+        "bridgeReady",
+        "loaded",
+        "LOADING",
+        "LOADED",
+        "DISPLAYED",
+        "CHALLENGE_STARTED",
+        "CHALLENGE_PASS_25",
+        "CHALLENGE_PASS_50",
+        "CHALLENGE_PASS_75",
+        "CHALLENGE_SOLVED",
+        "close",
+        "ENDCARD_SHOWN",
+        "CTA_CLICKED",
+        "install",
+        "CHALLENGE_RETRY",
+        "CHALLENGE_STARTED",
+        "CHALLENGE_FAILED",
+        "close",
+        "CTA_CLICKED",
+        "install"
+      ]
+    },
+    {
+      "goal": 35,
+      "turns": 15,
+      "remaining": 14,
+      "results": [],
+      "attempts": [],
+      "readings": {
+        "before": {
+          "width": 263,
+          "height": 513,
+          "kind": "goal",
+          "value": 35,
+          "text": "0 / 35",
+          "score": 0.9148,
+          "second": {
+            "value": 36,
+            "text": "0 / 36",
+            "score": 0.9089
+          },
+          "confident": true
+        },
+        "after": {
+          "width": 263,
+          "height": 513,
+          "kind": "remaining",
+          "value": 14,
+          "text": "剩余 14 步",
+          "score": 0.8813,
+          "second": {
+            "value": 11,
+            "text": "剩余 11 步",
+            "score": 0.8584
+          },
+          "confident": true
+        }
+      },
+      "events": [
+        "bridgeReady",
+        "loaded",
+        "LOADING",
+        "LOADED",
+        "DISPLAYED",
+        "CHALLENGE_STARTED"
+      ]
+    },
+    {
+      "goal": 35,
+      "turns": 15,
+      "remaining": 14,
+      "results": [],
+      "attempts": [],
+      "readings": {
+        "before": {
+          "width": 200,
+          "height": 391,
+          "kind": "goal",
+          "value": 35,
+          "text": "0 / 35",
+          "score": 0.9055,
+          "second": {
+            "value": 38,
+            "text": "0 / 38",
+            "score": 0.894
+          },
+          "confident": true
+        },
+        "after": {
+          "width": 200,
+          "height": 391,
+          "kind": "remaining",
+          "value": 14,
+          "text": "剩余 14 步",
+          "score": 0.9166,
+          "second": {
+            "value": 10,
+            "text": "剩余 10 步",
+            "score": 0.8976
+          },
+          "confident": true
+        }
+      },
+      "events": [
+        "bridgeReady",
+        "loaded",
+        "LOADING",
+        "LOADED",
+        "DISPLAYED",
+        "CHALLENGE_STARTED"
+      ]
+    },
+    {
+      "goal": 35,
+      "turns": 15,
+      "remaining": 14,
+      "results": [],
+      "attempts": [],
+      "readings": {
+        "before": {
+          "width": 845,
+          "height": 391,
+          "kind": "goal",
+          "value": 35,
+          "text": "0 / 35",
+          "score": 0.9504,
+          "second": {
+            "value": 36,
+            "text": "0 / 36",
+            "score": 0.9316
+          },
+          "confident": true
+        },
+        "after": {
+          "width": 845,
+          "height": 391,
+          "kind": "remaining",
+          "value": 14,
+          "text": "剩余 14 步",
+          "score": 0.9499,
+          "second": {
+            "value": 18,
+            "text": "剩余 18 步",
+            "score": 0.916
+          },
+          "confident": true
+        }
+      },
+      "events": [
+        "bridgeReady",
+        "loaded",
+        "LOADING",
+        "LOADED",
+        "DISPLAYED",
+        "CHALLENGE_STARTED"
+      ]
+    }
+  ]
+}

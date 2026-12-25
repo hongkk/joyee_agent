@@ -1,0 +1,384 @@
+{
+  "offline": [
+    {
+      "quality": "360p",
+      "frameRate": 30,
+      "id": "ed93c6bdc2de",
+      "ok": true,
+      "video": {
+        "relativePath": "dist/recordings/playtest.mp4",
+        "bytes": 80839,
+        "sha256": "caa2916d2df5d7921ad04947f6b810b367b4d2c1aad6965936c6acbd5c1b312f",
+        "durationMs": 5000,
+        "fps": 30,
+        "samples": 150,
+        "received": 150,
+        "duplicatedFrames": 0,
+        "renderMode": "offline",
+        "wallTimeMs": 11742,
+        "captureFps": 12.8,
+        "audio": false,
+        "width": 360,
+        "height": 640
+      },
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "30/1",
+        "duration": "5.000000",
+        "side_data_list": [
+          {}
+        ]
+      }
+    },
+    {
+      "quality": "480p",
+      "frameRate": 60,
+      "id": "8e5166bda746",
+      "ok": true,
+      "video": {
+        "relativePath": "dist/recordings/playtest.mp4",
+        "bytes": 156774,
+        "sha256": "99eec5ce8ccf9e39a4ba8cdd6772603b1a1cf79335c4bf70b8cf8b2be715ea47",
+        "durationMs": 5000,
+        "fps": 60,
+        "samples": 300,
+        "received": 300,
+        "duplicatedFrames": 0,
+        "renderMode": "offline",
+        "wallTimeMs": 21387,
+        "captureFps": 14,
+        "audio": false,
+        "width": 480,
+        "height": 854
+      },
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 480,
+        "height": 854,
+        "r_frame_rate": "60/1",
+        "duration": "5.000000",
+        "side_data_list": [
+          {}
+        ]
+      }
+    },
+    {
+      "quality": "720p",
+      "frameRate": 30,
+      "id": "4ede2e4b4b1a",
+      "ok": true,
+      "video": {
+        "relativePath": "dist/recordings/playtest.mp4",
+        "bytes": 154987,
+        "sha256": "b8c6391998642bc4861e62fd608931d570063f4c0689a8b7fd3c29a9f65b7f8c",
+        "durationMs": 5000,
+        "fps": 30,
+        "samples": 150,
+        "received": 150,
+        "duplicatedFrames": 0,
+        "renderMode": "offline",
+        "wallTimeMs": 13145,
+        "captureFps": 11.4,
+        "audio": false,
+        "width": 720,
+        "height": 1280
+      },
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "30/1",
+        "duration": "5.000000",
+        "side_data_list": [
+          {}
+        ]
+      }
+    },
+    {
+      "quality": "1080p",
+      "frameRate": 60,
+      "id": "af300255bdc9",
+      "ok": true,
+      "video": {
+        "relativePath": "dist/recordings/playtest.mp4",
+        "bytes": 350444,
+        "sha256": "e32b6142bc95cf314424665b353dd972cfc1d1bff38db84160d08cb759c9d8d4",
+        "durationMs": 5000,
+        "fps": 60,
+        "samples": 300,
+        "received": 300,
+        "duplicatedFrames": 0,
+        "renderMode": "offline",
+        "wallTimeMs": 26339,
+        "captureFps": 11.4,
+        "audio": false,
+        "width": 1080,
+        "height": 1920
+      },
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "60/1",
+        "duration": "5.000000",
+        "side_data_list": [
+          {}
+        ]
+      }
+    },
+    {
+      "quality": "1440p",
+      "frameRate": 30,
+      "id": "3deedfed3f94",
+      "ok": true,
+      "video": {
+        "relativePath": "dist/recordings/playtest.mp4",
+        "bytes": 2520137,
+        "sha256": "bc37429a5a416436c4f8a02dbfbb5f397885a40b6361041eb26b460a767537bc",
+        "durationMs": 5000,
+        "fps": 30,
+        "samples": 150,
+        "received": 150,
+        "duplicatedFrames": 0,
+        "renderMode": "offline",
+        "wallTimeMs": 23837,
+        "captureFps": 6.3,
+        "audio": false,
+        "width": 1440,
+        "height": 2560
+      },
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 2560,
+        "r_frame_rate": "30/1",
+        "duration": "5.000000",
+        "side_data_list": [
+          {}
+        ]
+      }
+    },
+    {
+      "quality": "2160p",
+      "frameRate": 60,
+      "id": "17bedad9acb7",
+      "ok": true,
+      "video": {
+        "relativePath": "dist/recordings/playtest.mp4",
+        "bytes": 2385781,
+        "sha256": "e9c602a0ce0327a9569dee018b88064a4649e5b36a82063e0a49e3d0bc730ef4",
+        "durationMs": 5000,
+        "fps": 60,
+        "samples": 300,
+        "received": 300,
+        "duplicatedFrames": 0,
+        "renderMode": "offline",
+        "wallTimeMs": 77115,
+        "captureFps": 3.9,
+        "audio": false,
+        "width": 2160,
+        "height": 3840
+      },
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 2160,
+        "height": 3840,
+        "r_frame_rate": "60/1",
+        "duration": "5.000000",
+        "side_data_list": [
+          {}
+        ]
+      }
+    }
+  ],
+  "realtime": [
+    {
+      "quality": "360p",
+      "frameRate": 30,
+      "id": "a1750807ff80",
+      "ok": true,
+      "video": {
+        "relativePath": "dist/recordings/playtest.mp4",
+        "bytes": 79110,
+        "sha256": "0d83bab6da6269ec30d494fbd8b584b46993ece934bf229c329ef2a322be0532",
+        "durationMs": 5000,
+        "fps": 30,
+        "samples": 139,
+        "received": 218,
+        "duplicatedFrames": 11,
+        "renderMode": "realtime",
+        "wallTimeMs": 5071,
+        "captureFps": 27.8,
+        "audio": false,
+        "width": 360,
+        "height": 640
+      },
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 360,
+        "height": 640,
+        "r_frame_rate": "30/1",
+        "duration": "5.000000"
+      }
+    },
+    {
+      "quality": "480p",
+      "frameRate": 60,
+      "id": "e4ab9ba53a04",
+      "ok": true,
+      "video": {
+        "relativePath": "dist/recordings/playtest.mp4",
+        "bytes": 161205,
+        "sha256": "18b2e8143b772b3cafe8a44c1c3b8b12dbf93bb617b037c05eecede0a43161dd",
+        "durationMs": 5017,
+        "fps": 60,
+        "samples": 187,
+        "received": 207,
+        "duplicatedFrames": 114,
+        "renderMode": "realtime",
+        "wallTimeMs": 5084,
+        "captureFps": 37.3,
+        "audio": false,
+        "width": 480,
+        "height": 854
+      },
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 480,
+        "height": 854,
+        "r_frame_rate": "60/1",
+        "duration": "5.016667"
+      }
+    },
+    {
+      "quality": "720p",
+      "frameRate": 30,
+      "id": "8d058de2feef",
+      "ok": true,
+      "video": {
+        "relativePath": "dist/recordings/playtest.mp4",
+        "bytes": 161293,
+        "sha256": "a1173e36e6e22b4aa25d1b916f484b8a5d08e13b6fe6815aad2e60cd9a84a3d7",
+        "durationMs": 5000,
+        "fps": 30,
+        "samples": 137,
+        "received": 232,
+        "duplicatedFrames": 13,
+        "renderMode": "realtime",
+        "wallTimeMs": 5111,
+        "captureFps": 27.4,
+        "audio": false,
+        "width": 720,
+        "height": 1280
+      },
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 720,
+        "height": 1280,
+        "r_frame_rate": "30/1",
+        "duration": "5.000000"
+      }
+    },
+    {
+      "quality": "1080p",
+      "frameRate": 60,
+      "id": "6f161ff6542d",
+      "ok": true,
+      "video": {
+        "relativePath": "dist/recordings/playtest.mp4",
+        "bytes": 362639,
+        "sha256": "adc2843f3d992f21bd6196468cdefa7bd33eb0d02fc29f77765985a38b3ef0eb",
+        "durationMs": 5000,
+        "fps": 60,
+        "samples": 163,
+        "received": 174,
+        "duplicatedFrames": 137,
+        "renderMode": "realtime",
+        "wallTimeMs": 5209,
+        "captureFps": 32.6,
+        "audio": false,
+        "width": 1080,
+        "height": 1920
+      },
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "60/1",
+        "duration": "5.000000"
+      }
+    },
+    {
+      "quality": "1440p",
+      "frameRate": 30,
+      "id": "a8c61b3fcdf7",
+      "ok": true,
+      "video": {
+        "relativePath": "dist/recordings/playtest.mp4",
+        "bytes": 2505335,
+        "sha256": "383e00ca92c6373edf562864e46dba7ed18ae04a66d93ff39bee02736d07d5e5",
+        "durationMs": 5000,
+        "fps": 30,
+        "samples": 87,
+        "received": 119,
+        "duplicatedFrames": 63,
+        "renderMode": "realtime",
+        "wallTimeMs": 5121,
+        "captureFps": 17.4,
+        "audio": false,
+        "width": 1440,
+        "height": 2560
+      },
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1440,
+        "height": 2560,
+        "r_frame_rate": "30/1",
+        "duration": "5.000000"
+      }
+    },
+    {
+      "quality": "2160p",
+      "frameRate": 60,
+      "id": "2ec0432fab9a",
+      "ok": true,
+      "video": {
+        "relativePath": "dist/recordings/playtest.mp4",
+        "bytes": 2251204,
+        "sha256": "53b7d1c1b57e00214bfc25c75d0d919414fc69758efd02b8139fe66bf2d83232",
+        "durationMs": 5017,
+        "fps": 60,
+        "samples": 39,
+        "received": 45,
+        "duplicatedFrames": 262,
+        "renderMode": "realtime",
+        "wallTimeMs": 7250,
+        "captureFps": 7.8,
+        "audio": false,
+        "width": 2160,
+        "height": 3840
+      },
+      "stream": {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 2160,
+        "height": 3840,
+        "r_frame_rate": "60/1",
+        "duration": "5.016667"
+      }
+    }
+  ]
+}

@@ -1,0 +1,823 @@
+[
+  {
+    "id": "6370cfc0d331",
+    "jobId": "c9f50e1c6b86",
+    "channel": "applovin",
+    "created": 1798052267122,
+    "mode": "record",
+    "status": "completed",
+    "ok": true,
+    "endingReached": true,
+    "steps": {
+      "passed": 31,
+      "total": 31
+    },
+    "durationMs": 9767,
+    "viewport": {
+      "width": 390,
+      "height": 844,
+      "frameWidth": 390,
+      "frameHeight": 844,
+      "dpr": 1,
+      "canvasWidth": 390,
+      "canvasHeight": 844,
+      "canvasRect": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      }
+    },
+    "reportUrl": "/api/projects/f3e51b824d09/playtest/runs/6370cfc0d331/report.json",
+    "recordingSpec": null,
+    "coverUrl": "/api/projects/f3e51b824d09/playtest/runs/6370cfc0d331/cover.jpg",
+    "url": "/api/projects/f3e51b824d09/playtest/runs/6370cfc0d331/playtest.mp4",
+    "sha256": "40410e7e6a22cf19f89793e5039c31d2ea27634d58b3475eb99eceb95832af58",
+    "bytes": 362961,
+    "artifactHash": "20638c874549bc1760e2599e73a947f95ecc36abb047344ed2a271535d37448b",
+    "events": [
+      {
+        "name": "loaded",
+        "at": -1250,
+        "source": "studioHost"
+      },
+      {
+        "name": "LOADING",
+        "at": -995,
+        "source": "trackingEvent",
+        "channel": "AppLovin"
+      },
+      {
+        "name": "LOADED",
+        "at": -995,
+        "source": "trackingEvent",
+        "channel": "AppLovin"
+      },
+      {
+        "name": "DISPLAYED",
+        "at": -995,
+        "source": "trackingEvent",
+        "channel": "AppLovin"
+      },
+      {
+        "name": "playcraftInit",
+        "at": -995,
+        "source": "playcraftInit"
+      },
+      {
+        "name": "CHALLENGE_STARTED",
+        "at": 228,
+        "source": "trackingEvent",
+        "channel": "AppLovin"
+      },
+      {
+        "name": "CHALLENGE_PASS_25",
+        "at": 1095,
+        "source": "trackingEvent",
+        "channel": "AppLovin"
+      },
+      {
+        "name": "CHALLENGE_PASS_50",
+        "at": 2801,
+        "source": "trackingEvent",
+        "channel": "AppLovin"
+      },
+      {
+        "name": "CHALLENGE_PASS_75",
+        "at": 3678,
+        "source": "trackingEvent",
+        "channel": "AppLovin"
+      },
+      {
+        "name": "CHALLENGE_SOLVED",
+        "at": 5378,
+        "source": "trackingEvent",
+        "channel": "AppLovin"
+      },
+      {
+        "name": "playcraftFinish",
+        "at": 5833,
+        "source": "playcraftFinish"
+      },
+      {
+        "name": "close",
+        "at": 5834,
+        "source": "studioHost"
+      },
+      {
+        "name": "playcraftFinish",
+        "at": 5834,
+        "source": "playcraftFinish"
+      },
+      {
+        "name": "ENDCARD_SHOWN",
+        "at": 5834,
+        "source": "trackingEvent",
+        "channel": "AppLovin"
+      },
+      {
+        "name": "CTA_CLICKED",
+        "at": 8079,
+        "source": "trackingEvent",
+        "channel": "AppLovin"
+      },
+      {
+        "name": "install",
+        "at": 8079,
+        "source": "studioHost"
+      },
+      {
+        "name": "CHALLENGE_RETRY",
+        "at": 8546,
+        "source": "trackingEvent",
+        "channel": "AppLovin"
+      }
+    ],
+    "video": {
+      "relativePath": "dist/recordings/playtest.mp4",
+      "bytes": 362961,
+      "sha256": "40410e7e6a22cf19f89793e5039c31d2ea27634d58b3475eb99eceb95832af58",
+      "durationMs": 9767,
+      "fps": 30,
+      "samples": 292,
+      "received": 586,
+      "duplicatedFrames": 1,
+      "renderMode": "realtime",
+      "wallTimeMs": 9810,
+      "captureFps": 29.9,
+      "audio": false,
+      "width": 390,
+      "height": 844
+    },
+    "plan": {
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "steps": [
+        {
+          "action": "assert",
+          "event": "playcraftInit",
+          "ms": 1800
+        },
+        {
+          "action": "tap",
+          "x": 0.1395833333333333,
+          "y": 0.36145675355450235,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 760
+        },
+        {
+          "action": "assert",
+          "event": "onPlaycraftChallengeStart",
+          "ms": 1800
+        },
+        {
+          "action": "tap",
+          "x": 0.4279166666666666,
+          "y": 0.36145675355450235,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 760
+        },
+        {
+          "action": "tap",
+          "x": 0.5720833333333333,
+          "y": 0.36145675355450235,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 760
+        },
+        {
+          "action": "tap",
+          "x": 0.7162499999999999,
+          "y": 0.4280740521327014,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 760
+        },
+        {
+          "action": "tap",
+          "x": 0.1395833333333333,
+          "y": 0.4946913507109005,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 760
+        },
+        {
+          "action": "tap",
+          "x": 0.8604166666666667,
+          "y": 0.4946913507109005,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 760
+        },
+        {
+          "action": "tap",
+          "x": 0.4279166666666666,
+          "y": 0.6279259478672986,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 760
+        },
+        {
+          "action": "tap",
+          "x": 0.8604166666666667,
+          "y": 0.6279259478672986,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 760
+        },
+        {
+          "action": "tap",
+          "x": 0.1395833333333333,
+          "y": 0.6279259478672986,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 760
+        },
+        {
+          "action": "assert",
+          "event": "onPlaycraftChallengeSuccess",
+          "ms": 1800
+        },
+        {
+          "action": "assert",
+          "event": "onPlaycraftChallengeFinish",
+          "ms": 1800
+        },
+        {
+          "action": "snapshot"
+        },
+        {
+          "action": "tap",
+          "x": 0.5,
+          "y": 0.5673874407582938,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 330
+        },
+        {
+          "action": "assert",
+          "event": "onPlaycraftInstall",
+          "ms": 1800
+        },
+        {
+          "action": "assert",
+          "event": "install",
+          "ms": 1800
+        },
+        {
+          "action": "tap",
+          "x": 0.5,
+          "y": 0.6411927330173776,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 600
+        },
+        {
+          "action": "assert",
+          "event": "onPlaycraftRetry",
+          "ms": 1800
+        },
+        {
+          "action": "snapshot"
+        }
+      ]
+    },
+    "dryRun": {
+      "steps": {
+        "passed": 31,
+        "total": 31
+      },
+      "endingReached": true,
+      "events": [
+        {
+          "name": "loaded",
+          "at": -1357,
+          "source": "studioHost"
+        },
+        {
+          "name": "LOADING",
+          "at": -986,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "LOADED",
+          "at": -986,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "DISPLAYED",
+          "at": -986,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "playcraftInit",
+          "at": -986,
+          "source": "playcraftInit"
+        },
+        {
+          "name": "CHALLENGE_STARTED",
+          "at": 248,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "CHALLENGE_PASS_25",
+          "at": 1151,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "CHALLENGE_PASS_50",
+          "at": 2915,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "CHALLENGE_PASS_75",
+          "at": 3812,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "CHALLENGE_SOLVED",
+          "at": 6415,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "playcraftFinish",
+          "at": 6866,
+          "source": "playcraftFinish"
+        },
+        {
+          "name": "close",
+          "at": 6866,
+          "source": "studioHost"
+        },
+        {
+          "name": "playcraftFinish",
+          "at": 6866,
+          "source": "playcraftFinish"
+        },
+        {
+          "name": "ENDCARD_SHOWN",
+          "at": 6866,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "CTA_CLICKED",
+          "at": 8268,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        },
+        {
+          "name": "install",
+          "at": 8268,
+          "source": "studioHost"
+        },
+        {
+          "name": "CHALLENGE_RETRY",
+          "at": 8730,
+          "source": "trackingEvent",
+          "channel": "AppLovin"
+        }
+      ]
+    },
+    "keyframes": [
+      {
+        "name": "step-23.jpg",
+        "sha256": "0101c4807549c5372dea87fa2e18efc4140ebf06220772c48ff4f9d484580c1b"
+      },
+      {
+        "name": "step-31.jpg",
+        "sha256": "fe1647eec01939810b8a8bd7cc3202e26f7df9b7f9ee57d5a26c928658b55ec0"
+      }
+    ],
+    "readings": [
+      {
+        "width": 390,
+        "height": 844,
+        "kind": "result",
+        "value": "win",
+        "text": "挑战成功！",
+        "score": 0.9589,
+        "second": {
+          "value": "loss",
+          "text": "Try again",
+          "score": 0.5071
+        },
+        "confident": true
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "kind": "goal",
+        "value": 28,
+        "text": "0 / 28",
+        "score": 0.9657,
+        "second": {
+          "value": 26,
+          "text": "0 / 26",
+          "score": 0.9506
+        },
+        "confident": true
+      }
+    ]
+  },
+  {
+    "id": "b8024ed1abb2",
+    "jobId": "c9f50e1c6b86",
+    "channel": "mintegral",
+    "created": 1798052293213,
+    "mode": "record",
+    "status": "completed",
+    "ok": true,
+    "endingReached": true,
+    "steps": {
+      "passed": 30,
+      "total": 30
+    },
+    "durationMs": 9700,
+    "viewport": {
+      "width": 390,
+      "height": 844,
+      "frameWidth": 390,
+      "frameHeight": 844,
+      "dpr": 1,
+      "canvasWidth": 390,
+      "canvasHeight": 844,
+      "canvasRect": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      }
+    },
+    "reportUrl": "/api/projects/f3e51b824d09/playtest/runs/b8024ed1abb2/report.json",
+    "recordingSpec": null,
+    "coverUrl": "/api/projects/f3e51b824d09/playtest/runs/b8024ed1abb2/cover.jpg",
+    "url": "/api/projects/f3e51b824d09/playtest/runs/b8024ed1abb2/playtest.mp4",
+    "sha256": "0e07f8eee025769b12c3496b8d125334612b46ff50398ec9ec9bdc512f45ce39",
+    "bytes": 351576,
+    "artifactHash": "c733f6f2dc65ba2964948ff7bb714f2bcaadbb728836ca12eb7d8ada7b80c8e0",
+    "events": [
+      {
+        "name": "loaded",
+        "at": -1152,
+        "source": "studioHost"
+      },
+      {
+        "name": "action1",
+        "at": -1000,
+        "source": "trackingEvent",
+        "channel": "Mintegral"
+      },
+      {
+        "name": "playcraftInit",
+        "at": -1000,
+        "source": "playcraftInit"
+      },
+      {
+        "name": "action2",
+        "at": 162,
+        "source": "trackingEvent",
+        "channel": "Mintegral"
+      },
+      {
+        "name": "playcraftFinish",
+        "at": 6727,
+        "source": "playcraftFinish"
+      },
+      {
+        "name": "action3",
+        "at": 6727,
+        "source": "trackingEvent",
+        "channel": "Mintegral"
+      },
+      {
+        "name": "playcraftFinish",
+        "at": 6727,
+        "source": "playcraftFinish"
+      },
+      {
+        "name": "action5",
+        "at": 6727,
+        "source": "trackingEvent",
+        "channel": "Mintegral"
+      },
+      {
+        "name": "action4",
+        "at": 7983,
+        "source": "trackingEvent",
+        "channel": "Mintegral"
+      },
+      {
+        "name": "install",
+        "at": 7983,
+        "source": "studioHost"
+      }
+    ],
+    "video": {
+      "relativePath": "dist/recordings/playtest.mp4",
+      "bytes": 351576,
+      "sha256": "0e07f8eee025769b12c3496b8d125334612b46ff50398ec9ec9bdc512f45ce39",
+      "durationMs": 9700,
+      "fps": 30,
+      "samples": 290,
+      "received": 582,
+      "duplicatedFrames": 1,
+      "renderMode": "realtime",
+      "wallTimeMs": 9738,
+      "captureFps": 29.9,
+      "audio": false,
+      "width": 390,
+      "height": 844
+    },
+    "plan": {
+      "width": 390,
+      "height": 844,
+      "dpr": 1,
+      "steps": [
+        {
+          "action": "assert",
+          "event": "playcraftInit",
+          "ms": 1800
+        },
+        {
+          "action": "tap",
+          "x": 0.1395833333333333,
+          "y": 0.36145675355450235,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 760
+        },
+        {
+          "action": "assert",
+          "event": "onPlaycraftChallengeStart",
+          "ms": 1800
+        },
+        {
+          "action": "tap",
+          "x": 0.4279166666666666,
+          "y": 0.36145675355450235,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 760
+        },
+        {
+          "action": "tap",
+          "x": 0.5720833333333333,
+          "y": 0.36145675355450235,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 760
+        },
+        {
+          "action": "tap",
+          "x": 0.7162499999999999,
+          "y": 0.4280740521327014,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 760
+        },
+        {
+          "action": "tap",
+          "x": 0.1395833333333333,
+          "y": 0.4946913507109005,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 760
+        },
+        {
+          "action": "tap",
+          "x": 0.8604166666666667,
+          "y": 0.4946913507109005,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 760
+        },
+        {
+          "action": "tap",
+          "x": 0.4279166666666666,
+          "y": 0.6279259478672986,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 760
+        },
+        {
+          "action": "tap",
+          "x": 0.8604166666666667,
+          "y": 0.6279259478672986,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 760
+        },
+        {
+          "action": "tap",
+          "x": 0.1395833333333333,
+          "y": 0.6279259478672986,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 760
+        },
+        {
+          "action": "assert",
+          "event": "onPlaycraftChallengeSuccess",
+          "ms": 1800
+        },
+        {
+          "action": "assert",
+          "event": "onPlaycraftChallengeFinish",
+          "ms": 1800
+        },
+        {
+          "action": "snapshot"
+        },
+        {
+          "action": "tap",
+          "x": 0.5,
+          "y": 0.5673874407582938,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 330
+        },
+        {
+          "action": "assert",
+          "event": "onPlaycraftInstall",
+          "ms": 1800
+        },
+        {
+          "action": "assert",
+          "event": "install",
+          "ms": 1800
+        },
+        {
+          "action": "tap",
+          "x": 0.5,
+          "y": 0.6411927330173776,
+          "ms": 50
+        },
+        {
+          "action": "wait",
+          "ms": 600
+        },
+        {
+          "action": "snapshot"
+        }
+      ]
+    },
+    "dryRun": {
+      "steps": {
+        "passed": 30,
+        "total": 30
+      },
+      "endingReached": true,
+      "events": [
+        {
+          "name": "loaded",
+          "at": -1304,
+          "source": "studioHost"
+        },
+        {
+          "name": "action1",
+          "at": -999,
+          "source": "trackingEvent",
+          "channel": "Mintegral"
+        },
+        {
+          "name": "playcraftInit",
+          "at": -999,
+          "source": "playcraftInit"
+        },
+        {
+          "name": "action2",
+          "at": 205,
+          "source": "trackingEvent",
+          "channel": "Mintegral"
+        },
+        {
+          "name": "playcraftFinish",
+          "at": 6842,
+          "source": "playcraftFinish"
+        },
+        {
+          "name": "action3",
+          "at": 6842,
+          "source": "trackingEvent",
+          "channel": "Mintegral"
+        },
+        {
+          "name": "playcraftFinish",
+          "at": 6842,
+          "source": "playcraftFinish"
+        },
+        {
+          "name": "action5",
+          "at": 6842,
+          "source": "trackingEvent",
+          "channel": "Mintegral"
+        },
+        {
+          "name": "action4",
+          "at": 8205,
+          "source": "trackingEvent",
+          "channel": "Mintegral"
+        },
+        {
+          "name": "install",
+          "at": 8205,
+          "source": "studioHost"
+        }
+      ]
+    },
+    "keyframes": [
+      {
+        "name": "step-23.jpg",
+        "sha256": "9d184669a07c2383a156eb929c531e413a18b7d22ab19927ffea3e7de6c02829"
+      },
+      {
+        "name": "step-30.jpg",
+        "sha256": "81b862dacd0733539f6e5357a6875ed3c3e2232e9099b1430d302642a702ba62"
+      }
+    ],
+    "readings": [
+      {
+        "width": 390,
+        "height": 844,
+        "kind": "result",
+        "value": "win",
+        "text": "挑战成功！",
+        "score": 0.9589,
+        "second": {
+          "value": "loss",
+          "text": "Try again",
+          "score": 0.5071
+        },
+        "confident": true
+      },
+      {
+        "width": 390,
+        "height": 844,
+        "kind": "goal",
+        "value": 28,
+        "text": "0 / 28",
+        "score": 0.9657,
+        "second": {
+          "value": 26,
+          "text": "0 / 26",
+          "score": 0.9506
+        },
+        "confident": true
+      }
+    ]
+  }
+]

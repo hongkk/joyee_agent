@@ -1,0 +1,409 @@
+{
+  "width": 375,
+  "height": 667,
+  "frames": [
+    {
+      "atMs": 0,
+      "actualAtMs": 0,
+      "uniform": false,
+      "file": "adikteev-0.png",
+      "bytes": 61193,
+      "sha256": "08c3c0f69cdd50bb4cf0a57a418b97061839385112c5d6b71a265d2d68f9e762"
+    },
+    {
+      "atMs": 760,
+      "actualAtMs": 762,
+      "uniform": false,
+      "file": "adikteev-1.png",
+      "bytes": 58571,
+      "sha256": "b241d2b819b07970e40f6c66f914d11db23dd42d54bcc40217914b1636ca3960"
+    },
+    {
+      "atMs": 1560,
+      "actualAtMs": 1572,
+      "uniform": false,
+      "file": "adikteev-2.png",
+      "bytes": 54506,
+      "sha256": "45c979dcb367b45b46ecac5cc551c9eecbe1fd0f552b081e8fecb987ec38a48e"
+    },
+    {
+      "atMs": 2360,
+      "actualAtMs": 2367,
+      "uniform": false,
+      "file": "adikteev-3.png",
+      "bytes": 54453,
+      "sha256": "881d39bfda2ecf6729fcce8b27afbcade593710d5be4d2d8902cfabddc67544f"
+    },
+    {
+      "atMs": 3160,
+      "actualAtMs": 3163,
+      "uniform": false,
+      "file": "adikteev-4.png",
+      "bytes": 57795,
+      "sha256": "3cb01f45193a55fe92529b656ffc2f0cc4c399a8b3b6857024b8ef84aee4553b"
+    },
+    {
+      "atMs": 3960,
+      "actualAtMs": 3972,
+      "uniform": false,
+      "file": "adikteev-5.png",
+      "bytes": 57725,
+      "sha256": "cc3cfbd3c63b6cbff1783702119c34c924a92a4a27f09d1b0bda9a1fdffa6e65"
+    },
+    {
+      "atMs": 4760,
+      "actualAtMs": 4768,
+      "uniform": false,
+      "file": "adikteev-6.png",
+      "bytes": 58938,
+      "sha256": "c78ac52230436008c7a42276338ecf0921b819a28a6a2043bbbd6e5d8d3f6c78"
+    },
+    {
+      "atMs": 5560,
+      "actualAtMs": 5563,
+      "uniform": false,
+      "file": "adikteev-7.png",
+      "bytes": 57203,
+      "sha256": "463f73dcc8da1a52bc89b3090bd15953de950d99fb9d37c55af241daf8827997"
+    },
+    {
+      "atMs": 6360,
+      "actualAtMs": 6361,
+      "uniform": false,
+      "file": "adikteev-8.png",
+      "bytes": 57960,
+      "sha256": "ca462ec08d7572e6c8e776a8ea4d148a5eefaab4f5dfb2bd30fa738abc247254"
+    },
+    {
+      "atMs": 7160,
+      "actualAtMs": 7170,
+      "uniform": false,
+      "file": "adikteev-9.png",
+      "bytes": 56880,
+      "sha256": "6110158aed1ace59f5aebfe96d203501af255022c2356481639f93e74ab6c24d"
+    },
+    {
+      "atMs": 7960,
+      "actualAtMs": 7967,
+      "uniform": false,
+      "file": "adikteev-10.png",
+      "bytes": 63524,
+      "sha256": "f3e61dc6f05e1f86fd0805749cbb00de378b21381afd8d1e0ec8de405668a039"
+    },
+    {
+      "atMs": 9560,
+      "actualAtMs": 9575,
+      "uniform": false,
+      "file": "adikteev-11.png",
+      "bytes": 58360,
+      "sha256": "401df9a517586af596391585cac0127e643b4e068ebc0a60a20f55441a34c356"
+    }
+  ],
+  "actions": [
+    {
+      "type": "tap",
+      "x": 0.5,
+      "y": 0.76,
+      "atMs": 300,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.75,
+      "y": 0.58,
+      "atMs": 1100,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.5,
+      "y": 0.82,
+      "atMs": 1900,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.5,
+      "y": 0.7,
+      "atMs": 2700,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.25,
+      "y": 0.53,
+      "atMs": 3500,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.75,
+      "y": 0.53,
+      "atMs": 4300,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.25,
+      "y": 0.53,
+      "atMs": 5100,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.75,
+      "y": 0.53,
+      "atMs": 5900,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.25,
+      "y": 0.53,
+      "atMs": 6700,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.75,
+      "y": 0.53,
+      "atMs": 7500,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.5,
+      "y": 0.82,
+      "atMs": 8300,
+      "durationMs": 140
+    },
+    {
+      "type": "tap",
+      "x": 0.5,
+      "y": 0.7,
+      "atMs": 9100,
+      "durationMs": 140
+    }
+  ],
+  "events": [
+    {
+      "name": "playcraftInit",
+      "source": "playcraftInit",
+      "atMs": 0
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 339
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 486
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 486
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 1134
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 1284
+    },
+    {
+      "name": "playcraftFinish",
+      "source": "playcraftFinish",
+      "atMs": 1284
+    },
+    {
+      "name": "playcraftFinish",
+      "source": "playcraftFinish",
+      "atMs": 1284
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 1284
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 1935
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 2099
+    },
+    {
+      "name": "open",
+      "source": "captureHost",
+      "atMs": 2100
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 2100
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 2732
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 2886
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 2886
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 3529
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 3685
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 3685
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 4311
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 4463
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 4463
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 5125
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 5270
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 5270
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 5925
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 6068
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 6068
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 6726
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 6879
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 6879
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 7526
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 7688
+    },
+    {
+      "name": "playcraftFinish",
+      "source": "playcraftFinish",
+      "atMs": 7689
+    },
+    {
+      "name": "playcraftFinish",
+      "source": "playcraftFinish",
+      "atMs": 7689
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 7689
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 8326
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 8483
+    },
+    {
+      "name": "open",
+      "source": "captureHost",
+      "atMs": 8483
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 8483
+    },
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 9126
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 9283
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 9283
+    }
+  ],
+  "warnings": [
+    "已拦截页面打开链接或下载的请求。"
+  ],
+  "pointerType": "mouse"
+}

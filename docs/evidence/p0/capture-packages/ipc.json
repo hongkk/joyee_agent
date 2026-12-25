@@ -1,0 +1,17 @@
+{
+  "FULL/MoonHarbor_pc_ad0014_v1_0_0_google.zip": {
+    "entry": "index.html",
+    "length": 814382,
+    "assets": [],
+    "match": true
+  },
+  "FULL/MoonHarbor_pc_ad0014_v1_0_0_adikteev.zip": {
+    "entry": "index.html",
+    "length": 307,
+    "assets": [
+      "creative.js",
+      "style.css"
+    ],
+    "match": true
+  }
+}

@@ -1,0 +1,610 @@
+{
+  "groups": [
+    "AIGC 图片空态、目录与六个媒体标签",
+    "真实工作台入口、20 项分页、团队和目录",
+    "侧栏内生图和音频页、素材保存与新任务",
+    "素材库卡片复制到当前工程并出现在真实聊天草稿",
+    "作品面板 AIGC、刷新后历史恢复与窄屏素材页",
+    "真实分片上传、二进制范围读取、数据一致性与完整下载"
+  ],
+  "metrics": {
+    "aigc-initial": [
+      {
+        "selector": ".pm-task-modes [data-kind=image]",
+        "reference": [
+          1594,
+          104,
+          70,
+          32
+        ],
+        "actual": [
+          1591,
+          104,
+          70,
+          32
+        ],
+        "delta": [
+          -3,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-task-filters [data-filter=scope]",
+        "reference": [
+          1596,
+          157,
+          144,
+          32
+        ],
+        "actual": [
+          1593,
+          157,
+          144,
+          32
+        ],
+        "delta": [
+          -3,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-task-filters [data-filter=source]",
+        "reference": [
+          1748,
+          157,
+          98,
+          32
+        ],
+        "actual": [
+          1745,
+          157,
+          98,
+          32
+        ],
+        "delta": [
+          -3,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-task-filters [data-filter=query]",
+        "reference": [
+          1905,
+          157,
+          499,
+          32
+        ],
+        "actual": [
+          1904,
+          157,
+          500,
+          32
+        ],
+        "delta": [
+          -1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-task-filters [data-filter=status]",
+        "reference": [
+          2412,
+          157,
+          72,
+          32
+        ],
+        "actual": [
+          2412,
+          157,
+          72,
+          32
+        ],
+        "delta": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-task-body .pm-empty svg",
+        "reference": [
+          2048,
+          691,
+          24,
+          24
+        ],
+        "actual": [
+          2046,
+          693,
+          24,
+          24
+        ],
+        "delta": [
+          -2,
+          2,
+          0,
+          0
+        ]
+      }
+    ],
+    "library": [
+      {
+        "selector": ".pm-top h1",
+        "reference": [
+          288,
+          24,
+          368,
+          32
+        ],
+        "actual": [
+          288,
+          24,
+          367,
+          32
+        ],
+        "delta": [
+          0,
+          0,
+          -1,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-scope .pm-tabstrip",
+        "reference": [
+          288,
+          99,
+          121,
+          42
+        ],
+        "actual": [
+          288,
+          99,
+          116,
+          42
+        ],
+        "delta": [
+          0,
+          0,
+          -5,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-search input",
+        "reference": [
+          288,
+          154,
+          384,
+          36
+        ],
+        "actual": [
+          288,
+          154,
+          384,
+          36
+        ],
+        "delta": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "selector": "[data-filter=tag]",
+        "reference": [
+          684,
+          154,
+          150,
+          36
+        ],
+        "actual": [
+          684,
+          154,
+          150,
+          36
+        ],
+        "delta": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "selector": "[data-filter=sort]",
+        "reference": [
+          846,
+          154,
+          150,
+          36
+        ],
+        "actual": [
+          846,
+          154,
+          150,
+          36
+        ],
+        "delta": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-categories",
+        "reference": [
+          288,
+          203,
+          2232,
+          46
+        ],
+        "actual": [
+          288,
+          203,
+          2232,
+          46
+        ],
+        "delta": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-tree-card",
+        "reference": [
+          300,
+          278,
+          231,
+          821
+        ],
+        "actual": [
+          300,
+          278,
+          231,
+          821
+        ],
+        "delta": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-usage",
+        "reference": [
+          300,
+          1111,
+          231,
+          88
+        ],
+        "actual": [
+          300,
+          1111,
+          231,
+          88
+        ],
+        "delta": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-grid .pm-card",
+        "reference": [
+          659,
+          298,
+          334,
+          399
+        ],
+        "actual": [
+          659,
+          298,
+          334,
+          399
+        ],
+        "delta": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-pages",
+        "reference": [
+          544,
+          1155,
+          1976,
+          56
+        ],
+        "actual": [
+          544,
+          1155,
+          1976,
+          56
+        ],
+        "delta": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "image": [
+      {
+        "selector": ".pm-studio-head h1",
+        "reference": [
+          308,
+          32,
+          262,
+          32
+        ],
+        "actual": [
+          308,
+          32,
+          252,
+          32
+        ],
+        "delta": [
+          0,
+          0,
+          -10,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-studio-controls",
+        "reference": [
+          288,
+          132,
+          360,
+          1039
+        ],
+        "actual": [
+          288,
+          132,
+          360,
+          1039
+        ],
+        "delta": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-studio [name=prompt]",
+        "reference": [
+          308,
+          180,
+          319,
+          98
+        ],
+        "actual": [
+          308,
+          180,
+          319,
+          98
+        ],
+        "delta": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-studio [name=alpha]",
+        "reference": [
+          308,
+          326,
+          176,
+          36
+        ],
+        "actual": [
+          308,
+          327,
+          176,
+          36
+        ],
+        "delta": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-ratio-group button",
+        "reference": [
+          308,
+          437,
+          59,
+          67
+        ],
+        "actual": [
+          308,
+          439,
+          59,
+          67
+        ],
+        "delta": [
+          0,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-studio .pm-drop",
+        "reference": [
+          308,
+          660,
+          319,
+          120
+        ],
+        "actual": [
+          308,
+          660,
+          319,
+          120
+        ],
+        "delta": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-studio [data-act=generate]",
+        "reference": [
+          308,
+          868,
+          319,
+          36
+        ],
+        "actual": [
+          308,
+          868,
+          319,
+          36
+        ],
+        "delta": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "audio": [
+      {
+        "selector": ".pm-studio-head h1",
+        "reference": [
+          288,
+          32,
+          305,
+          32
+        ],
+        "actual": [
+          288,
+          32,
+          302,
+          32
+        ],
+        "delta": [
+          0,
+          0,
+          -3,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-sound-card",
+        "reference": [
+          312,
+          148,
+          320,
+          383
+        ],
+        "actual": [
+          312,
+          148,
+          320,
+          384
+        ],
+        "delta": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "selector": ".pm-sound-card:nth-child(2)",
+        "reference": [
+          312,
+          547,
+          320,
+          325
+        ],
+        "actual": [
+          312,
+          548,
+          320,
+          326
+        ],
+        "delta": [
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "selector": ".pm-studio-empty",
+        "reference": [
+          648,
+          148,
+          1838,
+          250
+        ],
+        "actual": [
+          648,
+          148,
+          1838,
+          250
+        ],
+        "delta": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "selector": ".pm-studio [name=prompt]",
+        "reference": [
+          329,
+          225,
+          286,
+          78
+        ],
+        "actual": [
+          329,
+          225,
+          286,
+          78
+        ],
+        "delta": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "errors": [],
+  "httpErrors": []
+}

@@ -1,0 +1,44 @@
+{
+  name: { _self: { title: { en: "Theme name", zh: "主题名称" } } },
+  id: { _self: { title: { en: "Theme id", zh: "主题标识" } } },
+  assets: {
+    _self: { title: { en: "Assets", zh: "资源" } },
+    logo: { _self: { title: { en: "Logo", zh: "Logo" } } },
+    buttonImage: { _self: { title: { en: "Button image", zh: "按钮图片" } } },
+    backgroundImage: { _self: { title: { en: "Background image", zh: "背景图片" } } },
+  },
+  visual: {
+    _self: { title: { en: "Visual", zh: "视觉" } },
+    backgroundColor: { _self: { title: { en: "Background color", zh: "背景颜色" } } },
+    primaryColor: { _self: { title: { en: "Primary color", zh: "主色" } } },
+    secondaryColor: { _self: { title: { en: "Secondary color", zh: "辅色" } } },
+    textColor: { _self: { title: { en: "Text color", zh: "文字颜色" } } },
+  },
+  fontSize: {
+    _self: { title: { en: "Font size", zh: "字号" } },
+    title: { _self: { title: { en: "Title", zh: "标题" } } },
+    body: { _self: { title: { en: "Body", zh: "正文" } } },
+    button: { _self: { title: { en: "Button", zh: "按钮" } } },
+  },
+  gameplay: {
+    _self: { title: { en: "Gameplay", zh: "玩法" } },
+    difficulty: { _self: { title: { en: "Difficulty", zh: "难度" } } },
+    enableHints: { _self: { title: { en: "Enable hints", zh: "启用提示" } } },
+  },
+  loading: {
+    _self: { title: { en: "Loading", zh: "加载页" } },
+    logoImage: { _self: { title: { en: "Logo image", zh: "Logo 图片" } } },
+    appTitle: { _self: { title: { en: "App title", zh: "应用标题" } } },
+    appStars: { _self: { title: { en: "App stars", zh: "评分星星" } } },
+    appDesc: { _self: { title: { en: "App description", zh: "应用描述" } } },
+    loadingText: { _self: { title: { en: "Loading text", zh: "加载文字" } } },
+    sceneDuration: { _self: { title: { en: "Minimum duration (ms)", zh: "最少显示毫秒" } } },
+  },
+  settlement: {
+    _self: { title: { en: "Settlement", zh: "结算页" } },
+    buttonText: { _self: { title: { en: "CTA text", zh: "立即游玩文案" } } },
+    showPage: { _self: { title: { en: "Show end page", zh: "显示结束页" } } },
+    autoInstall: { _self: { title: { en: "Auto jump to store", zh: "自动跳商店" } } },
+    autoInstallDelay: { _self: { title: { en: "Auto install delay (ms)", zh: "自动跳转延迟" } } },
+  },
+}

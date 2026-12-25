@@ -1,0 +1,18 @@
+TAP version 13
+# Subtest: 限制工作目录、链接、别名、系统配置，且不读取其他工程
+ok 1 - 限制工作目录、链接、别名、系统配置，且不读取其他工程
+  ---
+  duration_ms: 36.2541
+  type: 'test'
+  ...
+# 已在临时工程间创建实际硬链接，nlink=2
+# 已在临时工程间创建实际目录链接
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 315.1784

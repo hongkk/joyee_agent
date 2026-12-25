@@ -1,0 +1,78 @@
+{
+  "width": 390,
+  "height": 844,
+  "checks": [
+    "Remix 触屏操作菜单与指南跳转",
+    "文档切换、目录搜索与执行入口",
+    "画廊多选、创建合集与预览",
+    "灵感触屏上一条、下一条与重玩",
+    "Playables 网格折叠、选择与详情",
+    "反馈触屏新增与补充说明"
+  ],
+  "dialogs": [
+    {
+      "title": "果冻消除 · 独立测试",
+      "w": 366,
+      "h": 276,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "title": "Remix 详情",
+      "w": 366,
+      "h": 812,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "title": "创建分享",
+      "w": 366,
+      "h": 263,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "title": "分享链接已创建",
+      "w": 366,
+      "h": 158,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "title": "果冻消除 · 独立测试",
+      "w": 366,
+      "h": 629,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "title": "创意详情",
+      "w": 366,
+      "h": 812,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "title": "自定义区间",
+      "w": 366,
+      "h": 452,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "title": "构建详情",
+      "w": 366,
+      "h": 718,
+      "overflow": 0,
+      "inside": true
+    },
+    {
+      "title": "提交反馈",
+      "w": 366,
+      "h": 768,
+      "overflow": 0,
+      "inside": true
+    }
+  ],
+  "errors": []
+}

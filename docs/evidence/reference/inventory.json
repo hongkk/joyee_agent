@@ -1,0 +1,1013 @@
+{
+  "version": 1,
+  "operationSource": "work/web-operations.json",
+  "skillsSource": "work/web-skills.cjs",
+  "channelsSource": "work/web-facts.json",
+  "basis": "偏移为 JavaScript 文本从零计的 UTF-16 序号。只列每个脚本第一次出现的操作名。两项标志由旧站静态清单转录。",
+  "hashes": {
+    "web-operations.json": "6af49740981a83cbd4093e37ea574e1ab06c3d379e1679eaed8c3f9e67392ce7",
+    "web-skills.cjs": "e658fa8a1f89b2299dd1b53ff0d757ce95948138139003795a804f7bce76b514",
+    "webjs/873ed46f8496399d.js": "0ba432b29ea6aebb7239907fd250d69531cb056e59f53a788c40a943e2a7f89b",
+    "web-facts.json": "a73302f280f576e1a325a5b690ff7f9af806e6ef01bd6184821a88ec3138a780",
+    "agent-zh.html": "d0390969821f91e68be1f6f478715e2a6105ca68afdc4b743ec0418796796bdb",
+    "agent-public.html": "f817576c12d2034ae6e504129ff13052d50f8a7e3811773ccbea27e7e15dcbf7",
+    "web-analysis.cjs": "7127e6211a9136cacda456224ca9eb334def9c4cb19a6707cc2e2a33d4d4b53d",
+    "web-labels.json": "8d083d94d2011d9b8dcac36f001f5989c72cefdadf9898c7160743ab9a002d9f",
+    "webjs/148ab00141593ea4.js": "ee5623a2ae95c3fc6e1d2153ca2180c98f5b585f3cc9d5f5db747c913119958b",
+    "webjs/7d8d00236c1c32e7.js": "899c673efdcc7cac8a5951ca42b884e19de0467159ad64e4ac16e0aaf44957ff",
+    "webjs/99116627f5deab2c.js": "e42ca162fa3f623b324b56dd516f9d17e8ee6d229fa2167be83a1d4df1b963d0"
+  },
+  "cocosSource": {
+    "file": "webjs/873ed46f8496399d.js",
+    "offset": 706925,
+    "module": 462396
+  },
+  "operations": [
+    {
+      "line": 3,
+      "kind": "runtime.ensure",
+      "mutatesWorkspace": false,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "148ab00141593ea4.js",
+          "offset": 64060
+        },
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 2995
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590532
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 592486
+        }
+      ]
+    },
+    {
+      "line": 8,
+      "kind": "runtime.destroy",
+      "mutatesWorkspace": false,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590549
+        }
+      ]
+    },
+    {
+      "line": 13,
+      "kind": "session.create",
+      "mutatesWorkspace": false,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "148ab00141593ea4.js",
+          "offset": 64077
+        },
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3012
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590567
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 1358048
+        }
+      ]
+    },
+    {
+      "line": 18,
+      "kind": "session.turn",
+      "mutatesWorkspace": true,
+      "executionSlot": true,
+      "modules": [
+        {
+          "file": "148ab00141593ea4.js",
+          "offset": 64094
+        },
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3029
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590584
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 427766
+        }
+      ]
+    },
+    {
+      "line": 23,
+      "kind": "session.review",
+      "mutatesWorkspace": false,
+      "executionSlot": true,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3044
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590599
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 620674
+        }
+      ]
+    },
+    {
+      "line": 28,
+      "kind": "session.compact",
+      "mutatesWorkspace": false,
+      "executionSlot": true,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3061
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590616
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 620691
+        }
+      ]
+    },
+    {
+      "line": 33,
+      "kind": "session.steer",
+      "mutatesWorkspace": false,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3079
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590634
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 1613800
+        }
+      ]
+    },
+    {
+      "line": 38,
+      "kind": "session.interrupt",
+      "mutatesWorkspace": false,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "148ab00141593ea4.js",
+          "offset": 64109
+        },
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 2908
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590650
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 1642756
+        }
+      ]
+    },
+    {
+      "line": 43,
+      "kind": "session.approval.respond",
+      "mutatesWorkspace": false,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "148ab00141593ea4.js",
+          "offset": 64129
+        },
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3115
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590670
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 1622111
+        }
+      ]
+    },
+    {
+      "line": 48,
+      "kind": "file.write",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "148ab00141593ea4.js",
+          "offset": 64156
+        },
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3142
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590697
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 649760
+        }
+      ]
+    },
+    {
+      "line": 53,
+      "kind": "file.binary.write",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3155
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590710
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 899217
+        }
+      ]
+    },
+    {
+      "line": 58,
+      "kind": "directory.create",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3175
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590730
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 1317019
+        }
+      ]
+    },
+    {
+      "line": 63,
+      "kind": "directory.rename",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3194
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 490765
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 1320244
+        }
+      ]
+    },
+    {
+      "line": 68,
+      "kind": "directory.delete",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3213
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 490844
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 1320263
+        }
+      ]
+    },
+    {
+      "line": 73,
+      "kind": "asset.library.import",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3232
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590787
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 895505
+        }
+      ]
+    },
+    {
+      "line": 78,
+      "kind": "asset.bundle.save",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3255
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590810
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 870655
+        }
+      ]
+    },
+    {
+      "line": 83,
+      "kind": "git.commit",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "148ab00141593ea4.js",
+          "offset": 64169
+        },
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3275
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590830
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 427390
+        }
+      ]
+    },
+    {
+      "line": 88,
+      "kind": "git.push",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "148ab00141593ea4.js",
+          "offset": 64182
+        },
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3288
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590843
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 427403
+        }
+      ]
+    },
+    {
+      "line": 93,
+      "kind": "git.pull",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3299
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590854
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 1330398
+        }
+      ]
+    },
+    {
+      "line": 98,
+      "kind": "git.merge.abort",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3310
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590865
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 1335059
+        }
+      ]
+    },
+    {
+      "line": 103,
+      "kind": "git.stage",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "148ab00141593ea4.js",
+          "offset": 64193
+        },
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3328
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590883
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 651156
+        }
+      ]
+    },
+    {
+      "line": 108,
+      "kind": "git.unstage",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "148ab00141593ea4.js",
+          "offset": 64205
+        },
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3340
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590895
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 1324779
+        }
+      ]
+    },
+    {
+      "line": 113,
+      "kind": "git.discard",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "148ab00141593ea4.js",
+          "offset": 64219
+        },
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3354
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590909
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 649906
+        }
+      ]
+    },
+    {
+      "line": 118,
+      "kind": "workspace.save",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "148ab00141593ea4.js",
+          "offset": 64287
+        },
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3585
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590923
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 427338
+        }
+      ]
+    },
+    {
+      "line": 123,
+      "kind": "workspace.references.import",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3602
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590940
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 1637794
+        }
+      ]
+    },
+    {
+      "line": 128,
+      "kind": "terminal.create",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "148ab00141593ea4.js",
+          "offset": 64233
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590970
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 1459046
+        }
+      ]
+    },
+    {
+      "line": 133,
+      "kind": "parameter.patch",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "148ab00141593ea4.js",
+          "offset": 64251
+        },
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3368
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 590988
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 1675183
+        }
+      ]
+    },
+    {
+      "line": 138,
+      "kind": "parameter.verify",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3386
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 591006
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 427445
+        }
+      ]
+    },
+    {
+      "line": 143,
+      "kind": "level-editor.request",
+      "mutatesWorkspace": false,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3405
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 591025
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 1694410
+        }
+      ]
+    },
+    {
+      "line": 148,
+      "kind": "level-editor.verify",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3428
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 591048
+        }
+      ]
+    },
+    {
+      "line": 153,
+      "kind": "level-editor.transaction",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3450
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 591070
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 1342753
+        }
+      ]
+    },
+    {
+      "line": 158,
+      "kind": "skills.update",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3477
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 591097
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 1038654
+        }
+      ]
+    },
+    {
+      "line": 163,
+      "kind": "preview.publish",
+      "mutatesWorkspace": true,
+      "executionSlot": true,
+      "modules": [
+        {
+          "file": "148ab00141593ea4.js",
+          "offset": 64269
+        },
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3493
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 591113
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 427355
+        }
+      ]
+    },
+    {
+      "line": 168,
+      "kind": "delivery.build",
+      "mutatesWorkspace": true,
+      "executionSlot": true,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3550
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 591131
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 427373
+        }
+      ]
+    },
+    {
+      "line": 173,
+      "kind": "delivery.cancel",
+      "mutatesWorkspace": false,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3567
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 591148
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 1366933
+        }
+      ]
+    },
+    {
+      "line": 178,
+      "kind": "model.preview",
+      "mutatesWorkspace": true,
+      "executionSlot": true,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3511
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 591166
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 1250778
+        }
+      ]
+    },
+    {
+      "line": 183,
+      "kind": "model.preview.cancel",
+      "mutatesWorkspace": false,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "7d8d00236c1c32e7.js",
+          "offset": 3527
+        },
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 591182
+        },
+        {
+          "file": "99116627f5deab2c.js",
+          "offset": 1253053
+        }
+      ]
+    },
+    {
+      "line": 188,
+      "kind": "model.prepare",
+      "mutatesWorkspace": true,
+      "executionSlot": true,
+      "modules": [
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 591205
+        }
+      ]
+    },
+    {
+      "line": 193,
+      "kind": "artifact.validation",
+      "mutatesWorkspace": false,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 591221
+        }
+      ]
+    },
+    {
+      "line": 198,
+      "kind": "checkpoint.create",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 591243
+        }
+      ]
+    },
+    {
+      "line": 203,
+      "kind": "checkpoint.restore",
+      "mutatesWorkspace": true,
+      "executionSlot": false,
+      "modules": [
+        {
+          "file": "873ed46f8496399d.js",
+          "offset": 591263
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "playcraft-audio-generation",
+      "hash": "1169bf3b496c",
+      "line": 3
+    },
+    {
+      "id": "playcraft-build-optimizer",
+      "hash": "341d8a468b2f",
+      "line": 4
+    },
+    {
+      "id": "playcraft-image-generation",
+      "hash": "43909900a06d",
+      "line": 5
+    },
+    {
+      "id": "playcraft-image-processing",
+      "hash": "188c1b03fc71",
+      "line": 6
+    },
+    {
+      "id": "playcraft-remix-references",
+      "hash": "b4ac6775049f",
+      "line": 7
+    },
+    {
+      "id": "playcraft-skill-recommender",
+      "hash": "6d7738e1da11",
+      "line": 8
+    },
+    {
+      "id": "playcraft-workspace-assets",
+      "hash": "ec5c3dce1fa4",
+      "line": 9
+    },
+    {
+      "id": "playable-ad-pipeline",
+      "hash": "0f8558dd2a92",
+      "line": 10
+    },
+    {
+      "id": "playable-mini-game-conversion",
+      "hash": "01f512b5cbe4",
+      "line": 11
+    },
+    {
+      "id": "playable-multi-language",
+      "hash": "e4c0881b81ac",
+      "line": 12
+    },
+    {
+      "id": "playable-render-density",
+      "hash": "39efc3c397fc",
+      "line": 13
+    },
+    {
+      "id": "playable-template-guard",
+      "hash": "5eefa067a5a6",
+      "line": 14
+    },
+    {
+      "id": "playable-ui-adaptation",
+      "hash": "91b18c53c1db",
+      "line": 15
+    },
+    {
+      "id": "playcraft-playtest-recording",
+      "hash": "c47d0ed3efdf",
+      "line": 16
+    },
+    {
+      "id": "playcraft-replica-validation",
+      "hash": "bf12ee847f13",
+      "line": 17
+    },
+    {
+      "id": "playcraft-video-understanding",
+      "hash": "59623a549fe1",
+      "line": 18
+    }
+  ],
+  "channels": [
+    {
+      "id": "applovin",
+      "frontDefault": "html",
+      "format": "html"
+    },
+    {
+      "id": "google",
+      "frontDefault": "html",
+      "format": "zip"
+    },
+    {
+      "id": "tiktok",
+      "frontDefault": "html",
+      "format": "zip"
+    },
+    {
+      "id": "facebook",
+      "frontDefault": "html",
+      "format": "zip"
+    },
+    {
+      "id": "ironsource",
+      "frontDefault": "html",
+      "format": "html"
+    },
+    {
+      "id": "unity",
+      "frontDefault": "html",
+      "format": "html"
+    },
+    {
+      "id": "liftoff",
+      "frontDefault": "html",
+      "format": "zip"
+    },
+    {
+      "id": "moloco",
+      "frontDefault": "html",
+      "format": "html"
+    },
+    {
+      "id": "bigo",
+      "frontDefault": "zip",
+      "format": "zip"
+    },
+    {
+      "id": "snapchat",
+      "frontDefault": "zip",
+      "format": "zip"
+    },
+    {
+      "id": "inmobi",
+      "frontDefault": "html",
+      "format": "zip"
+    },
+    {
+      "id": "adikteev",
+      "frontDefault": "html",
+      "format": "zip"
+    },
+    {
+      "id": "remerge",
+      "frontDefault": "zip",
+      "format": "zip"
+    },
+    {
+      "id": "mintegral",
+      "frontDefault": "html",
+      "format": "zip"
+    }
+  ]
+}

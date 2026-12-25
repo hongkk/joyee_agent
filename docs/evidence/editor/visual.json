@@ -1,0 +1,92 @@
+{
+  "files": {
+    "dims": [
+      [
+        980,
+        1274
+      ],
+      [
+        960,
+        1203
+      ]
+    ],
+    "crop": {
+      "x": 8,
+      "y": 52,
+      "w": 960,
+      "h": 1203
+    },
+    "full": {
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 1203,
+      "meanAbsoluteRgbDelta": 1.486,
+      "pixelsAnyChannelOver16": 10132,
+      "pixels": 1154880
+    },
+    "controls": {
+      "x": 0,
+      "y": 0,
+      "w": 260,
+      "h": 330,
+      "meanAbsoluteRgbDelta": 3.491,
+      "pixelsAnyChannelOver16": 3532,
+      "pixels": 85800
+    },
+    "center": {
+      "x": 440,
+      "y": 532,
+      "w": 340,
+      "h": 148,
+      "meanAbsoluteRgbDelta": 6.899,
+      "pixelsAnyChannelOver16": 4073,
+      "pixels": 50320
+    }
+  },
+  "git": {
+    "dims": [
+      [
+        980,
+        1274
+      ],
+      [
+        960,
+        1203
+      ]
+    ],
+    "crop": {
+      "x": 8,
+      "y": 52,
+      "w": 960,
+      "h": 1203
+    },
+    "full": {
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 1203,
+      "meanAbsoluteRgbDelta": 1.435,
+      "pixelsAnyChannelOver16": 9083,
+      "pixels": 1154880
+    },
+    "controls": {
+      "x": 0,
+      "y": 0,
+      "w": 960,
+      "h": 194,
+      "meanAbsoluteRgbDelta": 4.413,
+      "pixelsAnyChannelOver16": 7847,
+      "pixels": 186240
+    },
+    "center": {
+      "x": 440,
+      "y": 532,
+      "w": 340,
+      "h": 148,
+      "meanAbsoluteRgbDelta": 1.414,
+      "pixelsAnyChannelOver16": 713,
+      "pixels": 50320
+    }
+  }
+}

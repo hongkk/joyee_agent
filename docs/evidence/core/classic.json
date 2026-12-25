@@ -1,0 +1,112 @@
+{
+  "environment": {
+    "installed": true,
+    "node": "24.20.0",
+    "template": "3.8.6",
+    "cli": "0.2.0-beta.2",
+    "engine": "4.0.0-beta.2",
+    "devkit": "1.0.36",
+    "adsdk": "1.0.31",
+    "ads-tracking": "1.2.2"
+  },
+  "steps": [
+    "cold start, full Cocos compile, original source unchanged",
+    "two real SDK event sequences, end cards, CTA interception and retry",
+    "landscape rendering and actual input",
+    "file search, read-only source view, clean source zip download",
+    "cache reuse, six channels, download checksums, history, logs",
+    "all six actual files booted and responded to a click offline",
+    "single channel, real URL injection, switched off compression, enabled obfuscation",
+    "new starter project created in UI, queue cancellation, cold compilation and launch",
+    "missing required event blocks compilation, last good preview still available",
+    "running build cancellation does not change source",
+    "responsive desktop, short-screen and mobile layouts without page errors"
+  ],
+  "events": {
+    "applovin": [
+      "LOADING",
+      "LOADED",
+      "DISPLAYED",
+      "CHALLENGE_STARTED",
+      "CHALLENGE_PASS_25",
+      "CHALLENGE_PASS_50",
+      "CHALLENGE_PASS_75",
+      "CHALLENGE_SOLVED",
+      "ENDCARD_SHOWN",
+      "CTA_CLICKED",
+      "CHALLENGE_RETRY"
+    ],
+    "mintegral": [
+      "action1",
+      "action2",
+      "action3",
+      "action5",
+      "action4"
+    ]
+  },
+  "packages": [
+    {
+      "channel": "applovin",
+      "bytes": 816693,
+      "sha256": "f5ce030241ab2fad929d3e064118cc11eedf20cc57954a1610f42a247fcfa226",
+      "init": true,
+      "board": true,
+      "interaction": true,
+      "events": [
+        "LOADING",
+        "LOADED",
+        "DISPLAYED",
+        "CHALLENGE_STARTED"
+      ]
+    },
+    {
+      "channel": "google",
+      "bytes": 602625,
+      "sha256": "0900ee8691f6cd240b3e239d7e5dbc36bfdf17092baca9f543e9e3437c7cda00",
+      "init": true,
+      "board": true,
+      "interaction": true,
+      "events": []
+    },
+    {
+      "channel": "unity",
+      "bytes": 816768,
+      "sha256": "ea0fc57e0a2448c9f2ec99e7f3255de883dc553a06acd1077ab2a89efcf2a6c6",
+      "init": true,
+      "board": true,
+      "interaction": true,
+      "events": []
+    },
+    {
+      "channel": "mintegral",
+      "bytes": 602516,
+      "sha256": "10c9ce3702622310288ac9a8637cd73707cb12038567d1c87ace2d436ebab23e",
+      "init": true,
+      "board": true,
+      "interaction": true,
+      "events": [
+        "action1",
+        "action2"
+      ]
+    },
+    {
+      "channel": "liftoff",
+      "bytes": 602550,
+      "sha256": "49f2ac11ef05d1e9b9f709626a2459b04943c4f5afdf3c407642944a49f22d95",
+      "init": true,
+      "board": true,
+      "interaction": true,
+      "events": []
+    },
+    {
+      "channel": "moloco",
+      "bytes": 816689,
+      "sha256": "b557253923d98da5c41ba54cd3aec203d8faba5e10073eb4bfee732e727bf75e",
+      "init": true,
+      "board": true,
+      "interaction": true,
+      "events": []
+    }
+  ],
+  "success": true
+}

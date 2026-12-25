@@ -1,0 +1,99 @@
+{
+  "tested": {
+    "api": 15,
+    "browser": 20,
+    "shell": 6,
+    "cocos": 6
+  },
+  "passed": 47,
+  "designExtension": {
+    "tested": {
+      "renderer": 5,
+      "rollback": 6,
+      "design": 7
+    },
+    "passed": 18,
+    "input": "hand-authored, offline fixture"
+  },
+  "animation": {
+    "verifiedFiles": 14,
+    "quality": {
+      "status": "ok",
+      "issues": [],
+      "metrics": {
+        "frameCount": 12,
+        "frameSizeConsistent": true,
+        "transparentPixelRatio": 0.816336,
+        "averageContentJitterPx": 5.345,
+        "loopDelta": 0.0937,
+        "coordinatesComplete": true
+      }
+    }
+  },
+  "visual": {
+    "tolerancePx": 4,
+    "total": 28,
+    "positions": 28,
+    "rectangles": 26,
+    "positionMaxDelta": 3,
+    "exceptions": [
+      ".pm-scope .pm-tabstrip",
+      ".pm-studio-head h1"
+    ]
+  },
+  "files": [
+    "api-report.json",
+    "browser-report.json",
+    "shell-report.json",
+    "cocos-report.json",
+    "renderer-report.json",
+    "rollback-report.json",
+    "design-report.json",
+    "comparison-aigc.png",
+    "comparison-library.png",
+    "comparison-image.png",
+    "comparison-audio.png",
+    "shell-library.png",
+    "shell-image.png",
+    "shell-audio.png",
+    "shell-generated.png",
+    "shell-compose.png",
+    "shell-narrow.png",
+    "shell-narrow-upload.png",
+    "shell-narrow-image.png",
+    "shell-narrow-result.png",
+    "shell-narrow-audio.png",
+    "shell-aigc-crop.png",
+    "aigc.png",
+    "aigc-project.png",
+    "upload.png",
+    "picker.png",
+    "preview.png",
+    "folder-import.png",
+    "image.png",
+    "layers.png",
+    "audio.png",
+    "spectrum.png",
+    "soundboard.png",
+    "sprite.png",
+    "animation.png",
+    "bundle.png",
+    "video.png",
+    "model.png",
+    "cocos-mintegral.png",
+    "cocos-applovin.png",
+    "cocos-image.png",
+    "design-consent.png",
+    "design-image.png",
+    "design-audio.png",
+    "design-saved.png",
+    "design-narrow.png",
+    "design-fixture.png",
+    "cocos-audio.wav",
+    "animation.aiimage.zip",
+    "design-fixture.wav",
+    "replay-report.json",
+    "cocos-image.png.meta",
+    "cocos-audio.wav.meta"
+  ]
+}

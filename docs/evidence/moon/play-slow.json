@@ -1,0 +1,215 @@
+{
+  "id": "944bfa334517",
+  "jobId": "885a5009b03d",
+  "errors": [],
+  "events": [
+    {
+      "event": "bridgeReady",
+      "via": "studioHost",
+      "at": 1798051696600
+    },
+    {
+      "event": "loaded",
+      "via": "studioHost",
+      "at": 1798051697045
+    },
+    {
+      "event": "LOADING",
+      "via": "trackingEvent",
+      "at": 1798051697214
+    },
+    {
+      "event": "LOADED",
+      "via": "trackingEvent",
+      "at": 1798051698006
+    },
+    {
+      "event": "DISPLAYED",
+      "via": "trackingEvent",
+      "at": 1798051698007
+    },
+    {
+      "event": "CHALLENGE_STARTED",
+      "via": "trackingEvent",
+      "at": 1798051699983
+    },
+    {
+      "event": "CHALLENGE_FAILED",
+      "via": "trackingEvent",
+      "at": 1798051701333
+    },
+    {
+      "event": "close",
+      "via": "studioHost",
+      "at": 1798051701334
+    },
+    {
+      "event": "ENDCARD_SHOWN",
+      "via": "trackingEvent",
+      "at": 1798051701336
+    },
+    {
+      "event": "CTA_CLICKED",
+      "via": "trackingEvent",
+      "at": 1798051703184
+    },
+    {
+      "event": "install",
+      "via": "studioHost",
+      "at": 1798051703185
+    },
+    {
+      "event": "CHALLENGE_RETRY",
+      "via": "trackingEvent",
+      "at": 1798051704600
+    },
+    {
+      "event": "CHALLENGE_PASS_25",
+      "via": "trackingEvent",
+      "at": 1798051707946
+    },
+    {
+      "event": "CHALLENGE_PASS_50",
+      "via": "trackingEvent",
+      "at": 1798051709621
+    },
+    {
+      "event": "CHALLENGE_PASS_75",
+      "via": "trackingEvent",
+      "at": 1798051713386
+    },
+    {
+      "event": "CHALLENGE_SOLVED",
+      "via": "trackingEvent",
+      "at": 1798051714955
+    },
+    {
+      "event": "close",
+      "via": "studioHost",
+      "at": 1798051714955
+    },
+    {
+      "event": "CTA_CLICKED",
+      "via": "trackingEvent",
+      "at": 1798051717769
+    },
+    {
+      "event": "install",
+      "via": "studioHost",
+      "at": 1798051717769
+    }
+  ],
+  "pages": [
+    "01-home",
+    "02-begin",
+    "03-lose",
+    "04-retry",
+    "tower-1",
+    "tower-2",
+    "tower-3",
+    "05-progress",
+    "tower-4",
+    "tower-5",
+    "tower-6",
+    "06-win",
+    "07-again"
+  ],
+  "clicks": [
+    {
+      "name": "start",
+      "x": 0.5,
+      "y": 0.76,
+      "events": [
+        "CHALLENGE_STARTED"
+      ]
+    },
+    {
+      "name": "right-first",
+      "x": 0.75,
+      "y": 0.58,
+      "events": [
+        "CHALLENGE_FAILED",
+        "close",
+        "ENDCARD_SHOWN"
+      ]
+    },
+    {
+      "name": "install",
+      "x": 0.5,
+      "y": 0.82,
+      "events": [
+        "CTA_CLICKED",
+        "install"
+      ]
+    },
+    {
+      "name": "retry",
+      "x": 0.5,
+      "y": 0.7,
+      "events": [
+        "CHALLENGE_RETRY"
+      ]
+    },
+    {
+      "name": "lighthouse-0",
+      "x": 0.25,
+      "y": 0.53,
+      "events": []
+    },
+    {
+      "name": "lighthouse-1",
+      "x": 0.75,
+      "y": 0.53,
+      "events": [
+        "CHALLENGE_PASS_25"
+      ]
+    },
+    {
+      "name": "lighthouse-2",
+      "x": 0.25,
+      "y": 0.53,
+      "events": [
+        "CHALLENGE_PASS_50"
+      ]
+    },
+    {
+      "name": "lighthouse-3",
+      "x": 0.75,
+      "y": 0.53,
+      "events": []
+    },
+    {
+      "name": "lighthouse-4",
+      "x": 0.25,
+      "y": 0.53,
+      "events": [
+        "CHALLENGE_PASS_75"
+      ]
+    },
+    {
+      "name": "lighthouse-5",
+      "x": 0.75,
+      "y": 0.53,
+      "events": [
+        "CHALLENGE_SOLVED",
+        "close"
+      ]
+    },
+    {
+      "name": "end-download",
+      "x": 0.5,
+      "y": 0.82,
+      "events": [
+        "CTA_CLICKED",
+        "install"
+      ]
+    },
+    {
+      "name": "another-retry",
+      "x": 0.5,
+      "y": 0.7,
+      "events": []
+    }
+  ],
+  "ok": true
+}

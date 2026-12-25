@@ -1,0 +1,20 @@
+{
+  "steps": [
+    "loaded 16 enabled and 4 optional skills",
+    "filtered by title and restored the empty result",
+    "original front matter, reader, source and lock information",
+    "decoded 17 locale checks, downloaded report and passed the selected revision to chat",
+    "persisted a toggle across reload and imported before enabling an optional skill",
+    "imported SKILL.md, verified lock and history, removed unsafe HTML",
+    "imported a ZIP with a text reference, previewed and downloaded its checked manifest",
+    "reverted an edited local skill without dropping its support files",
+    "recommended a matching skill and composed a chat draft",
+    "checked panel and detail overflow at 360 px",
+    "saved and reapplied selected tools, rejected arbitrary JSON without losing input",
+    "decoded an individual keyframe and separated observation from inference",
+    "decoded local video and attached a sampled contact sheet",
+    "compared identical video pairs at 8 times with zero mean error",
+    "detected nonzero frame differences and rejected nonoverlapping intervals"
+  ],
+  "errors": []
+}

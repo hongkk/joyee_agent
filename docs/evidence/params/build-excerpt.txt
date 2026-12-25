@@ -1,0 +1,9 @@
+扫描 12 个脚本 · 必需埋点 6/6
+同步关卡 0 个 · 临时编译副本
+主题 default · 运行库 1.0.31 · 打点 1.2.2
+Cocos CLI 0.2.0-beta.2 · 引擎 4.0.0-beta.2 · web-mobile
+[log] ✓ No assets-related TypeScript errors found!
+已内嵌 web-mobile 资源 · 2187 KB
+AppLovin · FULL · HTML · 2195 KB · 渠道、协议、SDK 和埋点模块存在
+Mintegral · FULL · ZIP · 555 KB · 渠道、协议、SDK 和埋点模块存在
+编译完成 · 59.8 s

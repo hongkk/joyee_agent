@@ -1,0 +1,410 @@
+{
+  "started": "2026-12-24T04:28:39.596Z",
+  "model": "controlled-patches",
+  "ports": [
+    55682,
+    63561,
+    61340
+  ],
+  "checks": [
+    {
+      "name": "两个工程各有独立初始提交",
+      "other": "b52c5eaa2a11",
+      "head": "3223dc96a6352868dd30bacb36fe86b0b10ced76",
+      "otherHead": "bd045e8cae19a9e703d5ff3c001f5cb6a11d5d23"
+    },
+    {
+      "name": "无落盘和提交 · read",
+      "turn": "a4234224f3a2",
+      "status": "completed"
+    },
+    {
+      "name": "无落盘和提交 · unchanged",
+      "turn": "ee6e6a24d112",
+      "status": "completed"
+    },
+    {
+      "name": "无落盘和提交 · decline",
+      "turn": "a976edb75120",
+      "status": "cancelled"
+    },
+    {
+      "name": "无落盘和提交 · invalid",
+      "turn": "4802c5a1cd1c",
+      "status": "failed"
+    },
+    {
+      "name": "批准后改目标和步数，编译并点击 35/15 预览",
+      "id": "414d5db5d4859278b1e1848210ce5098d573e496",
+      "tree": "6e8092f748000ee3c4370c5f05c3ce1ae5f53f10",
+      "hash": "52565c04c8aa242b6818be0092a733639ef080d8e5610ec8735788d742a3826b",
+      "job": "aa308eb9e348"
+    },
+    {
+      "name": "同轮失败再修复，两次构建只提交一次，净变化仅步数",
+      "id": "17b1306174bc70521b48569f36422f3291798268",
+      "tree": "d59343aba155a30eb8863412c896872a170b2739",
+      "hash": "f6efc63fc7b97bcca304cf44626e99862b0026bac90327bb89f22d5f451c9cac",
+      "job": "e49d841a83ce"
+    },
+    {
+      "name": "服务重启保留关联，重复请求不新增回合、提交或构建"
+    },
+    {
+      "name": "构建失败保留可恢复的源码提交，旧预览仍能操作",
+      "id": "90665ce4c3090ae5a1088bea4c46a255e2492ad4",
+      "tree": "169a1729b8825f6dd52386ca9a57718fe0237b19",
+      "hash": "39f9da37920bdd2d585ab242495d43763733767a652a5366c6332c8eb8ec1e85",
+      "job": "e0b9fa33dd3e"
+    },
+    {
+      "name": "撤销失败回合追加提交，复用之前成功构建",
+      "id": "8183ba9d3a3e77e14dbb7ab0033986b0cdab1ea8",
+      "tree": "d59343aba155a30eb8863412c896872a170b2739",
+      "hash": "f6efc63fc7b97bcca304cf44626e99862b0026bac90327bb89f22d5f451c9cac"
+    },
+    {
+      "name": "拒绝缺少版本、旧提交、错误分支和其他工程的回滚"
+    },
+    {
+      "name": "回滚到首轮，保留旧构建归属，点击后剩 14 步",
+      "id": "8737a0560f085159f4ca2ca96015c5e564957ae6",
+      "tree": "6e8092f748000ee3c4370c5f05c3ce1ae5f53f10",
+      "hash": "52565c04c8aa242b6818be0092a733639ef080d8e5610ec8735788d742a3826b",
+      "job": "aa308eb9e348"
+    },
+    {
+      "name": "回滚到无预览的初始提交，自动编译，点击后剩 11 步",
+      "id": "94c9d28c9101ccc3721d9b790e0456485ec76f9d",
+      "tree": "b46b610e3719acec938046647baf93428cb0e99a",
+      "hash": "0dce71815d286446cae6d0657d58b8657609d1e0d67306e6aab92cf53354114c",
+      "job": "2d2c3953b018"
+    },
+    {
+      "name": "再次回滚到第二轮，同内容回滚不新增提交和构建",
+      "id": "d87dc0f2bd1d1bc28a8248b56ae36cd53bf722ef",
+      "tree": "d59343aba155a30eb8863412c896872a170b2739",
+      "hash": "f6efc63fc7b97bcca304cf44626e99862b0026bac90327bb89f22d5f451c9cac",
+      "job": "e49d841a83ce"
+    },
+    {
+      "name": "再次重启，回滚历史、原会话、构建归属和独立工程保持完整"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "aa308eb9e348",
+      "status": "success",
+      "commit": "414d5db5d4859278b1e1848210ce5098d573e496",
+      "turnCommit": "414d5db5d4859278b1e1848210ce5098d573e496",
+      "turn": "755087375954",
+      "session": "985a28968933",
+      "sourceHash": "52565c04c8aa242b6818be0092a733639ef080d8e5610ec8735788d742a3826b"
+    },
+    {
+      "id": "dc1bab5408d5",
+      "status": "failed",
+      "turnCommit": "17b1306174bc70521b48569f36422f3291798268",
+      "turn": "a34676bd3c17",
+      "session": "985a28968933",
+      "sourceHash": "39f9da37920bdd2d585ab242495d43763733767a652a5366c6332c8eb8ec1e85",
+      "error": "❌ 缺少必须的埋点方法: onPlaycraftChallengeSuccess (游戏挑战成功)"
+    },
+    {
+      "id": "e49d841a83ce",
+      "status": "success",
+      "commit": "17b1306174bc70521b48569f36422f3291798268",
+      "turnCommit": "17b1306174bc70521b48569f36422f3291798268",
+      "turn": "a34676bd3c17",
+      "session": "985a28968933",
+      "sourceHash": "f6efc63fc7b97bcca304cf44626e99862b0026bac90327bb89f22d5f451c9cac"
+    },
+    {
+      "id": "e0b9fa33dd3e",
+      "status": "failed",
+      "commit": "90665ce4c3090ae5a1088bea4c46a255e2492ad4",
+      "turnCommit": "90665ce4c3090ae5a1088bea4c46a255e2492ad4",
+      "turn": "acce70b85a70",
+      "session": "985a28968933",
+      "sourceHash": "39f9da37920bdd2d585ab242495d43763733767a652a5366c6332c8eb8ec1e85",
+      "error": "❌ 缺少必须的埋点方法: onPlaycraftChallengeSuccess (游戏挑战成功)"
+    },
+    {
+      "id": "2d2c3953b018",
+      "status": "success",
+      "commit": "94c9d28c9101ccc3721d9b790e0456485ec76f9d",
+      "sourceHash": "0dce71815d286446cae6d0657d58b8657609d1e0d67306e6aab92cf53354114c"
+    }
+  ],
+  "previews": [
+    {
+      "prefix": "first",
+      "job": "aa308eb9e348",
+      "goal": 35,
+      "remaining": 14,
+      "events": [
+        "LOADING",
+        "LOADED",
+        "DISPLAYED",
+        "CHALLENGE_STARTED"
+      ]
+    },
+    {
+      "prefix": "second",
+      "job": "e49d841a83ce",
+      "goal": 35,
+      "remaining": 17,
+      "events": [
+        "LOADING",
+        "LOADED",
+        "DISPLAYED",
+        "CHALLENGE_STARTED"
+      ]
+    },
+    {
+      "prefix": "previous",
+      "job": "e49d841a83ce",
+      "goal": 35,
+      "remaining": 17,
+      "events": [
+        "LOADING",
+        "LOADED",
+        "DISPLAYED",
+        "CHALLENGE_STARTED"
+      ]
+    },
+    {
+      "prefix": "rollback-first",
+      "job": "aa308eb9e348",
+      "goal": 35,
+      "remaining": 14,
+      "events": [
+        "LOADING",
+        "LOADED",
+        "DISPLAYED",
+        "CHALLENGE_STARTED"
+      ]
+    },
+    {
+      "prefix": "rollback-init",
+      "job": "2d2c3953b018",
+      "goal": 28,
+      "remaining": 11,
+      "events": [
+        "LOADING",
+        "LOADED",
+        "DISPLAYED",
+        "CHALLENGE_STARTED"
+      ]
+    },
+    {
+      "prefix": "rollback-second",
+      "job": "e49d841a83ce",
+      "goal": 35,
+      "remaining": 17,
+      "events": [
+        "LOADING",
+        "LOADED",
+        "DISPLAYED",
+        "CHALLENGE_STARTED"
+      ]
+    }
+  ],
+  "environment": {
+    "installed": true,
+    "node": "24.20.0",
+    "template": "3.8.6",
+    "cli": "0.2.0-beta.2",
+    "engine": "4.0.0-beta.2",
+    "devkit": "1.0.36",
+    "adsdk": "1.0.31",
+    "ads-tracking": "1.2.2"
+  },
+  "project": "d2d9f534bc62",
+  "history": [
+    {
+      "id": "d87dc0f2bd1d1bc28a8248b56ae36cd53bf722ef",
+      "sha": "d87dc0f2bd1d1bc28a8248b56ae36cd53bf722ef",
+      "shortId": "d87dc0f",
+      "author": "PlayCraft",
+      "message": "还原到 Git 版本 17b1306174\n\nPlayCraft-Kind: rollback\nPlayCraft-Project: d2d9f534bc62\nPlayCraft-Branch: main\nPlayCraft-Builds: e49d841a83ce\nPlayCraft-Checkpoint: 90c6a005f611\nPlayCraft-Target: 17b1306174bc70521b48569f36422f3291798268",
+      "created": 1798086635000,
+      "parents": [
+        "94c9d28c9101ccc3721d9b790e0456485ec76f9d"
+      ],
+      "refs": "HEAD -> main",
+      "playcraft": {
+        "kind": "rollback",
+        "projectId": "d2d9f534bc62",
+        "branch": "main",
+        "checkpointId": "90c6a005f611",
+        "target": "17b1306174bc70521b48569f36422f3291798268",
+        "jobIds": [
+          "e49d841a83ce"
+        ]
+      }
+    },
+    {
+      "id": "94c9d28c9101ccc3721d9b790e0456485ec76f9d",
+      "sha": "94c9d28c9101ccc3721d9b790e0456485ec76f9d",
+      "shortId": "94c9d28",
+      "author": "PlayCraft",
+      "message": "还原到 Git 版本 3223dc96a6\n\nPlayCraft-Kind: rollback\nPlayCraft-Project: d2d9f534bc62\nPlayCraft-Branch: main\nPlayCraft-Checkpoint: e5dfa1dcec84\nPlayCraft-Target: 3223dc96a6352868dd30bacb36fe86b0b10ced76",
+      "created": 1798086606000,
+      "parents": [
+        "8737a0560f085159f4ca2ca96015c5e564957ae6"
+      ],
+      "refs": "",
+      "playcraft": {
+        "kind": "rollback",
+        "projectId": "d2d9f534bc62",
+        "branch": "main",
+        "checkpointId": "e5dfa1dcec84",
+        "target": "3223dc96a6352868dd30bacb36fe86b0b10ced76",
+        "jobIds": [
+          "2d2c3953b018"
+        ]
+      }
+    },
+    {
+      "id": "8737a0560f085159f4ca2ca96015c5e564957ae6",
+      "sha": "8737a0560f085159f4ca2ca96015c5e564957ae6",
+      "shortId": "8737a05",
+      "author": "PlayCraft",
+      "message": "还原到 Git 版本 414d5db5d4\n\nPlayCraft-Kind: rollback\nPlayCraft-Project: d2d9f534bc62\nPlayCraft-Branch: main\nPlayCraft-Builds: aa308eb9e348\nPlayCraft-Checkpoint: adafdc64c6a1\nPlayCraft-Target: 414d5db5d4859278b1e1848210ce5098d573e496",
+      "created": 1798086601000,
+      "parents": [
+        "8183ba9d3a3e77e14dbb7ab0033986b0cdab1ea8"
+      ],
+      "refs": "",
+      "playcraft": {
+        "kind": "rollback",
+        "projectId": "d2d9f534bc62",
+        "branch": "main",
+        "checkpointId": "adafdc64c6a1",
+        "target": "414d5db5d4859278b1e1848210ce5098d573e496",
+        "jobIds": [
+          "aa308eb9e348"
+        ]
+      }
+    },
+    {
+      "id": "8183ba9d3a3e77e14dbb7ab0033986b0cdab1ea8",
+      "sha": "8183ba9d3a3e77e14dbb7ab0033986b0cdab1ea8",
+      "shortId": "8183ba9",
+      "author": "PlayCraft",
+      "message": "撤销 AI 回合 acce70b85a70\n\nPlayCraft-Kind: undo\nPlayCraft-Project: d2d9f534bc62\nPlayCraft-Branch: main\nPlayCraft-Session: 985a28968933\nPlayCraft-Turn: acce70b85a70\nPlayCraft-Builds: e49d841a83ce\nPlayCraft-Checkpoint: 3931bdaab329\nPlayCraft-Target: 90665ce4c3090ae5a1088bea4c46a255e2492ad4\nPlayCraft-Status: failed",
+      "created": 1798086597000,
+      "parents": [
+        "90665ce4c3090ae5a1088bea4c46a255e2492ad4"
+      ],
+      "refs": "",
+      "playcraft": {
+        "kind": "undo",
+        "projectId": "d2d9f534bc62",
+        "branch": "main",
+        "sessionId": "985a28968933",
+        "turnId": "acce70b85a70",
+        "checkpointId": "3931bdaab329",
+        "target": "90665ce4c3090ae5a1088bea4c46a255e2492ad4",
+        "status": "failed",
+        "jobIds": [
+          "e49d841a83ce"
+        ]
+      }
+    },
+    {
+      "id": "90665ce4c3090ae5a1088bea4c46a255e2492ad4",
+      "sha": "90665ce4c3090ae5a1088bea4c46a255e2492ad4",
+      "shortId": "90665ce",
+      "author": "PlayCraft",
+      "message": "AI 修改 1 个文件 · acce70b85a70\n\nPlayCraft-Kind: turn\nPlayCraft-Project: d2d9f534bc62\nPlayCraft-Branch: main\nPlayCraft-Session: 985a28968933\nPlayCraft-Turn: acce70b85a70\nPlayCraft-Builds: e0b9fa33dd3e\nPlayCraft-Checkpoint: d060fa7824c5\nPlayCraft-Status: failed",
+      "created": 1798086592000,
+      "parents": [
+        "17b1306174bc70521b48569f36422f3291798268"
+      ],
+      "refs": "",
+      "playcraft": {
+        "kind": "turn",
+        "projectId": "d2d9f534bc62",
+        "branch": "main",
+        "sessionId": "985a28968933",
+        "turnId": "acce70b85a70",
+        "checkpointId": "d060fa7824c5",
+        "status": "failed",
+        "jobIds": [
+          "e0b9fa33dd3e"
+        ]
+      }
+    },
+    {
+      "id": "17b1306174bc70521b48569f36422f3291798268",
+      "sha": "17b1306174bc70521b48569f36422f3291798268",
+      "shortId": "17b1306",
+      "author": "PlayCraft",
+      "message": "AI 修改 1 个文件 · a34676bd3c17\n\nPlayCraft-Kind: turn\nPlayCraft-Project: d2d9f534bc62\nPlayCraft-Branch: main\nPlayCraft-Session: 985a28968933\nPlayCraft-Turn: a34676bd3c17\nPlayCraft-Builds: dc1bab5408d5 e49d841a83ce\nPlayCraft-Checkpoint: 7ad0366da85b\nPlayCraft-Status: completed",
+      "created": 1798086585000,
+      "parents": [
+        "414d5db5d4859278b1e1848210ce5098d573e496"
+      ],
+      "refs": "",
+      "playcraft": {
+        "kind": "turn",
+        "projectId": "d2d9f534bc62",
+        "branch": "main",
+        "sessionId": "985a28968933",
+        "turnId": "a34676bd3c17",
+        "checkpointId": "7ad0366da85b",
+        "status": "completed",
+        "jobIds": [
+          "dc1bab5408d5",
+          "e49d841a83ce"
+        ]
+      }
+    },
+    {
+      "id": "414d5db5d4859278b1e1848210ce5098d573e496",
+      "sha": "414d5db5d4859278b1e1848210ce5098d573e496",
+      "shortId": "414d5db",
+      "author": "PlayCraft",
+      "message": "AI 修改 1 个文件 · 755087375954\n\nPlayCraft-Kind: turn\nPlayCraft-Project: d2d9f534bc62\nPlayCraft-Branch: main\nPlayCraft-Session: 985a28968933\nPlayCraft-Turn: 755087375954\nPlayCraft-Builds: aa308eb9e348\nPlayCraft-Checkpoint: e0233cf0daff\nPlayCraft-Status: completed",
+      "created": 1798086555000,
+      "parents": [
+        "3223dc96a6352868dd30bacb36fe86b0b10ced76"
+      ],
+      "refs": "",
+      "playcraft": {
+        "kind": "turn",
+        "projectId": "d2d9f534bc62",
+        "branch": "main",
+        "sessionId": "985a28968933",
+        "turnId": "755087375954",
+        "checkpointId": "e0233cf0daff",
+        "status": "completed",
+        "jobIds": [
+          "aa308eb9e348"
+        ]
+      }
+    },
+    {
+      "id": "3223dc96a6352868dd30bacb36fe86b0b10ced76",
+      "sha": "3223dc96a6352868dd30bacb36fe86b0b10ced76",
+      "shortId": "3223dc9",
+      "author": "PlayCraft",
+      "message": "初始化 PlayCraft 工程\n\nPlayCraft-Kind: init\nPlayCraft-Project: d2d9f534bc62\nPlayCraft-Branch: main",
+      "created": 1798086520000,
+      "parents": [],
+      "refs": "",
+      "playcraft": {
+        "kind": "init",
+        "projectId": "d2d9f534bc62",
+        "branch": "main",
+        "jobIds": []
+      }
+    }
+  ],
+  "session": "985a28968933",
+  "browser": "159.0.8154.59",
+  "passed": true,
+  "finished": "2026-12-24T04:30:40.283Z"
+}

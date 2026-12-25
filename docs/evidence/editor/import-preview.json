@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "goal": 35,
+  "turns": 15,
+  "files": 13,
+  "skipped": 63,
+  "sourceHash": "c838a6006fb197510cff64ac54aad1914c4f54411c89e825de089b093c9cdf4c",
+  "previewId": "0addcd0fc3b4",
+  "trackingScan": true,
+  "boardBefore": "002113022144314442330012230411211340",
+  "boardAfter": "001133022113312112330012230011211340",
+  "events": [
+    "loaded"
+  ],
+  "durationMs": 65280
+}

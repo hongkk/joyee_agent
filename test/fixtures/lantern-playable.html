@@ -1,0 +1,78 @@
+
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>暮色信标</title>
+<style>
+html,body,canvas{margin:0;width:100%;height:100%;display:block;background:#101c39;overflow:hidden;touch-action:none}
+</style>
+</head>
+<body>
+<canvas id="beacon" aria-label="暮色信标"></canvas>
+<script>
+'use strict';
+const canvas=document.getElementById('beacon'),g=canvas.getContext('2d');
+const sky='#101c39',violet='#514595',white='#f8f6ef',mint='#57e7be',gold='#ffbe5b',coral='#ff745b';
+let phase='start';
+function circle(x,y,r,fill){
+  g.fillStyle=fill;g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.fill();
+}
+function box(x,y,w,h,r,fill){
+  g.fillStyle=fill;g.beginPath();g.roundRect(x-w/2,y-h/2,w,h,r);g.fill();
+}
+function label(str,y,px,fill=white){
+  g.textAlign='center';g.textBaseline='middle';g.font='bold '+px+'px sans-serif';
+  g.fillStyle=fill;g.fillText(str,canvas.width/2,y);
+}
+function draw(){
+  const w=canvas.width,h=canvas.height;
+  g.fillStyle=sky;g.fillRect(0,0,w,h);
+  for(let i=0;i<22;i++)circle(w*((17*i+5)%99)/100,h*((31*i+15)%72)/100,w*(.002+.001*(i%4)),i%2?gold:white);
+  const end=phase==='won'||phase==='lost';
+  const bright=phase==='lost'?coral:phase==='won'?mint:gold;
+  label('NIGHT   /   07',.093*h,.038*w,mint);
+  label(end?(phase==='won'?'点亮成功':'信号偏离'):'暮色信标',.18*h,.104*w);
+  circle(w/2,h/2,.38*w,'#1a2e59');
+  circle(w/2,h/2,.30*w,violet);
+  circle(w/2,h/2,.22*w,'#263967');
+  if(phase==='aim'){
+    for(let i=-1;i<=1;i++){
+      circle((.5+i*.302)*w,h/2,.127*w,'#101c39');
+      circle((.5+i*.302)*w,h/2,.098*w,i===0?gold:coral);
+      circle((.48+i*.302)*w,.5*h-w*.023,.027*w,white);
+    }
+  }else{
+    circle(w/2,h/2,.147*w,bright);
+    box(w/2,h/2,.056*w,.2*w,.027*w,sky);
+    box(w/2,h/2,.2*w,.056*w,.027*w,sky);
+  }
+  label(phase==='aim'?'点击金色信标':end?'再次出发，保持信号':'找到星夜里的光',.672*h,.048*w);
+  if(phase!=='aim'){
+    box(w/2,.76*h,.69*w,.154*w,.077*w,mint);
+    label(end?'再试一次':'开始寻找',.76*h,.057*w,sky);
+  }
+  if(end){
+    box(w/2,.875*h,.69*w,.14*w,.07*w,white);
+    label('立即下载',.875*h,.048*w,sky);
+  }
+}
+canvas.onpointerup=e=>{
+  const x=e.clientX/innerWidth,y=e.clientY/innerHeight;
+  if(phase==='aim'){
+    if(Math.abs(y-.5)*innerHeight>.125*innerWidth)return;
+    if(Math.abs(x-.5)<.127)phase='won';
+    else if(Math.abs(Math.abs(x-.5)-.302)<.127)phase='lost';
+    else return;
+  }else if(Math.abs(y-.76)*innerHeight<.077*innerWidth&&Math.abs(x-.5)<.345){
+    phase='aim';
+  }else if(phase!=='start'&&Math.abs(y-.875)*innerHeight<.07*innerWidth&&Math.abs(x-.5)<.345){
+    window.install?.();return;
+  }else return;
+  draw();
+};
+function size(){canvas.width=innerWidth;canvas.height=innerHeight;draw()}
+window.addEventListener('resize',size);size();
+</script>
+</body></html>

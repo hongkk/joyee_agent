@@ -1,0 +1,1999 @@
+[
+  {
+    "id": "large.png",
+    "kind": "image",
+    "mime": "image/png",
+    "width": 1600,
+    "height": 960,
+    "durationMs": 0,
+    "frames": [
+      {
+        "atMs": 0,
+        "width": 1280,
+        "height": 768,
+        "palette": [
+          "#163566",
+          "#142232",
+          "#FFC550",
+          "#62EACA"
+        ],
+        "composition": {
+          "bands": [
+            "#183968",
+            "#1F3A65",
+            "#24354A"
+          ],
+          "detail": "左下",
+          "opacity": 100
+        },
+        "change": null,
+        "filename": "large.png-0.png"
+      }
+    ],
+    "palette": [
+      "#163566",
+      "#142232",
+      "#FFC550",
+      "#62EACA"
+    ],
+    "summary": "图片 · 1600×960 横向 · 参考色 #163566 #142232 #FFC550 #62EACA",
+    "sections": [
+      {
+        "name": "画面与构图",
+        "text": "上中下均色 #183968 / #1F3A65 / #24354A，边缘较集中在左下，色板 #163566 #142232 #FFC550 #62EACA"
+      }
+    ],
+    "warnings": [],
+    "sampleCount": 1,
+    "sceneChanges": []
+  },
+  {
+    "id": "jump.webm",
+    "kind": "video",
+    "mime": "video/webm",
+    "width": 160,
+    "height": 96,
+    "durationMs": 4000,
+    "frames": [
+      {
+        "atMs": 0,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#163565",
+          "#142232",
+          "#FDC553",
+          "#64E7CA"
+        ],
+        "composition": {
+          "bands": [
+            "#183967",
+            "#1F3A64",
+            "#24344A"
+          ],
+          "detail": "左下",
+          "opacity": 100
+        },
+        "change": null,
+        "filename": "jump.webm-0.png"
+      },
+      {
+        "atMs": 500,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#163565",
+          "#142232",
+          "#FDC554",
+          "#65E8CB"
+        ],
+        "composition": {
+          "bands": [
+            "#193B69",
+            "#2D4363",
+            "#152B4B"
+          ],
+          "detail": "左中",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 8.1,
+          "area": "左中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FDC553",
+            "dxPct": 9.9,
+            "dyPct": -18.5
+          }
+        },
+        "filename": "jump.webm-500.png"
+      },
+      {
+        "atMs": 1000,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#163565",
+          "#142232",
+          "#FEC553",
+          "#65E8CB"
+        ],
+        "composition": {
+          "bands": [
+            "#234369",
+            "#253E63",
+            "#152B4B"
+          ],
+          "detail": "左上",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 7.7,
+          "area": "左中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FDC554",
+            "dxPct": 10.5,
+            "dyPct": -15
+          }
+        },
+        "filename": "jump.webm-1000.png"
+      },
+      {
+        "atMs": 2000,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#91375E",
+          "#142232",
+          "#FEC553",
+          "#67E7C8",
+          "#532C48",
+          "#77596E"
+        ],
+        "composition": {
+          "bands": [
+            "#8D4466",
+            "#953C5E",
+            "#583547"
+          ],
+          "detail": "下中",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 83.1,
+          "area": "中央",
+          "possibleCut": true,
+          "shift": null
+        },
+        "filename": "jump.webm-2000.png"
+      },
+      {
+        "atMs": 3000,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#91375E",
+          "#142231",
+          "#67E7C8",
+          "#532C48",
+          "#FFC453",
+          "#775A6F"
+        ],
+        "composition": {
+          "bands": [
+            "#904E68",
+            "#96405D",
+            "#532C48"
+          ],
+          "detail": "左上",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 9.3,
+          "area": "中央",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FEC553",
+            "dxPct": 19.7,
+            "dyPct": -33.5
+          }
+        },
+        "filename": "jump.webm-3000.png"
+      },
+      {
+        "atMs": 4000,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#91375E",
+          "#142231",
+          "#67E7C8",
+          "#532C48",
+          "#FFC456",
+          "#775A6F"
+        ],
+        "composition": {
+          "bands": [
+            "#8C4A6A",
+            "#9B455C",
+            "#532C48"
+          ],
+          "detail": "左上",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 7.6,
+          "area": "右中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FFC453",
+            "dxPct": 10,
+            "dyPct": 16.5
+          }
+        },
+        "filename": "jump.webm-4000.png"
+      }
+    ],
+    "palette": [
+      "#163565",
+      "#91375E",
+      "#142232",
+      "#FDC553",
+      "#67E7C8",
+      "#532C48",
+      "#77596E"
+    ],
+    "summary": "视频 · 4000 毫秒 · 自动取帧 6 张 · 160×96 横向 · 参考色 #163565 #91375E #142232 #FDC553 #67E7C8 #532C48 #77596E",
+    "sections": [
+      {
+        "name": "画面与构图",
+        "text": "0 ms · 上中下均色 #183967 / #1F3A64 / #24344A，边缘较集中在左下，色板 #163565 #142232 #FDC553 #64E7CA\n500 ms · 上中下均色 #193B69 / #2D4363 / #152B4B，边缘较集中在左中，色板 #163565 #142232 #FDC554 #65E8CB\n1000 ms · 上中下均色 #234369 / #253E63 / #152B4B，边缘较集中在左上，色板 #163565 #142232 #FEC553 #65E8CB\n2000 ms · 上中下均色 #8D4466 / #953C5E / #583547，边缘较集中在下中，色板 #91375E #142232 #FEC553 #67E7C8 #532C48 #77596E\n3000 ms · 上中下均色 #904E68 / #96405D / #532C48，边缘较集中在左上，色板 #91375E #142231 #67E7C8 #532C48 #FFC453 #775A6F\n4000 ms · 上中下均色 #8C4A6A / #9B455C / #532C48，边缘较集中在左上，色板 #91375E #142231 #67E7C8 #532C48 #FFC456 #775A6F"
+      },
+      {
+        "name": "动作与场景变化",
+        "text": "0–500 ms · 变化中心在左中，约 8.1% 像素变化，#FDC553 色块重心向右9.9% 画宽、向上18.5% 画高\n500–1000 ms · 变化中心在左中，约 7.7% 像素变化，#FDC554 色块重心向右10.5% 画宽、向上15% 画高\n1000–2000 ms · 大面积变化，可能转场，约 83.1% 像素变化\n2000–3000 ms · 变化中心在中央，约 9.3% 像素变化，#FEC553 色块重心向右19.7% 画宽、向上33.5% 画高\n3000–4000 ms · 变化中心在右中，约 7.6% 像素变化，#FFC453 色块重心向右10% 画宽、向下16.5% 画高\n相邻采样点大面积变化的结束时刻（毫秒） 2000\n共采样 17 个时刻。变化基于缩略图比较，无法仅凭色块位移确认角色、输入动作或游戏规则。"
+      }
+    ],
+    "warnings": [],
+    "sampleCount": 17,
+    "sceneChanges": [
+      2000
+    ]
+  },
+  {
+    "id": "manual.webm",
+    "kind": "video",
+    "mime": "video/webm",
+    "width": 160,
+    "height": 96,
+    "durationMs": 4000,
+    "frames": [
+      {
+        "atMs": 0,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#163565",
+          "#142232",
+          "#FDC553",
+          "#64E7CA"
+        ],
+        "composition": {
+          "bands": [
+            "#183967",
+            "#1F3A64",
+            "#24344A"
+          ],
+          "detail": "左下",
+          "opacity": 100
+        },
+        "change": null,
+        "filename": "manual.webm-0.png"
+      },
+      {
+        "atMs": 500,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#163565",
+          "#142232",
+          "#FDC554",
+          "#65E8CB"
+        ],
+        "composition": {
+          "bands": [
+            "#193B69",
+            "#2D4363",
+            "#152B4B"
+          ],
+          "detail": "左中",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 8.1,
+          "area": "左中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FDC553",
+            "dxPct": 9.9,
+            "dyPct": -18.5
+          }
+        },
+        "filename": "manual.webm-500.png"
+      },
+      {
+        "atMs": 2000,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#91375E",
+          "#142232",
+          "#FEC553",
+          "#67E7C8",
+          "#532C48",
+          "#77596E"
+        ],
+        "composition": {
+          "bands": [
+            "#8D4466",
+            "#953C5E",
+            "#583547"
+          ],
+          "detail": "下中",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 83.5,
+          "area": "中央",
+          "possibleCut": true,
+          "shift": null
+        },
+        "filename": "manual.webm-2000.png"
+      },
+      {
+        "atMs": 4000,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#91375E",
+          "#142231",
+          "#67E7C8",
+          "#532C48",
+          "#FFC456",
+          "#775A6F"
+        ],
+        "composition": {
+          "bands": [
+            "#8C4A6A",
+            "#9B455C",
+            "#532C48"
+          ],
+          "detail": "左上",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 9.5,
+          "area": "中央",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FEC553",
+            "dxPct": 29.7,
+            "dyPct": -17
+          }
+        },
+        "filename": "manual.webm-4000.png"
+      }
+    ],
+    "palette": [
+      "#163565",
+      "#91375E",
+      "#142232",
+      "#FDC553",
+      "#67E7C8",
+      "#532C48",
+      "#77596E"
+    ],
+    "summary": "视频 · 4000 毫秒 · 指定取帧 4 张 · 160×96 横向 · 参考色 #163565 #91375E #142232 #FDC553 #67E7C8 #532C48 #77596E",
+    "sections": [
+      {
+        "name": "画面与构图",
+        "text": "0 ms · 上中下均色 #183967 / #1F3A64 / #24344A，边缘较集中在左下，色板 #163565 #142232 #FDC553 #64E7CA\n500 ms · 上中下均色 #193B69 / #2D4363 / #152B4B，边缘较集中在左中，色板 #163565 #142232 #FDC554 #65E8CB\n2000 ms · 上中下均色 #8D4466 / #953C5E / #583547，边缘较集中在下中，色板 #91375E #142232 #FEC553 #67E7C8 #532C48 #77596E\n4000 ms · 上中下均色 #8C4A6A / #9B455C / #532C48，边缘较集中在左上，色板 #91375E #142231 #67E7C8 #532C48 #FFC456 #775A6F"
+      },
+      {
+        "name": "动作与场景变化",
+        "text": "0–500 ms · 变化中心在左中，约 8.1% 像素变化，#FDC553 色块重心向右9.9% 画宽、向上18.5% 画高\n500–2000 ms · 大面积变化，可能转场，约 83.5% 像素变化\n2000–4000 ms · 变化中心在中央，约 9.5% 像素变化，#FEC553 色块重心向右29.7% 画宽、向上17% 画高\n共采样 4 个时刻。变化基于缩略图比较，无法仅凭色块位移确认角色、输入动作或游戏规则。"
+      }
+    ],
+    "warnings": [],
+    "sampleCount": 4,
+    "sceneChanges": [
+      2000
+    ]
+  },
+  {
+    "id": "hold.webm",
+    "kind": "video",
+    "mime": "video/webm",
+    "width": 160,
+    "height": 96,
+    "durationMs": 4000,
+    "frames": [
+      {
+        "atMs": 50,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#163565",
+          "#142232",
+          "#FDC553",
+          "#64E7CA"
+        ],
+        "composition": {
+          "bands": [
+            "#183967",
+            "#1F3A64",
+            "#24344A"
+          ],
+          "detail": "左下",
+          "opacity": 100
+        },
+        "change": null,
+        "filename": "hold.webm-50.png"
+      },
+      {
+        "atMs": 150,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#163565",
+          "#142232",
+          "#FDC553",
+          "#64E7CA"
+        ],
+        "composition": {
+          "bands": [
+            "#183967",
+            "#1F3A64",
+            "#24344A"
+          ],
+          "detail": "左下",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 0,
+          "area": "",
+          "possibleCut": false,
+          "shift": null
+        },
+        "filename": "hold.webm-150.png"
+      }
+    ],
+    "palette": [
+      "#163565",
+      "#142232",
+      "#FDC553",
+      "#64E7CA"
+    ],
+    "summary": "视频 · 4000 毫秒 · 指定取帧 2 张 · 160×96 横向 · 参考色 #163565 #142232 #FDC553 #64E7CA",
+    "sections": [
+      {
+        "name": "画面与构图",
+        "text": "50 ms · 上中下均色 #183967 / #1F3A64 / #24344A，边缘较集中在左下，色板 #163565 #142232 #FDC553 #64E7CA\n150 ms · 上中下均色 #183967 / #1F3A64 / #24344A，边缘较集中在左下，色板 #163565 #142232 #FDC553 #64E7CA"
+      },
+      {
+        "name": "动作与场景变化",
+        "text": "50–150 ms · 画面近似静止，约 0% 像素变化\n共采样 2 个时刻。变化基于缩略图比较，无法仅凭色块位移确认角色、输入动作或游戏规则。"
+      }
+    ],
+    "warnings": [
+      "所选帧之间未观察到明显变化，可指定其他时间重新取帧。"
+    ],
+    "sampleCount": 2,
+    "sceneChanges": []
+  },
+  {
+    "id": "boundary.webm",
+    "kind": "video",
+    "mime": "video/webm",
+    "width": 160,
+    "height": 96,
+    "durationMs": 180000,
+    "frames": [
+      {
+        "atMs": 0,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#163565",
+          "#142232",
+          "#FDC553",
+          "#64E7CA"
+        ],
+        "composition": {
+          "bands": [
+            "#183967",
+            "#1F3A64",
+            "#24344A"
+          ],
+          "detail": "左下",
+          "opacity": 100
+        },
+        "change": null,
+        "filename": "boundary.webm-0.png"
+      },
+      {
+        "atMs": 90000,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#91375E",
+          "#142232",
+          "#FEC553",
+          "#67E7C8",
+          "#532C48",
+          "#77596E"
+        ],
+        "composition": {
+          "bands": [
+            "#8D4466",
+            "#953C5E",
+            "#583547"
+          ],
+          "detail": "下中",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 83.7,
+          "area": "中央",
+          "possibleCut": true,
+          "shift": null
+        },
+        "filename": "boundary.webm-90000.png"
+      },
+      {
+        "atMs": 180000,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#91375E",
+          "#142231",
+          "#67E7C8",
+          "#532C48",
+          "#FFC456",
+          "#775A6F"
+        ],
+        "composition": {
+          "bands": [
+            "#8C4A6A",
+            "#9B455C",
+            "#532C48"
+          ],
+          "detail": "左上",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 9.5,
+          "area": "中央",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FEC553",
+            "dxPct": 29.7,
+            "dyPct": -17
+          }
+        },
+        "filename": "boundary.webm-180000.png"
+      }
+    ],
+    "palette": [
+      "#163565",
+      "#91375E",
+      "#142232",
+      "#FDC553",
+      "#67E7C8",
+      "#532C48",
+      "#77596E"
+    ],
+    "summary": "视频 · 180000 毫秒 · 指定取帧 3 张 · 160×96 横向 · 参考色 #163565 #91375E #142232 #FDC553 #67E7C8 #532C48 #77596E",
+    "sections": [
+      {
+        "name": "画面与构图",
+        "text": "0 ms · 上中下均色 #183967 / #1F3A64 / #24344A，边缘较集中在左下，色板 #163565 #142232 #FDC553 #64E7CA\n90000 ms · 上中下均色 #8D4466 / #953C5E / #583547，边缘较集中在下中，色板 #91375E #142232 #FEC553 #67E7C8 #532C48 #77596E\n180000 ms · 上中下均色 #8C4A6A / #9B455C / #532C48，边缘较集中在左上，色板 #91375E #142231 #67E7C8 #532C48 #FFC456 #775A6F"
+      },
+      {
+        "name": "动作与场景变化",
+        "text": "0–90000 ms · 大面积变化，可能转场，约 83.7% 像素变化\n90000–180000 ms · 变化中心在中央，约 9.5% 像素变化，#FEC553 色块重心向右29.7% 画宽、向上17% 画高\n共采样 3 个时刻。变化基于缩略图比较，无法仅凭色块位移确认角色、输入动作或游戏规则。"
+      }
+    ],
+    "warnings": [],
+    "sampleCount": 3,
+    "sceneChanges": [
+      90000
+    ]
+  },
+  {
+    "id": "long",
+    "status": 413,
+    "message": "参考视频不能超过 180 秒，请裁剪后再试。"
+  },
+  {
+    "id": "outside",
+    "status": 400,
+    "message": "取帧时间超出视频时长（4000 毫秒）。"
+  },
+  {
+    "id": "corrupt image",
+    "status": 422,
+    "message": "本机浏览器无法解码该图片，请检查文件是否完整。"
+  },
+  {
+    "id": "corrupt video",
+    "status": 422,
+    "message": "WebM 缺少媒体数据，未找到视频帧。若为浏览器录屏，请保持录制页面在前台并等待录制完成后重新导出。"
+  },
+  {
+    "id": "abort during analysis",
+    "status": 499,
+    "message": "已停止参考媒体分析。"
+  },
+  {
+    "id": "stream.webm",
+    "kind": "video",
+    "mime": "video/webm",
+    "width": 160,
+    "height": 96,
+    "durationMs": 3500,
+    "frames": [
+      {
+        "atMs": 0,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#163565",
+          "#142232",
+          "#FDC553",
+          "#64E7CA"
+        ],
+        "composition": {
+          "bands": [
+            "#183967",
+            "#1F3A64",
+            "#24344A"
+          ],
+          "detail": "左下",
+          "opacity": 100
+        },
+        "change": null,
+        "filename": "stream.webm-0.png"
+      },
+      {
+        "atMs": 500,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#163565",
+          "#142232",
+          "#FDC554",
+          "#65E8CB"
+        ],
+        "composition": {
+          "bands": [
+            "#193B69",
+            "#2D4363",
+            "#152B4B"
+          ],
+          "detail": "左中",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 8.1,
+          "area": "左中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FDC553",
+            "dxPct": 9.9,
+            "dyPct": -18.5
+          }
+        },
+        "filename": "stream.webm-500.png"
+      },
+      {
+        "atMs": 1000,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#163565",
+          "#142232",
+          "#FEC553",
+          "#65E8CB"
+        ],
+        "composition": {
+          "bands": [
+            "#234369",
+            "#253E63",
+            "#152B4B"
+          ],
+          "detail": "左上",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 7.7,
+          "area": "左中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FDC554",
+            "dxPct": 10.5,
+            "dyPct": -15
+          }
+        },
+        "filename": "stream.webm-1000.png"
+      },
+      {
+        "atMs": 1500,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#163565",
+          "#142232",
+          "#FEC553",
+          "#65E8CB"
+        ],
+        "composition": {
+          "bands": [
+            "#1A406B",
+            "#2D4463",
+            "#152B4B"
+          ],
+          "detail": "左上",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 7.5,
+          "area": "中央",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FEC553",
+            "dxPct": 9.7,
+            "dyPct": 14.8
+          }
+        },
+        "filename": "stream.webm-1500.png"
+      },
+      {
+        "atMs": 2000,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#91375E",
+          "#142232",
+          "#FEC553",
+          "#67E7C8",
+          "#532C48",
+          "#77596E"
+        ],
+        "composition": {
+          "bands": [
+            "#8D4466",
+            "#953C5E",
+            "#583547"
+          ],
+          "detail": "下中",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 82.6,
+          "area": "中央",
+          "possibleCut": true,
+          "shift": null
+        },
+        "filename": "stream.webm-2000.png"
+      },
+      {
+        "atMs": 3500,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#91375E",
+          "#142231",
+          "#67E7C8",
+          "#532C48",
+          "#FFC456",
+          "#775A6F"
+        ],
+        "composition": {
+          "bands": [
+            "#8C4A6A",
+            "#9B455C",
+            "#532C48"
+          ],
+          "detail": "左上",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 9.5,
+          "area": "中央",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FEC553",
+            "dxPct": 29.7,
+            "dyPct": -17
+          }
+        },
+        "filename": "stream.webm-3500.png"
+      }
+    ],
+    "palette": [
+      "#163565",
+      "#91375E",
+      "#142232",
+      "#FDC553",
+      "#67E7C8",
+      "#532C48",
+      "#77596E"
+    ],
+    "summary": "视频 · 3500 毫秒 · 自动取帧 6 张 · 160×96 横向 · 参考色 #163565 #91375E #142232 #FDC553 #67E7C8 #532C48 #77596E",
+    "sections": [
+      {
+        "name": "画面与构图",
+        "text": "0 ms · 上中下均色 #183967 / #1F3A64 / #24344A，边缘较集中在左下，色板 #163565 #142232 #FDC553 #64E7CA\n500 ms · 上中下均色 #193B69 / #2D4363 / #152B4B，边缘较集中在左中，色板 #163565 #142232 #FDC554 #65E8CB\n1000 ms · 上中下均色 #234369 / #253E63 / #152B4B，边缘较集中在左上，色板 #163565 #142232 #FEC553 #65E8CB\n1500 ms · 上中下均色 #1A406B / #2D4463 / #152B4B，边缘较集中在左上，色板 #163565 #142232 #FEC553 #65E8CB\n2000 ms · 上中下均色 #8D4466 / #953C5E / #583547，边缘较集中在下中，色板 #91375E #142232 #FEC553 #67E7C8 #532C48 #77596E\n3500 ms · 上中下均色 #8C4A6A / #9B455C / #532C48，边缘较集中在左上，色板 #91375E #142231 #67E7C8 #532C48 #FFC456 #775A6F"
+      },
+      {
+        "name": "动作与场景变化",
+        "text": "0–500 ms · 变化中心在左中，约 8.1% 像素变化，#FDC553 色块重心向右9.9% 画宽、向上18.5% 画高\n500–1000 ms · 变化中心在左中，约 7.7% 像素变化，#FDC554 色块重心向右10.5% 画宽、向上15% 画高\n1000–1500 ms · 变化中心在中央，约 7.5% 像素变化，#FEC553 色块重心向右9.7% 画宽、向下14.8% 画高\n1500–2000 ms · 大面积变化，可能转场，约 82.6% 像素变化\n2000–3500 ms · 变化中心在中央，约 9.5% 像素变化，#FEC553 色块重心向右29.7% 画宽、向上17% 画高\n相邻采样点大面积变化的结束时刻（毫秒） 2000\n共采样 15 个时刻。变化基于缩略图比较，无法仅凭色块位移确认角色、输入动作或游戏规则。"
+      }
+    ],
+    "warnings": [
+      "视频未声明完整时长，使用浏览器探测到的时间轴终点，末帧停留时长可能不计入。"
+    ],
+    "sampleCount": 15,
+    "sceneChanges": [
+      2000
+    ]
+  },
+  {
+    "id": "canvas-complete.webm",
+    "kind": "video",
+    "mime": "video/webm",
+    "width": 360,
+    "height": 240,
+    "durationMs": 1249,
+    "frames": [
+      {
+        "atMs": 0,
+        "width": 360,
+        "height": 240,
+        "palette": [
+          "#103754",
+          "#FD6849",
+          "#9A534D"
+        ],
+        "composition": {
+          "bands": [
+            "#103754",
+            "#233B53",
+            "#103754"
+          ],
+          "detail": "左中",
+          "opacity": 100
+        },
+        "change": null,
+        "filename": "canvas-complete.webm-0.png"
+      },
+      {
+        "atMs": 250,
+        "width": 360,
+        "height": 240,
+        "palette": [
+          "#103754",
+          "#FD6849",
+          "#63474E"
+        ],
+        "composition": {
+          "bands": [
+            "#103754",
+            "#233B53",
+            "#103754"
+          ],
+          "detail": "左中",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 6.1,
+          "area": "左中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FD6849",
+            "dxPct": 14.7,
+            "dyPct": 0
+          }
+        },
+        "filename": "canvas-complete.webm-250.png"
+      },
+      {
+        "atMs": 625,
+        "width": 360,
+        "height": 240,
+        "palette": [
+          "#103754",
+          "#FD6849",
+          "#A9564C"
+        ],
+        "composition": {
+          "bands": [
+            "#103754",
+            "#233B53",
+            "#103754"
+          ],
+          "detail": "中央",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 6.1,
+          "area": "中央",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FD6849",
+            "dxPct": 20.1,
+            "dyPct": 0
+          }
+        },
+        "filename": "canvas-complete.webm-625.png"
+      },
+      {
+        "atMs": 874,
+        "width": 360,
+        "height": 240,
+        "palette": [
+          "#103754",
+          "#FD6849",
+          "#754B4E"
+        ],
+        "composition": {
+          "bands": [
+            "#103754",
+            "#233B53",
+            "#103754"
+          ],
+          "detail": "中央",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 6.1,
+          "area": "中央",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FD6849",
+            "dxPct": 19.9,
+            "dyPct": 0
+          }
+        },
+        "filename": "canvas-complete.webm-874.png"
+      },
+      {
+        "atMs": 1249,
+        "width": 360,
+        "height": 240,
+        "palette": [
+          "#103754",
+          "#FD6849",
+          "#474251"
+        ],
+        "composition": {
+          "bands": [
+            "#103754",
+            "#233B53",
+            "#103754"
+          ],
+          "detail": "右中",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 6.3,
+          "area": "右中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FD6849",
+            "dxPct": 24.6,
+            "dyPct": 0
+          }
+        },
+        "filename": "canvas-complete.webm-1249.png"
+      }
+    ],
+    "palette": [
+      "#103754",
+      "#FD6849",
+      "#9A534D",
+      "#63474E"
+    ],
+    "summary": "视频 · 1249 毫秒 · 自动取帧 5 张 · 360×240 横向 · 参考色 #103754 #FD6849 #9A534D #63474E",
+    "sections": [
+      {
+        "name": "画面与构图",
+        "text": "0 ms · 上中下均色 #103754 / #233B53 / #103754，边缘较集中在左中，色板 #103754 #FD6849 #9A534D\n250 ms · 上中下均色 #103754 / #233B53 / #103754，边缘较集中在左中，色板 #103754 #FD6849 #63474E\n625 ms · 上中下均色 #103754 / #233B53 / #103754，边缘较集中在中央，色板 #103754 #FD6849 #A9564C\n874 ms · 上中下均色 #103754 / #233B53 / #103754，边缘较集中在中央，色板 #103754 #FD6849 #754B4E\n1249 ms · 上中下均色 #103754 / #233B53 / #103754，边缘较集中在右中，色板 #103754 #FD6849 #474251"
+      },
+      {
+        "name": "动作与场景变化",
+        "text": "0–250 ms · 变化中心在左中，约 6.1% 像素变化，#FD6849 色块重心向右14.7% 画宽\n250–625 ms · 变化中心在中央，约 6.1% 像素变化，#FD6849 色块重心向右20.1% 画宽\n625–874 ms · 变化中心在中央，约 6.1% 像素变化，#FD6849 色块重心向右19.9% 画宽\n874–1249 ms · 变化中心在右中，约 6.3% 像素变化，#FD6849 色块重心向右24.6% 画宽\n共采样 11 个时刻。变化基于缩略图比较，无法仅凭色块位移确认角色、输入动作或游戏规则。"
+      }
+    ],
+    "warnings": [],
+    "sampleCount": 11,
+    "sceneChanges": []
+  },
+  {
+    "id": "canvas-complete-manual.webm",
+    "kind": "video",
+    "mime": "video/webm",
+    "width": 360,
+    "height": 240,
+    "durationMs": 1249,
+    "frames": [
+      {
+        "atMs": 0,
+        "width": 360,
+        "height": 240,
+        "palette": [
+          "#103754",
+          "#FD6849",
+          "#9A534D"
+        ],
+        "composition": {
+          "bands": [
+            "#103754",
+            "#233B53",
+            "#103754"
+          ],
+          "detail": "左中",
+          "opacity": 100
+        },
+        "change": null,
+        "filename": "canvas-complete-manual.webm-0.png"
+      },
+      {
+        "atMs": 624,
+        "width": 360,
+        "height": 240,
+        "palette": [
+          "#103754",
+          "#FD6849",
+          "#A9564C"
+        ],
+        "composition": {
+          "bands": [
+            "#103754",
+            "#233B53",
+            "#103754"
+          ],
+          "detail": "中央",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 6.2,
+          "area": "左中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FD6849",
+            "dxPct": 34.8,
+            "dyPct": 0
+          }
+        },
+        "filename": "canvas-complete-manual.webm-624.png"
+      },
+      {
+        "atMs": 1249,
+        "width": 360,
+        "height": 240,
+        "palette": [
+          "#103754",
+          "#FD6849",
+          "#474251"
+        ],
+        "composition": {
+          "bands": [
+            "#103754",
+            "#233B53",
+            "#103754"
+          ],
+          "detail": "右中",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 6.2,
+          "area": "右中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FD6849",
+            "dxPct": 44.5,
+            "dyPct": 0
+          }
+        },
+        "filename": "canvas-complete-manual.webm-1249.png"
+      }
+    ],
+    "palette": [
+      "#103754",
+      "#FD6849",
+      "#9A534D",
+      "#474251"
+    ],
+    "summary": "视频 · 1249 毫秒 · 指定取帧 3 张 · 360×240 横向 · 参考色 #103754 #FD6849 #9A534D #474251",
+    "sections": [
+      {
+        "name": "画面与构图",
+        "text": "0 ms · 上中下均色 #103754 / #233B53 / #103754，边缘较集中在左中，色板 #103754 #FD6849 #9A534D\n624 ms · 上中下均色 #103754 / #233B53 / #103754，边缘较集中在中央，色板 #103754 #FD6849 #A9564C\n1249 ms · 上中下均色 #103754 / #233B53 / #103754，边缘较集中在右中，色板 #103754 #FD6849 #474251"
+      },
+      {
+        "name": "动作与场景变化",
+        "text": "0–624 ms · 变化中心在左中，约 6.2% 像素变化，#FD6849 色块重心向右34.8% 画宽\n624–1249 ms · 变化中心在右中，约 6.2% 像素变化，#FD6849 色块重心向右44.5% 画宽\n共采样 3 个时刻。变化基于缩略图比较，无法仅凭色块位移确认角色、输入动作或游戏规则。"
+      }
+    ],
+    "warnings": [],
+    "sampleCount": 3,
+    "sceneChanges": []
+  },
+  {
+    "id": "canvas-chunked.webm",
+    "kind": "video",
+    "mime": "video/webm",
+    "width": 360,
+    "height": 240,
+    "durationMs": 1240,
+    "frames": [
+      {
+        "atMs": 0,
+        "width": 360,
+        "height": 240,
+        "palette": [
+          "#113754",
+          "#FD6949",
+          "#744B4E"
+        ],
+        "composition": {
+          "bands": [
+            "#123754",
+            "#243B53",
+            "#103754"
+          ],
+          "detail": "左中",
+          "opacity": 100
+        },
+        "change": null,
+        "filename": "canvas-chunked.webm-0.png"
+      },
+      {
+        "atMs": 248,
+        "width": 360,
+        "height": 240,
+        "palette": [
+          "#103754",
+          "#FD6949",
+          "#62474E"
+        ],
+        "composition": {
+          "bands": [
+            "#103754",
+            "#233B53",
+            "#103754"
+          ],
+          "detail": "左中",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 6.1,
+          "area": "左中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FD6949",
+            "dxPct": 14.8,
+            "dyPct": 0
+          }
+        },
+        "filename": "canvas-chunked.webm-248.png"
+      },
+      {
+        "atMs": 620,
+        "width": 360,
+        "height": 240,
+        "palette": [
+          "#103754",
+          "#FD6848",
+          "#A9564C"
+        ],
+        "composition": {
+          "bands": [
+            "#103754",
+            "#233B53",
+            "#103754"
+          ],
+          "detail": "中央",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 6.1,
+          "area": "中央",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FD6949",
+            "dxPct": 20.1,
+            "dyPct": 0
+          }
+        },
+        "filename": "canvas-chunked.webm-620.png"
+      },
+      {
+        "atMs": 868,
+        "width": 360,
+        "height": 240,
+        "palette": [
+          "#103754",
+          "#FD6949",
+          "#8B514E"
+        ],
+        "composition": {
+          "bands": [
+            "#103754",
+            "#233B53",
+            "#103754"
+          ],
+          "detail": "中央",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 6.1,
+          "area": "中央",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FD6848",
+            "dxPct": 20,
+            "dyPct": 0
+          }
+        },
+        "filename": "canvas-chunked.webm-868.png"
+      },
+      {
+        "atMs": 1240,
+        "width": 360,
+        "height": 240,
+        "palette": [
+          "#103754",
+          "#FD6949",
+          "#383D4E"
+        ],
+        "composition": {
+          "bands": [
+            "#103754",
+            "#233B53",
+            "#103754"
+          ],
+          "detail": "右中",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 6.3,
+          "area": "右中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FD6949",
+            "dxPct": 24.6,
+            "dyPct": -0.1
+          }
+        },
+        "filename": "canvas-chunked.webm-1240.png"
+      }
+    ],
+    "palette": [
+      "#113754",
+      "#FD6949",
+      "#744B4E",
+      "#A9564C",
+      "#383D4E"
+    ],
+    "summary": "视频 · 1240 毫秒 · 自动取帧 5 张 · 360×240 横向 · 参考色 #113754 #FD6949 #744B4E #A9564C #383D4E",
+    "sections": [
+      {
+        "name": "画面与构图",
+        "text": "0 ms · 上中下均色 #123754 / #243B53 / #103754，边缘较集中在左中，色板 #113754 #FD6949 #744B4E\n248 ms · 上中下均色 #103754 / #233B53 / #103754，边缘较集中在左中，色板 #103754 #FD6949 #62474E\n620 ms · 上中下均色 #103754 / #233B53 / #103754，边缘较集中在中央，色板 #103754 #FD6848 #A9564C\n868 ms · 上中下均色 #103754 / #233B53 / #103754，边缘较集中在中央，色板 #103754 #FD6949 #8B514E\n1240 ms · 上中下均色 #103754 / #233B53 / #103754，边缘较集中在右中，色板 #103754 #FD6949 #383D4E"
+      },
+      {
+        "name": "动作与场景变化",
+        "text": "0–248 ms · 变化中心在左中，约 6.1% 像素变化，#FD6949 色块重心向右14.8% 画宽\n248–620 ms · 变化中心在中央，约 6.1% 像素变化，#FD6949 色块重心向右20.1% 画宽\n620–868 ms · 变化中心在中央，约 6.1% 像素变化，#FD6848 色块重心向右20% 画宽\n868–1240 ms · 变化中心在右中，约 6.3% 像素变化，#FD6949 色块重心向右24.6% 画宽\n共采样 11 个时刻。变化基于缩略图比较，无法仅凭色块位移确认角色、输入动作或游戏规则。"
+      }
+    ],
+    "warnings": [
+      "视频未声明完整时长，使用浏览器探测到的时间轴终点，末帧停留时长可能不计入。"
+    ],
+    "sampleCount": 11,
+    "sceneChanges": []
+  },
+  {
+    "id": "canvas-chunked-manual.webm",
+    "kind": "video",
+    "mime": "video/webm",
+    "width": 360,
+    "height": 240,
+    "durationMs": 1240,
+    "frames": [
+      {
+        "atMs": 0,
+        "width": 360,
+        "height": 240,
+        "palette": [
+          "#113754",
+          "#FD6949",
+          "#744B4E"
+        ],
+        "composition": {
+          "bands": [
+            "#123754",
+            "#243B53",
+            "#103754"
+          ],
+          "detail": "左中",
+          "opacity": 100
+        },
+        "change": null,
+        "filename": "canvas-chunked-manual.webm-0.png"
+      },
+      {
+        "atMs": 620,
+        "width": 360,
+        "height": 240,
+        "palette": [
+          "#103754",
+          "#FD6848",
+          "#A9564C"
+        ],
+        "composition": {
+          "bands": [
+            "#103754",
+            "#233B53",
+            "#103754"
+          ],
+          "detail": "中央",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 6.2,
+          "area": "左中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FD6949",
+            "dxPct": 35,
+            "dyPct": 0
+          }
+        },
+        "filename": "canvas-chunked-manual.webm-620.png"
+      },
+      {
+        "atMs": 1240,
+        "width": 360,
+        "height": 240,
+        "palette": [
+          "#103754",
+          "#FD6949",
+          "#383D4E"
+        ],
+        "composition": {
+          "bands": [
+            "#103754",
+            "#233B53",
+            "#103754"
+          ],
+          "detail": "右中",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 6.3,
+          "area": "右中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FD6848",
+            "dxPct": 44.6,
+            "dyPct": -0.1
+          }
+        },
+        "filename": "canvas-chunked-manual.webm-1240.png"
+      }
+    ],
+    "palette": [
+      "#113754",
+      "#FD6949",
+      "#744B4E",
+      "#A9564C",
+      "#383D4E"
+    ],
+    "summary": "视频 · 1240 毫秒 · 指定取帧 3 张 · 360×240 横向 · 参考色 #113754 #FD6949 #744B4E #A9564C #383D4E",
+    "sections": [
+      {
+        "name": "画面与构图",
+        "text": "0 ms · 上中下均色 #123754 / #243B53 / #103754，边缘较集中在左中，色板 #113754 #FD6949 #744B4E\n620 ms · 上中下均色 #103754 / #233B53 / #103754，边缘较集中在中央，色板 #103754 #FD6848 #A9564C\n1240 ms · 上中下均色 #103754 / #233B53 / #103754，边缘较集中在右中，色板 #103754 #FD6949 #383D4E"
+      },
+      {
+        "name": "动作与场景变化",
+        "text": "0–620 ms · 变化中心在左中，约 6.2% 像素变化，#FD6949 色块重心向右35% 画宽\n620–1240 ms · 变化中心在右中，约 6.3% 像素变化，#FD6848 色块重心向右44.6% 画宽\n共采样 3 个时刻。变化基于缩略图比较，无法仅凭色块位移确认角色、输入动作或游戏规则。"
+      }
+    ],
+    "warnings": [
+      "视频未声明完整时长，使用浏览器探测到的时间轴终点，末帧停留时长可能不计入。"
+    ],
+    "sampleCount": 3,
+    "sceneChanges": []
+  },
+  {
+    "id": "jump.jpg",
+    "kind": "image",
+    "mime": "image/jpeg",
+    "width": 160,
+    "height": 96,
+    "durationMs": 0,
+    "frames": [
+      {
+        "atMs": 0,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#153564",
+          "#142131",
+          "#FBC654",
+          "#65E7C8"
+        ],
+        "composition": {
+          "bands": [
+            "#173966",
+            "#1E3B63",
+            "#233449"
+          ],
+          "detail": "左下",
+          "opacity": 100
+        },
+        "change": null,
+        "filename": "jump.jpg-0.png"
+      }
+    ],
+    "palette": [
+      "#153564",
+      "#142131",
+      "#FBC654",
+      "#65E7C8"
+    ],
+    "summary": "图片 · 160×96 横向 · 参考色 #153564 #142131 #FBC654 #65E7C8",
+    "sections": [
+      {
+        "name": "画面与构图",
+        "text": "上中下均色 #173966 / #1E3B63 / #233449，边缘较集中在左下，色板 #153564 #142131 #FBC654 #65E7C8"
+      }
+    ],
+    "warnings": [],
+    "sampleCount": 1,
+    "sceneChanges": []
+  },
+  {
+    "id": "jump.webp",
+    "kind": "image",
+    "mime": "image/webp",
+    "width": 160,
+    "height": 96,
+    "durationMs": 0,
+    "frames": [
+      {
+        "atMs": 0,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#163565",
+          "#142232",
+          "#FCC656",
+          "#6BE3CE"
+        ],
+        "composition": {
+          "bands": [
+            "#183967",
+            "#1F3B64",
+            "#24344A"
+          ],
+          "detail": "左下",
+          "opacity": 100
+        },
+        "change": null,
+        "filename": "jump.webp-0.png"
+      }
+    ],
+    "palette": [
+      "#163565",
+      "#142232",
+      "#FCC656",
+      "#6BE3CE"
+    ],
+    "summary": "图片 · 160×96 横向 · 参考色 #163565 #142232 #FCC656 #6BE3CE",
+    "sections": [
+      {
+        "name": "画面与构图",
+        "text": "上中下均色 #183967 / #1F3B64 / #24344A，边缘较集中在左下，色板 #163565 #142232 #FCC656 #6BE3CE"
+      }
+    ],
+    "warnings": [],
+    "sampleCount": 1,
+    "sceneChanges": []
+  },
+  {
+    "id": "jump.gif",
+    "kind": "image",
+    "mime": "image/gif",
+    "width": 160,
+    "height": 96,
+    "durationMs": 0,
+    "frames": [
+      {
+        "atMs": 0,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#153666",
+          "#13212A",
+          "#FBC554"
+        ],
+        "composition": {
+          "bands": [
+            "#163865",
+            "#1D3961",
+            "#223346"
+          ],
+          "detail": "左下",
+          "opacity": 100
+        },
+        "change": null,
+        "filename": "jump.gif-0.png"
+      }
+    ],
+    "palette": [
+      "#153666",
+      "#13212A",
+      "#FBC554"
+    ],
+    "summary": "图片 · 160×96 横向 · 参考色 #153666 #13212A #FBC554",
+    "sections": [
+      {
+        "name": "画面与构图",
+        "text": "上中下均色 #163865 / #1D3961 / #223346，边缘较集中在左下，色板 #153666 #13212A #FBC554"
+      }
+    ],
+    "warnings": [
+      "图片按静态参考图读取，动画仅保留第一帧。"
+    ],
+    "sampleCount": 1,
+    "sceneChanges": []
+  },
+  {
+    "id": "jump.mp4",
+    "kind": "video",
+    "mime": "video/mp4",
+    "width": 160,
+    "height": 96,
+    "durationMs": 4000,
+    "frames": [
+      {
+        "atMs": 0,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#163565",
+          "#142232",
+          "#FEC554",
+          "#65E7CA"
+        ],
+        "composition": {
+          "bands": [
+            "#183967",
+            "#1F3A64",
+            "#24344A"
+          ],
+          "detail": "左下",
+          "opacity": 100
+        },
+        "change": null,
+        "filename": "jump.mp4-0.png"
+      },
+      {
+        "atMs": 500,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#163565",
+          "#142232",
+          "#FDC554",
+          "#66E8CB"
+        ],
+        "composition": {
+          "bands": [
+            "#193B69",
+            "#2D4363",
+            "#152B4B"
+          ],
+          "detail": "左中",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 8.1,
+          "area": "左中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FEC554",
+            "dxPct": 10,
+            "dyPct": -18
+          }
+        },
+        "filename": "jump.mp4-500.png"
+      },
+      {
+        "atMs": 1000,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#163565",
+          "#142232",
+          "#FEC553",
+          "#66E8CB"
+        ],
+        "composition": {
+          "bands": [
+            "#234369",
+            "#253E63",
+            "#152B4B"
+          ],
+          "detail": "左上",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 7.7,
+          "area": "左中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FDC554",
+            "dxPct": 10.5,
+            "dyPct": -15.3
+          }
+        },
+        "filename": "jump.mp4-1000.png"
+      },
+      {
+        "atMs": 2000,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#91375E",
+          "#142231",
+          "#68E7C7",
+          "#FEC553",
+          "#532C48",
+          "#78596E"
+        ],
+        "composition": {
+          "bands": [
+            "#8D4466",
+            "#953C5E",
+            "#583547"
+          ],
+          "detail": "下中",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 83.1,
+          "area": "中央",
+          "possibleCut": true,
+          "shift": null
+        },
+        "filename": "jump.mp4-2000.png"
+      },
+      {
+        "atMs": 3000,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#91375E",
+          "#142231",
+          "#68E7C8",
+          "#532C48",
+          "#FEC553",
+          "#775A6F"
+        ],
+        "composition": {
+          "bands": [
+            "#904E68",
+            "#96405D",
+            "#532C48"
+          ],
+          "detail": "左上",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 9.3,
+          "area": "中央",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FEC553",
+            "dxPct": 19.2,
+            "dyPct": -33.3
+          }
+        },
+        "filename": "jump.mp4-3000.png"
+      },
+      {
+        "atMs": 4000,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#91375E",
+          "#142231",
+          "#68E7C8",
+          "#FFC454",
+          "#532C48",
+          "#775A6F"
+        ],
+        "composition": {
+          "bands": [
+            "#8C4A6A",
+            "#9B455C",
+            "#532C48"
+          ],
+          "detail": "左上",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 7.6,
+          "area": "右中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FEC553",
+            "dxPct": 8.8,
+            "dyPct": 16.6
+          }
+        },
+        "filename": "jump.mp4-4000.png"
+      }
+    ],
+    "palette": [
+      "#163565",
+      "#91375E",
+      "#142232",
+      "#FEC554",
+      "#68E7C7",
+      "#532C48",
+      "#78596E"
+    ],
+    "summary": "视频 · 4000 毫秒 · 自动取帧 6 张 · 160×96 横向 · 参考色 #163565 #91375E #142232 #FEC554 #68E7C7 #532C48 #78596E",
+    "sections": [
+      {
+        "name": "画面与构图",
+        "text": "0 ms · 上中下均色 #183967 / #1F3A64 / #24344A，边缘较集中在左下，色板 #163565 #142232 #FEC554 #65E7CA\n500 ms · 上中下均色 #193B69 / #2D4363 / #152B4B，边缘较集中在左中，色板 #163565 #142232 #FDC554 #66E8CB\n1000 ms · 上中下均色 #234369 / #253E63 / #152B4B，边缘较集中在左上，色板 #163565 #142232 #FEC553 #66E8CB\n2000 ms · 上中下均色 #8D4466 / #953C5E / #583547，边缘较集中在下中，色板 #91375E #142231 #68E7C7 #FEC553 #532C48 #78596E\n3000 ms · 上中下均色 #904E68 / #96405D / #532C48，边缘较集中在左上，色板 #91375E #142231 #68E7C8 #532C48 #FEC553 #775A6F\n4000 ms · 上中下均色 #8C4A6A / #9B455C / #532C48，边缘较集中在左上，色板 #91375E #142231 #68E7C8 #FFC454 #532C48 #775A6F"
+      },
+      {
+        "name": "动作与场景变化",
+        "text": "0–500 ms · 变化中心在左中，约 8.1% 像素变化，#FEC554 色块重心向右10% 画宽、向上18% 画高\n500–1000 ms · 变化中心在左中，约 7.7% 像素变化，#FDC554 色块重心向右10.5% 画宽、向上15.3% 画高\n1000–2000 ms · 大面积变化，可能转场，约 83.1% 像素变化\n2000–3000 ms · 变化中心在中央，约 9.3% 像素变化，#FEC553 色块重心向右19.2% 画宽、向上33.3% 画高\n3000–4000 ms · 变化中心在右中，约 7.6% 像素变化，#FEC553 色块重心向右8.8% 画宽、向下16.6% 画高\n相邻采样点大面积变化的结束时刻（毫秒） 2000\n共采样 17 个时刻。变化基于缩略图比较，无法仅凭色块位移确认角色、输入动作或游戏规则。"
+      }
+    ],
+    "warnings": [],
+    "sampleCount": 17,
+    "sceneChanges": [
+      2000
+    ]
+  },
+  {
+    "id": "jump.mov",
+    "kind": "video",
+    "mime": "video/quicktime",
+    "width": 160,
+    "height": 96,
+    "durationMs": 4000,
+    "frames": [
+      {
+        "atMs": 0,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#163565",
+          "#142232",
+          "#FEC554",
+          "#65E7CA"
+        ],
+        "composition": {
+          "bands": [
+            "#183967",
+            "#1F3A64",
+            "#24344A"
+          ],
+          "detail": "左下",
+          "opacity": 100
+        },
+        "change": null,
+        "filename": "jump.mov-0.png"
+      },
+      {
+        "atMs": 500,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#163565",
+          "#142232",
+          "#FDC554",
+          "#66E8CB"
+        ],
+        "composition": {
+          "bands": [
+            "#193B69",
+            "#2D4363",
+            "#152B4B"
+          ],
+          "detail": "左中",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 8.1,
+          "area": "左中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FEC554",
+            "dxPct": 10,
+            "dyPct": -18
+          }
+        },
+        "filename": "jump.mov-500.png"
+      },
+      {
+        "atMs": 1000,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#163565",
+          "#142232",
+          "#FEC553",
+          "#66E8CB"
+        ],
+        "composition": {
+          "bands": [
+            "#234369",
+            "#253E63",
+            "#152B4B"
+          ],
+          "detail": "左上",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 7.7,
+          "area": "左中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FDC554",
+            "dxPct": 10.5,
+            "dyPct": -15.3
+          }
+        },
+        "filename": "jump.mov-1000.png"
+      },
+      {
+        "atMs": 2000,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#91375E",
+          "#142231",
+          "#68E7C7",
+          "#FEC553",
+          "#532C48",
+          "#78596E"
+        ],
+        "composition": {
+          "bands": [
+            "#8D4466",
+            "#953C5E",
+            "#583547"
+          ],
+          "detail": "下中",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 83.1,
+          "area": "中央",
+          "possibleCut": true,
+          "shift": null
+        },
+        "filename": "jump.mov-2000.png"
+      },
+      {
+        "atMs": 3000,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#91375E",
+          "#142231",
+          "#68E7C8",
+          "#532C48",
+          "#FEC553",
+          "#775A6F"
+        ],
+        "composition": {
+          "bands": [
+            "#904E68",
+            "#96405D",
+            "#532C48"
+          ],
+          "detail": "左上",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 9.3,
+          "area": "中央",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FEC553",
+            "dxPct": 19.2,
+            "dyPct": -33.3
+          }
+        },
+        "filename": "jump.mov-3000.png"
+      },
+      {
+        "atMs": 4000,
+        "width": 160,
+        "height": 96,
+        "palette": [
+          "#91375E",
+          "#142231",
+          "#68E7C8",
+          "#FFC454",
+          "#532C48",
+          "#775A6F"
+        ],
+        "composition": {
+          "bands": [
+            "#8C4A6A",
+            "#9B455C",
+            "#532C48"
+          ],
+          "detail": "左上",
+          "opacity": 100
+        },
+        "change": {
+          "changedPct": 7.6,
+          "area": "右中",
+          "possibleCut": false,
+          "shift": {
+            "color": "#FEC553",
+            "dxPct": 8.8,
+            "dyPct": 16.6
+          }
+        },
+        "filename": "jump.mov-4000.png"
+      }
+    ],
+    "palette": [
+      "#163565",
+      "#91375E",
+      "#142232",
+      "#FEC554",
+      "#68E7C7",
+      "#532C48",
+      "#78596E"
+    ],
+    "summary": "视频 · 4000 毫秒 · 自动取帧 6 张 · 160×96 横向 · 参考色 #163565 #91375E #142232 #FEC554 #68E7C7 #532C48 #78596E",
+    "sections": [
+      {
+        "name": "画面与构图",
+        "text": "0 ms · 上中下均色 #183967 / #1F3A64 / #24344A，边缘较集中在左下，色板 #163565 #142232 #FEC554 #65E7CA\n500 ms · 上中下均色 #193B69 / #2D4363 / #152B4B，边缘较集中在左中，色板 #163565 #142232 #FDC554 #66E8CB\n1000 ms · 上中下均色 #234369 / #253E63 / #152B4B，边缘较集中在左上，色板 #163565 #142232 #FEC553 #66E8CB\n2000 ms · 上中下均色 #8D4466 / #953C5E / #583547，边缘较集中在下中，色板 #91375E #142231 #68E7C7 #FEC553 #532C48 #78596E\n3000 ms · 上中下均色 #904E68 / #96405D / #532C48，边缘较集中在左上，色板 #91375E #142231 #68E7C8 #532C48 #FEC553 #775A6F\n4000 ms · 上中下均色 #8C4A6A / #9B455C / #532C48，边缘较集中在左上，色板 #91375E #142231 #68E7C8 #FFC454 #532C48 #775A6F"
+      },
+      {
+        "name": "动作与场景变化",
+        "text": "0–500 ms · 变化中心在左中，约 8.1% 像素变化，#FEC554 色块重心向右10% 画宽、向上18% 画高\n500–1000 ms · 变化中心在左中，约 7.7% 像素变化，#FDC554 色块重心向右10.5% 画宽、向上15.3% 画高\n1000–2000 ms · 大面积变化，可能转场，约 83.1% 像素变化\n2000–3000 ms · 变化中心在中央，约 9.3% 像素变化，#FEC553 色块重心向右19.2% 画宽、向上33.3% 画高\n3000–4000 ms · 变化中心在右中，约 7.6% 像素变化，#FEC553 色块重心向右8.8% 画宽、向下16.6% 画高\n相邻采样点大面积变化的结束时刻（毫秒） 2000\n共采样 17 个时刻。变化基于缩略图比较，无法仅凭色块位移确认角色、输入动作或游戏规则。"
+      }
+    ],
+    "warnings": [],
+    "sampleCount": 17,
+    "sceneChanges": [
+      2000
+    ]
+  },
+  {
+    "id": "100,000,000 bytes",
+    "summary": "图片 · 160×96 横向 · 参考色 #163566 #142232 #FFC550 #62EACA"
+  }
+]

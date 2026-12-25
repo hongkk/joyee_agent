@@ -1,0 +1,162 @@
+/* The host owns the preview size. This drawer never covers game input. */
+.pc-playtest {
+  display: flex;
+  contain: size;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  color: #cbd5e1;
+  font-size: 12px;
+  line-height: 1.5;
+  background: #0f172a;
+  overflow: hidden;
+  font-variant-numeric: tabular-nums;
+  text-align: left;
+}
+.pc-playtest :is(button, a) {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 27px;
+  padding: 4px 6px;
+  color: #cbd5e1;
+  font-weight: 500;
+  font-size: 12px;
+  text-decoration: none;
+  border: 1px solid transparent;
+  background: transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  line-height: 1.4;
+}
+.pc-playtest :is(button:enabled, a):hover { background: #29364a; color: #f8fafc; }
+.pc-playtest :is(input, select, textarea) {
+  min-width: 0;
+  padding: 5px 6px;
+  font: inherit;
+  color: #e2e8f0;
+  background: #141f31;
+  border: 1px solid #334155;
+  border-radius: 5px;
+  color-scheme: dark;
+}
+.pc-playtest :focus-visible { outline: 2px solid #a78bfa; outline-offset: 1px; }
+.pc-playtest :is(button, input, select):disabled { opacity: .5; cursor: not-allowed; }
+.pc-playtest .pt-tabs { display: flex; gap: 10px; flex-shrink: 0; padding: 0 12px; border-bottom: 1px solid #293548; }
+.pc-playtest .pt-tabs button { min-height: 37px; padding: 6px 3px; color: #94a3b8; border-radius: 0; border-bottom: 2px solid transparent; }
+.pc-playtest .pt-tabs .pt-active { color: #c4b5fd; border-bottom-color: #8b5cf6; }
+.pc-playtest .pt-scroll { flex: 1; min-height: 0; padding: 12px; overflow: auto; scrollbar-width: thin; overscroll-behavior: contain; }
+.pc-playtest fieldset { min-inline-size: 0; border: 0; padding: 0; margin: 0; }
+.pc-playtest .pt-line { display: flex; align-items: center; gap: 5px; min-width: 0; }
+.pc-playtest .pt-wrap { flex-wrap: wrap; }
+.pc-playtest .pt-line .pt-wide { flex: 1; }
+.pc-playtest .pt-grow { min-width: 0; flex: 1; }
+.pc-playtest .pt-end { justify-content: flex-end; }
+.pc-playtest .pt-line strong, .pc-playtest .pt-report strong { font-weight: 600; color: #e2e8f0; }
+.pc-playtest .pt-line button.pt-wide { background: #1e293b; border: 1px solid #334155; }
+.pc-playtest .pt-line button.pt-wide svg { color: #f87171; }
+.pc-playtest .pt-line button.pt-primary { color: white; background: #7c3aed; }
+.pc-playtest .pt-line button.pt-primary:enabled:hover { background: #8b5cf6; }
+.pc-playtest .pt-tools { margin-top: 13px; padding-top: 8px; border-top: 1px solid #263449; gap: 2px; }
+.pc-playtest .pt-tools button { padding: 4px; color: #94a3b8; }
+.pc-playtest .pt-size { align-items: flex-end; flex-wrap: wrap; margin: 7px 0 12px; }
+.pc-playtest .pt-size label { flex: 1; min-width: 66px; display: flex; align-items: center; gap: 5px; color: #94a3b8; }
+.pc-playtest .pt-size :is(input, select) { width: 100%; }
+.pc-playtest .pt-size label:last-child { flex: .85; }
+.pc-playtest .pt-add { padding-top: 6px; }
+.pc-playtest .pt-import { padding-top: 8px; justify-content: space-between; }
+.pc-playtest .pt-import button { color: #94a3b8; }
+.pc-playtest .pt-add select { flex: 1; }
+.pc-playtest .pt-json {
+  margin-top: 8px;
+  width: 100%;
+  min-height: 215px;
+  height: 35vh;
+  line-height: 1.5;
+  font-family: ui-monospace, Consolas, monospace;
+  white-space: pre;
+  overflow: auto;
+  resize: vertical;
+}
+.pc-playtest .pt-steps { padding: 0; margin: 8px 0; list-style: none; }
+.pc-playtest .pt-steps li { background: #172235; border-radius: 6px; margin-top: 4px; }
+.pc-playtest .pt-steps li.pt-open { box-shadow: inset 0 0 0 1px #635599; }
+.pc-playtest .pt-steps li > button { width: 100%; }
+.pc-playtest .pt-steps svg { flex-shrink: 0; }
+.pc-playtest .pt-number { min-width: 19px; font-size: 11px; text-align: center; color: #94a3b8; }
+.pc-playtest .pt-coords { flex: 1; text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #94a3b8; font-size: 11px; }
+.pc-playtest .pt-fields { display: flex; flex-wrap: wrap; gap: 6px; padding: 6px 8px; }
+.pc-playtest .pt-fields label { flex: 1; min-width: 72px; }
+.pc-playtest .pt-fields label.pt-event { flex: 2; }
+.pc-playtest .pt-fields :is(input, select) { display: block; width: 100%; }
+.pc-playtest .pt-empty { color: #94a3b8; padding: 24px 8px; text-align: center; display: grid; justify-items: center; gap: 8px; }
+.pc-playtest .pt-empty strong { color: #cbd5e1; font-size: 13px; font-weight: 500; }
+.pc-playtest .pt-empty button { color: #c4b5fd; background: #2e2651; }
+.pc-playtest p { margin: 4px 0 7px; }
+.pc-playtest summary { cursor: pointer; }
+.pc-playtest .pt-help { margin-top: 14px; font-size: 11px; color: #94a3b8; }
+.pc-playtest .pt-footer { flex-shrink: 0; padding: 8px 12px 11px; background: #121e30; border-top: 1px solid #283448; }
+.pc-playtest .pt-footer > span { display: block; margin-bottom: 7px; color: #94a3b8; font-size: 11px; }
+.pc-playtest .pt-footer button { flex: 1; border-color: #334155; min-height: 32px; }
+.pc-playtest .pt-progress { padding: 8px 12px; background: #211e3b; }
+.pc-playtest .pt-progress progress { width: 100%; height: 6px; accent-color: #a78bfa; }
+.pc-playtest .pt-capturing .pt-steps li { padding: 6px 8px; color: #94a3b8; }
+.pc-playtest .pt-dot { width: 7px; height: 7px; border-radius: 50%; background: #fb7185; }
+.pc-playtest .pt-message { display: flex; align-items: center; gap: 8px; justify-content: space-between; padding: 6px 12px; background: #1e293b; overflow-wrap: anywhere; }
+.pc-playtest .pt-error { color: #fda4af; }
+.pc-playtest .pt-ok { color: #6ee7b7; }
+.pc-playtest .pt-heading { color: #94a3b8; margin-bottom: 10px; }
+.pc-playtest .pt-runs button { width: 100%; align-items: center; gap: 12px; text-align: left; padding: 8px; margin-bottom: 6px; background: #172235; }
+.pc-playtest .pt-runs img { width: 43px; height: 66px; border-radius: 4px; object-fit: contain; background: #0a111d; }
+.pc-playtest .pt-runs b, .pc-playtest .pt-runs small { display: block; color: #94a3b8; font-size: 11px; margin: 2px 0; }
+.pc-playtest .pt-runs b { color: #e2e8f0; font-weight: 500; font-size: 12px; }
+.pc-playtest .pt-runs .pt-ok { color: #6ee7b7; }
+.pc-playtest .pt-runs .pt-error { color: #fda4af; }
+.pc-playtest .pt-report { color: #94a3b8; display: grid; min-width: 0; gap: 8px; overflow-wrap: anywhere; }
+.pc-playtest .pt-report :is(video,img) { display: block; width: 100%; max-height: 260px; min-width: 0; object-fit: contain; background: #020617; border-radius: 6px; }
+.pc-playtest .pt-report a { color: #c4b5fd; }
+.pc-playtest .pt-log { list-style: none; padding: 0; margin: 8px 0; font: 11px/1.5 ui-monospace, Consolas, monospace; }
+.pc-playtest .pt-log li { display: flex; gap: 4px; padding: 2px; }
+.pc-playtest .pt-log time { color: #64748b; min-width: 76px; }
+.pc-playtest .pt-facts { display: flex; text-align: center; background: #172235; padding: 8px 0; border-radius: 6px; color: #94a3b8; }
+.pc-playtest .pt-facts > div { flex: 1; font-size: 11px; }
+.pc-playtest .pt-facts b { display: block; color: #e2e8f0; font-weight: 500; font-size: 13px; }
+.pc-playtest .pt-footer .pt-line { flex-wrap: wrap; }
+.pc-playtest .pt-footer button { min-width: max-content; }
+.pc-playtest .pt-export {
+  color: #cbd5e1;
+  background: #172235;
+  width: min(420px, calc(100vw - 24px));
+  max-height: calc(100dvh - 48px);
+  overflow: auto;
+  border: 1px solid #374761;
+  padding: 18px;
+  border-radius: 14px;
+  box-shadow: 0 12px 64px #02061799;
+}
+.pc-playtest .pt-export::backdrop { background: #0206179c; }
+.pc-playtest .pt-export form { display: grid; gap: 12px; }
+.pc-playtest .pt-export header { font-size: 15px; gap: 8px; }
+.pc-playtest .pt-export p { color: #94a3b8; margin: 0; }
+.pc-playtest .pt-export form > label { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.pc-playtest .pt-export form > label.pt-export-check { justify-content: flex-start; }
+.pc-playtest .pt-export input:not([type=checkbox]), .pc-playtest .pt-export select { width: 55%; }
+.pc-playtest .pt-video-preview { padding: 8px 12px; border-radius: 6px; background: #212f46; color: #ddd6fe; }
+.pc-playtest .pt-export .pt-end button { min-height: 32px; padding-inline: 12px; }
+:root:not(.dark) .pc-playtest { color: #475569; background: #f8fafc; }
+:root:not(.dark) .pc-playtest :is(button,a) { color: #475569; }
+:root:not(.dark) .pc-playtest :is(input,select,textarea) { color-scheme: light; background: #fff; border-color: #cbd5e1; color: #1e293b; }
+:root:not(.dark) .pc-playtest :is(button:enabled,a):hover { color: #4c1d95; background: #ede9fe; }
+:root:not(.dark) .pc-playtest .pt-tabs .pt-active { color: #6d28d9; }
+:root:not(.dark) .pc-playtest :is(.pt-tabs,.pt-tools,.pt-footer,.pt-export,.pt-footer button) { border-color: #e2e8f0; }
+:root:not(.dark) .pc-playtest :is(.pt-line strong,.pt-report strong,.pt-facts b,.pt-empty strong,.pt-runs b) { color: #1e293b; }
+:root:not(.dark) .pc-playtest :is(.pt-coords,.pt-number,.pt-help,.pt-empty,.pt-report,.pt-runs small,.pt-footer > span,.pt-export p,.pt-size label,.pt-tools button,.pt-facts) { color: #64748b; }
+:root:not(.dark) .pc-playtest :is(.pt-runs button,.pt-steps li,.pt-message,.pt-facts,.pt-video-preview,.pt-progress) { color: #475569; background: #eef2f8; }
+:root:not(.dark) .pc-playtest :is(.pt-export,.pt-footer,.pt-line button.pt-wide) { color: #475569; background: #fff; border-color: #e2e8f0; }
+:root:not(.dark) .pc-playtest :is(.pt-empty button,.pt-report a) { color: #6d28d9; background: #ede9fe; }
+:root:not(.dark) .pc-playtest .pt-line button.pt-primary { color: #fff; background: #7c3aed; }
+:root:not(.dark) .pc-playtest :is(.pt-error,.pt-runs .pt-error) { color: #be123c; }
+:root:not(.dark) .pc-playtest :is(.pt-ok,.pt-runs .pt-ok) { color: #047857; }

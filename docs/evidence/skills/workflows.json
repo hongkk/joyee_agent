@@ -1,0 +1,207 @@
+{
+  "steps": [
+    {
+      "id": "playcraft-audio-generation",
+      "action": "audio",
+      "evidence": {
+        "provider": "local",
+        "saved": 1,
+        "firstFile": "音频.wav",
+        "bytes": 70604
+      }
+    },
+    {
+      "id": "playcraft-image-generation",
+      "action": "image",
+      "evidence": {
+        "provider": "local",
+        "saved": 1,
+        "firstFile": "图片.png",
+        "bytes": 97318
+      }
+    },
+    {
+      "id": "playcraft-image-processing",
+      "action": "sprite",
+      "evidence": {
+        "provider": "local",
+        "saved": 11,
+        "firstFile": "精灵图.png",
+        "bytes": 110182
+      }
+    },
+    {
+      "id": "playcraft-model-adaptation",
+      "action": "model",
+      "evidence": {
+        "provider": "local",
+        "saved": 1,
+        "firstFile": "3D 模型.glb",
+        "bytes": 79960
+      }
+    },
+    {
+      "id": "playcraft-procedural-3d",
+      "action": "model",
+      "evidence": {
+        "provider": "local",
+        "saved": 1,
+        "firstFile": "3D 模型 (2).glb",
+        "bytes": 79912
+      }
+    },
+    {
+      "id": "playcraft-workspace-assets",
+      "action": "library",
+      "evidence": {
+        "imported": [
+          "assets/resources/playcraft/图片.png"
+        ]
+      }
+    },
+    {
+      "id": "playable-ad-pipeline",
+      "action": "pipeline",
+      "evidence": {
+        "buildId": "ffd68350976f",
+        "status": "success",
+        "files": [
+          "pc_9d7145_v1_0_0_applovin.html",
+          "pc_9d7145_v1_0_0_mintegral.zip"
+        ]
+      }
+    },
+    {
+      "id": "playable-template-guard",
+      "action": "guard",
+      "evidence": {
+        "opened": "tracking",
+        "required": 6,
+        "observed": "DISPLAYED"
+      }
+    },
+    {
+      "id": "playable-multi-language",
+      "action": "i18n",
+      "evidence": {
+        "opened": "src/theme/i18n.runtime.json5",
+        "key": "loading_title"
+      }
+    },
+    {
+      "id": "playcraft-build-optimizer",
+      "action": "export",
+      "evidence": {
+        "opened": "export",
+        "preview": [
+          {
+            "id": "applovin",
+            "bytes": 2378558
+          },
+          {
+            "id": "mintegral",
+            "bytes": 666847
+          }
+        ],
+        "deliveries": 0
+      }
+    },
+    {
+      "id": "playcraft-remix-references",
+      "action": "references",
+      "evidence": {
+        "reference": "assets/scripts/game/GameRoot.ts",
+        "skill": "Remix 工程参考",
+        "submitted": false
+      }
+    },
+    {
+      "id": "game-replica-orchestration",
+      "action": "references",
+      "evidence": {
+        "reference": "assets/scripts/game/GameRoot.ts",
+        "skill": "参考工程制作规划",
+        "submitted": false
+      }
+    },
+    {
+      "id": "playable-mini-game-conversion",
+      "action": "convert",
+      "evidence": {
+        "reference": "assets/scripts/game/GameRoot.ts",
+        "skill": "小游戏转可玩广告",
+        "submitted": false
+      }
+    },
+    {
+      "id": "playcraft-sandbox",
+      "action": "environment",
+      "evidence": {
+        "opened": "environment"
+      }
+    },
+    {
+      "id": "playcraft-skill-recommender",
+      "action": "recommend",
+      "evidence": {
+        "recommendation": "playcraft-audio-generation"
+      }
+    },
+    {
+      "id": "playcraft-video-understanding",
+      "action": "video",
+      "evidence": {
+        "samples": 8,
+        "attached": true
+      }
+    },
+    {
+      "id": "playcraft-replica-validation",
+      "action": "compare",
+      "evidence": {
+        "samples": 8,
+        "attached": true
+      }
+    },
+    {
+      "id": "playcraft-playtest-recording",
+      "action": "playtest",
+      "evidence": {
+        "runId": "6912881e8107",
+        "dryRun": true,
+        "steps": {
+          "passed": 6,
+          "total": 6
+        },
+        "endingReached": false,
+        "events": [
+          "loaded",
+          "LOADING",
+          "LOADED",
+          "DISPLAYED",
+          "playcraftInit",
+          "CHALLENGE_STARTED"
+        ],
+        "bytes": 96348,
+        "sha256": "949cea01d7480982696726a2d52c3bb958ee748b9b63043ebacc48988fc6b302"
+      }
+    },
+    {
+      "id": "playable-render-density",
+      "action": "density",
+      "evidence": {
+        "controls": "playtest viewport"
+      }
+    },
+    {
+      "id": "playable-ui-adaptation",
+      "action": "adaptation",
+      "evidence": {
+        "controls": "playtest viewport"
+      }
+    }
+  ],
+  "errors": [],
+  "modelRequests": 0,
+  "remoteMediaRequests": 0
+}

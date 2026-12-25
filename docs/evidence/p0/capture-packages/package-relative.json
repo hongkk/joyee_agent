@@ -1,0 +1,55 @@
+{
+  "width": 300,
+  "height": 400,
+  "frames": [
+    {
+      "atMs": 0,
+      "actualAtMs": 0,
+      "uniform": false,
+      "file": "package-relative-0.png",
+      "bytes": 1579,
+      "sha256": "e2220f541ec4090668cef417f9cd3850e61bc5c61f1f51975d662b122d6b38e5"
+    },
+    {
+      "atMs": 780,
+      "actualAtMs": 788,
+      "uniform": false,
+      "file": "package-relative-1.png",
+      "bytes": 1582,
+      "sha256": "320883aa8b7006e35a242dca9ada5ae38485e7a4ceadb0690c72a53764524b8f"
+    }
+  ],
+  "actions": [
+    {
+      "type": "tap",
+      "x": 0.5,
+      "y": 0.5,
+      "atMs": 350,
+      "durationMs": 110
+    }
+  ],
+  "events": [
+    {
+      "name": "pointerdown",
+      "source": "captureHost",
+      "atMs": 364
+    },
+    {
+      "name": "pointerup",
+      "source": "captureHost",
+      "atMs": 483
+    },
+    {
+      "name": "click",
+      "source": "captureHost",
+      "atMs": 483
+    },
+    {
+      "name": "playcraftRelative",
+      "source": "playcraftRelative",
+      "atMs": 483
+    }
+  ],
+  "warnings": [],
+  "pointerType": "mouse"
+}

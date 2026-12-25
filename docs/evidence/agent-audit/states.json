@@ -1,0 +1,104 @@
+{
+  "transport": "controlled",
+  "checks": [
+    "保持任务面板打开，发送参数请求后自动显示进行中",
+    "将独立工程目标预置为 0 后只读回答完成，列表和展开的独立回执都标记校验失败，文件未改",
+    "刷新仍保留失败状态，换工程后不继承其他工程的校验记录",
+    "未定义关卡的工程显示暂无法校验和原因，未冒充有效关卡",
+    "两轮只读任务未触发构建、未调用真实模型，页面无脚本异常"
+  ],
+  "cases": [
+    {
+      "status": "completed",
+      "audit": {
+        "kind": "parameters",
+        "status": "failed",
+        "summary": "1 项异常，jelly.goal 超出允许范围。",
+        "checks": [
+          {
+            "name": "参数定义",
+            "ok": true,
+            "detail": "主题声明 24 项，面板有 33 个可编辑值（含默认值）。"
+          },
+          {
+            "name": "类型与约束",
+            "ok": false,
+            "detail": "1 项异常，jelly.goal 超出允许范围。"
+          },
+          {
+            "name": "果冻参数",
+            "ok": true,
+            "detail": "目标 0 颗，步数上限 12 步。类内找到目标和步数引用。"
+          },
+          {
+            "name": "模板标记",
+            "ok": true,
+            "detail": "检测到新版果冻绑定标记。面板标记 15 项已接入，19 项未接入。实际效果需试玩。"
+          },
+          {
+            "name": "脚本候选",
+            "ok": true,
+            "detail": "扫描 4 个脚本，发现 1 个候选。同文件引用不能证明游戏已读取参数。"
+          }
+        ],
+        "sourceHash": "6eb329b362150047ad9742f86ea521f69b3199a2267a98d86706d8fea218d0a2"
+      },
+      "mode": "read"
+    },
+    {
+      "status": "completed",
+      "audit": {
+        "kind": "parameters",
+        "status": "failed",
+        "summary": "1 项异常，jelly.goal 超出允许范围。",
+        "checks": [
+          {
+            "name": "参数定义",
+            "ok": true,
+            "detail": "主题声明 24 项，面板有 33 个可编辑值（含默认值）。"
+          },
+          {
+            "name": "类型与约束",
+            "ok": false,
+            "detail": "1 项异常，jelly.goal 超出允许范围。"
+          },
+          {
+            "name": "果冻参数",
+            "ok": true,
+            "detail": "目标 0 颗，步数上限 12 步。类内找到目标和步数引用。"
+          },
+          {
+            "name": "模板标记",
+            "ok": true,
+            "detail": "检测到新版果冻绑定标记。面板标记 15 项已接入，19 项未接入。实际效果需试玩。"
+          },
+          {
+            "name": "脚本候选",
+            "ok": true,
+            "detail": "扫描 4 个脚本，发现 1 个候选。同文件引用不能证明游戏已读取参数。"
+          }
+        ],
+        "sourceHash": "6eb329b362150047ad9742f86ea521f69b3199a2267a98d86706d8fea218d0a2"
+      },
+      "mode": "read"
+    },
+    {
+      "status": "completed",
+      "audit": {
+        "kind": "level",
+        "status": "unavailable",
+        "summary": "当前工程没有可加载的关卡或编辑声明。",
+        "checks": [
+          {
+            "name": "关卡定义",
+            "ok": false,
+            "detail": "当前工程没有可加载的关卡或编辑声明。"
+          }
+        ],
+        "sourceHash": "e19d86ae9b1d0c9b06fd8ec1db4533b8af00c79cc0123f8c2962401eabd7d6d7"
+      },
+      "mode": "read"
+    }
+  ],
+  "errors": []
+}

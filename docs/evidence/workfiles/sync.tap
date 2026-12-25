@@ -1,0 +1,43 @@
+TAP version 13
+# Subtest: 独立裸仓真实推送、离线获取和快进，原有备份引用独立保留
+ok 1 - 独立裸仓真实推送、离线获取和快进，原有备份引用独立保留
+  ---
+  duration_ms: 15401.257
+  type: 'test'
+  ...
+# 原始提交 0dbb40fed12f，独立仓库快进至 28c32a0e32dc，原备份未被修改
+# Subtest: 分叉不覆盖，接收分支可人工解决冲突，合并提交可正常推送
+ok 2 - 分叉不覆盖，接收分支可人工解决冲突，合并提交可正常推送
+  ---
+  duration_ms: 16027.8028
+  type: 'test'
+  ...
+# 接收分支 incoming/51d77fb0c4e0，合并后两端一致 7b7acfcaefa4
+# Subtest: 仅接收已复核的组件版本，拒绝外部地址、并行锁、跨工程和已更改的裸仓配置
+ok 3 - 仅接收已复核的组件版本，拒绝外部地址、并行锁、跨工程和已更改的裸仓配置
+  ---
+  duration_ms: 6081.6564
+  type: 'test'
+  ...
+# Subtest: 不导入链接，不为未验证的提交创建引用，原文件与历史可用
+ok 4 - 不导入链接，不为未验证的提交创建引用，原文件与历史可用
+  ---
+  duration_ms: 6809.1549
+  type: 'test'
+  ...
+# Subtest: HTTP 导出可移植 Git bundle，可独立恢复多个已提交分支且不包含工作区草稿
+ok 5 - HTTP 导出可移植 Git bundle，可独立恢复多个已提交分支且不包含工作区草稿
+  ---
+  duration_ms: 5723.3217
+  type: 'test'
+  ...
+# bundle 共 1017759 字节，SHA-256 0a990afd7324ffbbc5c6f207de20ac441a043335eb59afdf093d2894b318bcaf，独立版本库验证并解包两个分支成功
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 50403.9046

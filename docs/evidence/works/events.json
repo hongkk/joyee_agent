@@ -1,0 +1,448 @@
+{
+  "applovin": {
+    "projectId": "b368e9099b4c",
+    "job": "dbc6351d0077",
+    "sourceHash": "f24a6def4e58859179b6d2b7ca68541088e3985bf7ca4ee6ffcdb81b3f74bb95",
+    "host": "applovin",
+    "mode": "local-simulation",
+    "capturedAt": "2026-12-23T18:44:16.960Z",
+    "currentSourceScan": {
+      "success": true,
+      "integrationType": "sdk",
+      "methods": [
+        {
+          "method": "onPlaycraftTrackingInit",
+          "found": true,
+          "required": true,
+          "description": "SDK 初始化开始"
+        },
+        {
+          "method": "onPlaycraftTrackingLoading",
+          "found": true,
+          "required": true,
+          "description": "游戏资源加载中"
+        },
+        {
+          "method": "onPlaycraftTrackingLoaded",
+          "found": true,
+          "required": true,
+          "description": "主场景就绪，用户可交互"
+        },
+        {
+          "method": "onPlaycraftChallengeStart",
+          "found": true,
+          "required": true,
+          "description": "挑战开始（首次用户交互）"
+        },
+        {
+          "method": "onPlaycraftChallengeProgress",
+          "found": true,
+          "required": false,
+          "description": "进度百分比追踪（可选）"
+        },
+        {
+          "method": "onPlaycraftChallengeSuccess",
+          "found": true,
+          "required": true,
+          "description": "游戏挑战成功"
+        },
+        {
+          "method": "onPlaycraftChallengeFinish",
+          "found": true,
+          "required": false,
+          "description": "游戏结束（可选）"
+        },
+        {
+          "method": "onPlaycraftInstall",
+          "found": true,
+          "required": true,
+          "description": "点击安装"
+        },
+        {
+          "method": "onPlaycraftRetry",
+          "found": true,
+          "required": false,
+          "description": "重试游戏（可选）"
+        },
+        {
+          "method": "onPlaycraftChallengeFailed",
+          "found": true,
+          "required": false,
+          "description": "游戏挑战失败"
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "stats": {
+        "totalFiles": 12,
+        "scannedFiles": 12,
+        "hasTrackingImport": true,
+        "hasSDKImport": true,
+        "engine": "cocos",
+        "scanRoots": [
+          "assets\\scripts"
+        ]
+      }
+    },
+    "currentSourceHash": "f24a6def4e58859179b6d2b7ca68541088e3985bf7ca4ee6ffcdb81b3f74bb95",
+    "buildScan": {
+      "success": true,
+      "integrationType": "sdk",
+      "methods": [
+        {
+          "method": "onPlaycraftTrackingInit",
+          "found": true,
+          "required": true,
+          "description": "SDK 初始化开始"
+        },
+        {
+          "method": "onPlaycraftTrackingLoading",
+          "found": true,
+          "required": true,
+          "description": "游戏资源加载中"
+        },
+        {
+          "method": "onPlaycraftTrackingLoaded",
+          "found": true,
+          "required": true,
+          "description": "主场景就绪，用户可交互"
+        },
+        {
+          "method": "onPlaycraftChallengeStart",
+          "found": true,
+          "required": true,
+          "description": "挑战开始（首次用户交互）"
+        },
+        {
+          "method": "onPlaycraftChallengeProgress",
+          "found": true,
+          "required": false,
+          "description": "进度百分比追踪（可选）"
+        },
+        {
+          "method": "onPlaycraftChallengeSuccess",
+          "found": true,
+          "required": true,
+          "description": "游戏挑战成功"
+        },
+        {
+          "method": "onPlaycraftChallengeFinish",
+          "found": true,
+          "required": false,
+          "description": "游戏结束（可选）"
+        },
+        {
+          "method": "onPlaycraftInstall",
+          "found": true,
+          "required": true,
+          "description": "点击安装"
+        },
+        {
+          "method": "onPlaycraftRetry",
+          "found": true,
+          "required": false,
+          "description": "重试游戏（可选）"
+        },
+        {
+          "method": "onPlaycraftChallengeFailed",
+          "found": true,
+          "required": false,
+          "description": "游戏挑战失败"
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "stats": {
+        "totalFiles": 12,
+        "scannedFiles": 12,
+        "hasTrackingImport": true,
+        "hasSDKImport": true,
+        "engine": "cocos",
+        "scanRoots": [
+          "assets\\scripts"
+        ]
+      }
+    },
+    "injection": {
+      "network": true,
+      "protocol": true,
+      "sdk": true,
+      "tracking": true,
+      "scene": true
+    },
+    "events": [
+      {
+        "code": "LOADING",
+        "time": 1798051449889,
+        "channel": "AppLovin"
+      },
+      {
+        "code": "LOADED",
+        "time": 1798051449889,
+        "channel": "AppLovin"
+      },
+      {
+        "code": "DISPLAYED",
+        "time": 1798051449889,
+        "channel": "AppLovin"
+      },
+      {
+        "code": "CHALLENGE_STARTED",
+        "time": 1798051451474,
+        "channel": "AppLovin"
+      },
+      {
+        "code": "CHALLENGE_PASS_25",
+        "time": 1798051452192,
+        "channel": "AppLovin"
+      },
+      {
+        "code": "CHALLENGE_PASS_50",
+        "time": 1798051453017,
+        "channel": "AppLovin"
+      },
+      {
+        "code": "CHALLENGE_PASS_75",
+        "time": 1798051453765,
+        "channel": "AppLovin"
+      },
+      {
+        "code": "CHALLENGE_SOLVED",
+        "time": 1798051455503,
+        "channel": "AppLovin"
+      },
+      {
+        "code": "ENDCARD_SHOWN",
+        "time": 1798051455966,
+        "channel": "AppLovin"
+      },
+      {
+        "code": "CTA_CLICKED",
+        "time": 1798051456643,
+        "channel": "AppLovin"
+      },
+      {
+        "code": "CHALLENGE_RETRY",
+        "time": 1798051456918,
+        "channel": "AppLovin"
+      }
+    ],
+    "hostEvents": [
+      {
+        "name": "close",
+        "time": 1798051455962
+      },
+      {
+        "name": "install",
+        "time": 1798051456646
+      }
+    ],
+    "channelIngestion": "unverified"
+  },
+  "mintegral": {
+    "projectId": "b368e9099b4c",
+    "job": "dbc6351d0077",
+    "sourceHash": "f24a6def4e58859179b6d2b7ca68541088e3985bf7ca4ee6ffcdb81b3f74bb95",
+    "host": "mintegral",
+    "mode": "local-simulation",
+    "capturedAt": "2026-12-23T18:44:25.013Z",
+    "currentSourceScan": {
+      "success": true,
+      "integrationType": "sdk",
+      "methods": [
+        {
+          "method": "onPlaycraftTrackingInit",
+          "found": true,
+          "required": true,
+          "description": "SDK 初始化开始"
+        },
+        {
+          "method": "onPlaycraftTrackingLoading",
+          "found": true,
+          "required": true,
+          "description": "游戏资源加载中"
+        },
+        {
+          "method": "onPlaycraftTrackingLoaded",
+          "found": true,
+          "required": true,
+          "description": "主场景就绪，用户可交互"
+        },
+        {
+          "method": "onPlaycraftChallengeStart",
+          "found": true,
+          "required": true,
+          "description": "挑战开始（首次用户交互）"
+        },
+        {
+          "method": "onPlaycraftChallengeProgress",
+          "found": true,
+          "required": false,
+          "description": "进度百分比追踪（可选）"
+        },
+        {
+          "method": "onPlaycraftChallengeSuccess",
+          "found": true,
+          "required": true,
+          "description": "游戏挑战成功"
+        },
+        {
+          "method": "onPlaycraftChallengeFinish",
+          "found": true,
+          "required": false,
+          "description": "游戏结束（可选）"
+        },
+        {
+          "method": "onPlaycraftInstall",
+          "found": true,
+          "required": true,
+          "description": "点击安装"
+        },
+        {
+          "method": "onPlaycraftRetry",
+          "found": true,
+          "required": false,
+          "description": "重试游戏（可选）"
+        },
+        {
+          "method": "onPlaycraftChallengeFailed",
+          "found": true,
+          "required": false,
+          "description": "游戏挑战失败"
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "stats": {
+        "totalFiles": 12,
+        "scannedFiles": 12,
+        "hasTrackingImport": true,
+        "hasSDKImport": true,
+        "engine": "cocos",
+        "scanRoots": [
+          "assets\\scripts"
+        ]
+      }
+    },
+    "currentSourceHash": "f24a6def4e58859179b6d2b7ca68541088e3985bf7ca4ee6ffcdb81b3f74bb95",
+    "buildScan": {
+      "success": true,
+      "integrationType": "sdk",
+      "methods": [
+        {
+          "method": "onPlaycraftTrackingInit",
+          "found": true,
+          "required": true,
+          "description": "SDK 初始化开始"
+        },
+        {
+          "method": "onPlaycraftTrackingLoading",
+          "found": true,
+          "required": true,
+          "description": "游戏资源加载中"
+        },
+        {
+          "method": "onPlaycraftTrackingLoaded",
+          "found": true,
+          "required": true,
+          "description": "主场景就绪，用户可交互"
+        },
+        {
+          "method": "onPlaycraftChallengeStart",
+          "found": true,
+          "required": true,
+          "description": "挑战开始（首次用户交互）"
+        },
+        {
+          "method": "onPlaycraftChallengeProgress",
+          "found": true,
+          "required": false,
+          "description": "进度百分比追踪（可选）"
+        },
+        {
+          "method": "onPlaycraftChallengeSuccess",
+          "found": true,
+          "required": true,
+          "description": "游戏挑战成功"
+        },
+        {
+          "method": "onPlaycraftChallengeFinish",
+          "found": true,
+          "required": false,
+          "description": "游戏结束（可选）"
+        },
+        {
+          "method": "onPlaycraftInstall",
+          "found": true,
+          "required": true,
+          "description": "点击安装"
+        },
+        {
+          "method": "onPlaycraftRetry",
+          "found": true,
+          "required": false,
+          "description": "重试游戏（可选）"
+        },
+        {
+          "method": "onPlaycraftChallengeFailed",
+          "found": true,
+          "required": false,
+          "description": "游戏挑战失败"
+        }
+      ],
+      "errors": [],
+      "warnings": [],
+      "stats": {
+        "totalFiles": 12,
+        "scannedFiles": 12,
+        "hasTrackingImport": true,
+        "hasSDKImport": true,
+        "engine": "cocos",
+        "scanRoots": [
+          "assets\\scripts"
+        ]
+      }
+    },
+    "injection": {
+      "network": true,
+      "protocol": true,
+      "sdk": true,
+      "tracking": true,
+      "scene": true
+    },
+    "events": [
+      {
+        "code": "action1",
+        "time": 1798051458085,
+        "channel": "Mintegral"
+      },
+      {
+        "code": "action2",
+        "time": 1798051459111,
+        "channel": "Mintegral"
+      },
+      {
+        "code": "action3",
+        "time": 1798051464251,
+        "channel": "Mintegral"
+      },
+      {
+        "code": "action5",
+        "time": 1798051464257,
+        "channel": "Mintegral"
+      },
+      {
+        "code": "action4",
+        "time": 1798051464829,
+        "channel": "Mintegral"
+      }
+    ],
+    "hostEvents": [
+      {
+        "name": "install",
+        "time": 1798051464834
+      }
+    ],
+    "channelIngestion": "unverified"
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "scope": "Chat UI with local event fixtures. Does not exercise real Codex or remote PlayCraft.",
+  "when": "2026-12-24T04:32:56.871Z",
+  "results": [
+    {
+      "name": "01 已有会话、原图尺寸、输入框可见",
+      "pass": true
+    },
+    {
+      "name": "02 项目与会话搜索、跨项目选择",
+      "pass": true
+    },
+    {
+      "name": "03 此项目新对话与原站起始提示",
+      "pass": true
+    },
+    {
+      "name": "04 中文输入法、Shift+Enter 与快捷键",
+      "pass": true
+    },
+    {
+      "name": "05 选择真实接口公布的模型与强度",
+      "pass": true
+    },
+    {
+      "name": "06 只读权限",
+      "pass": true
+    },
+    {
+      "name": "07 @ 文件键盘选择、固定上下文",
+      "pass": true
+    },
+    {
+      "name": "08 技能搜索与停用条目过滤、版本锁",
+      "pass": true
+    },
+    {
+      "name": "09 引用当前工程的对话摘要",
+      "pass": true
+    },
+    {
+      "name": "10 添加附件与组件重挂载恢复",
+      "pass": true
+    },
+    {
+      "name": "11 提交失败保留草稿、相同请求编号重试",
+      "pass": true
+    },
+    {
+      "name": "12 增量活动和答案、隐私、Markdown 链接和代码",
+      "pass": true
+    },
+    {
+      "name": "13 执行中补充携带原回合 ID",
+      "pass": true
+    },
+    {
+      "name": "14 执行中恢复、停止与重试",
+      "pass": true
+    },
+    {
+      "name": "15 拒绝修改审批",
+      "pass": true
+    },
+    {
+      "name": "16 结构化问题、阻止空回答、选项与自由回答",
+      "pass": true
+    },
+    {
+      "name": "17 差异、检查点恢复与旧预览说明",
+      "pass": true
+    },
+    {
+      "name": "18 反馈保存在本机、从回复分支",
+      "pass": true
+    },
+    {
+      "name": "19 文件预览指定行附加、会话草稿隔离",
+      "pass": true
+    },
+    {
+      "name": "20 指令 /plan、计划只读、恢复执行模式",
+      "pass": true
+    },
+    {
+      "name": "21 /compact 与 /review 只读审查",
+      "pass": true
+    },
+    {
+      "name": "22 技能版本变化禁止提交",
+      "pass": true
+    },
+    {
+      "name": "23 文件类型和体积超限错误",
+      "pass": true
+    },
+    {
+      "name": "24 模型不可用时阻止发送",
+      "pass": true
+    },
+    {
+      "name": "25 重命名、归档和记录下载",
+      "pass": true
+    },
+    {
+      "name": "26 窄窗口与较矮窗口保持首屏可操作",
+      "pass": true
+    },
+    {
+      "name": "27 多轮导航、处理时间、键盘跳转与提示",
+      "pass": true
+    },
+    {
+      "name": "28 顶部新标签与附件菜单顺序、云盘本机替代说明",
+      "pass": true
+    },
+    {
+      "name": "29 其他会话占用与断线期间阻止误发、保留草稿",
+      "pass": true
+    },
+    {
+      "name": "30 Ctrl+Enter 发送、Enter 换行和重复按键",
+      "pass": true
+    },
+    {
+      "name": "31 粘贴图片、拖入文本、附件预览、移除和敏感文件跳过",
+      "pass": true
+    },
+    {
+      "name": "32 计划和审批后警告、试玩记录卡片跳转",
+      "pass": true
+    },
+    {
+      "name": "33 每轮上下文限制、输入字数超限保留全文",
+      "pass": true
+    },
+    {
+      "name": "34 分支审查传入选定基准分支和真实补丁附件字段",
+      "pass": true
+    },
+    {
+      "name": "35 首次发言自动建会话、快速重载回执去重",
+      "pass": true
+    },
+    {
+      "name": "36 空会话快速引用文件和技能、切换中英界面",
+      "pass": true
+    },
+    {
+      "name": "37 目录拖放按文件处理，隐藏目录和私有配置不进入附件",
+      "pass": true
+    },
+    {
+      "name": "38 反复失败建议换会话，草稿和原记录均保留",
+      "pass": true
+    },
+    {
+      "name": "39 服务端明确拒绝请求时不显示待确认，保留草稿并允许修正",
+      "pass": true
+    },
+    {
+      "name": "40 图片与只支持文本的模型不兼容时提供替代并阻止提交",
+      "pass": true
+    },
+    {
+      "name": "41 补充要求回执丢失，重载后按回合和请求编号恢复",
+      "pass": true
+    },
+    {
+      "name": "42 粘贴长文本时保留完整草稿和替换范围",
+      "pass": true
+    },
+    {
+      "name": "43 重复引用 Remix 按名称和内容去重，保留同名不同内容的文件",
+      "pass": true
+    },
+    {
+      "name": "44 工程附带的长描述首行可读，在矮窗口可滚动",
+      "pass": true
+    },
+    {
+      "name": "45 Ctrl+K 搜索、输入法、空结果快捷操作和键盘焦点恢复",
+      "pass": true
+    },
+    {
+      "name": "46 搜索加载失败时显示缓存结果，允许原地重试和继续检索",
+      "pass": true
+    },
+    {
+      "name": "47 权限三档、高亮标识和模型二级菜单左右方向键、Esc 返回",
+      "pass": true
+    },
+    {
+      "name": "48 模型列表载入期间可见进度，打开的菜单自动显示检测结果",
+      "pass": true
+    },
+    {
+      "name": "49 本机建议在空白草稿出现，中文输入法和 Shift+Tab 保持原有行为",
+      "pass": true
+    },
+    {
+      "name": "50 建议来源、Esc 关闭、手动填入和存在上下文时的正常占位符",
+      "pass": true
+    },
+    {
+      "name": "51 发送状态阻止重复点击，网络失败保留草稿并说明本机连接问题",
+      "pass": true
+    },
+    {
+      "name": "52 失败原因分级提示、原始信息可展开和未知错误保真",
+      "pass": true
+    },
+    {
+      "name": "53 上下文悬浮显示用量、剩余数和接近上限的提示",
+      "pass": true
+    },
+    {
+      "name": "54 受控听写只请求本机语言包，取消恢复原稿，结束仅写入草稿",
+      "pass": true
+    },
+    {
+      "name": "55 受控听写拒绝麦克风、空白和跨会话迟到回调均不发送",
+      "pass": true
+    },
+    {
+      "name": "56 明确点击结束听写并发送只提交一次，包含识别的最终文本",
+      "pass": true
+    },
+    {
+      "name": "57 切换英文搜索、权限、推理强度，保留原始中文对话",
+      "pass": true
+    },
+    {
+      "name": "58 英文文件预览、差异、审查、快捷键和源码下载弹窗",
+      "pass": true
+    },
+    {
+      "name": "59 取消等待中的听写请求后，迟到的语言包检测结果不启动麦克风",
+      "pass": true
+    },
+    {
+      "name": "60 页面无未处理错误与外部请求",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "screenshots": [
+    "session-desktop.png",
+    "empty-desktop.png",
+    "skill-picker.png",
+    "approval.png",
+    "narrow.png",
+    "attachment-menu.png",
+    "cause.png",
+    "speech.png"
+  ]
+}

@@ -1,0 +1,240 @@
+[
+  {
+    "group": "Agent",
+    "ref": "home-hq",
+    "label": "已有会话",
+    "detail": "收起右侧后输入框宽 1024 像素。原站项目名称与消息已遮盖。本机使用实际只读问答，模型与用量由当前账号提供。",
+    "path": "shell/home-hq.png"
+  },
+  {
+    "group": "Agent",
+    "ref": "project-menu",
+    "label": "项目菜单",
+    "detail": "保留项目操作顺序。归档可以从本机项目列表恢复。",
+    "path": "shell/project-menu.png"
+  },
+  {
+    "group": "Agent",
+    "ref": "new-project-panel",
+    "label": "新建项目",
+    "detail": "原站工作区信息改为本机保存说明。可创建基础模板、示例和已有工程副本。",
+    "path": "shell/new-project.png"
+  },
+  {
+    "group": "Agent",
+    "ref": "attach",
+    "label": "附件与工作模式",
+    "detail": "可引入本机文件和素材库，团队云盘需使用已同步文件。",
+    "path": "shell/attach.png"
+  },
+  {
+    "group": "Agent",
+    "ref": "attach-bottom",
+    "label": "上下文菜单尾部",
+    "detail": "滚至底部查看压缩和上下文。百分比按当前对话估算，实际可用上下文以模型返回为准。",
+    "path": "shell/attach-bottom.png"
+  },
+  {
+    "group": "Agent",
+    "ref": "permission-panel",
+    "label": "修改权限",
+    "detail": "沿用三级选择，本机文案明确只读、确认和自动执行范围。",
+    "path": "shell/permission-panel.png"
+  },
+  {
+    "group": "Agent",
+    "ref": "model-popup",
+    "label": "模型与推理强度",
+    "detail": "两行菜单进入二级选择。显示本机实际模型目录，值可能和原站不同。",
+    "path": "shell/model-popup.png"
+  },
+  {
+    "group": "Agent",
+    "ref": "tab-select",
+    "label": "打开作品工具",
+    "detail": "原站入口顺序保留，在列表末尾增加本机工具。可滚动或用方向键查看。",
+    "path": "shell/tab-select.png"
+  },
+  {
+    "group": "设置",
+    "ref": "settings-info",
+    "label": "基本信息",
+    "detail": "相同尺寸对照。原站身份信息已遮盖，本机多出源码下载和配置入口。",
+    "path": "shell/settings-info.png"
+  },
+  {
+    "group": "设置",
+    "ref": "settings-tools",
+    "label": "工具配置",
+    "detail": "两个管理入口保留。MCP 限已登记服务，权限说明有变化。",
+    "path": "shell/settings-tools.png"
+  },
+  {
+    "group": "设置",
+    "ref": "settings-runtime",
+    "label": "运行与资源",
+    "detail": "本机 CPU、内存及磁盘数据随运行状态变化。连接状态表示实际可用的本机服务。",
+    "path": "shell/settings-runtime.png"
+  },
+  {
+    "group": "设置",
+    "ref": "settings-more",
+    "label": "管理",
+    "detail": "采用可恢复归档，增加启动示例和本机构建缓存管理。",
+    "path": "shell/settings-more.png"
+  },
+  {
+    "group": "设置",
+    "ref": "env-main",
+    "label": "环境概览",
+    "detail": "使用本机工作区和组件版本。没有云端租约。",
+    "path": "shell/env-main.png"
+  },
+  {
+    "group": "设置",
+    "ref": "env-connect",
+    "label": "连接与诊断",
+    "detail": "本机诊断显示实际连接与目录可用性。站点账号字段已遮盖。",
+    "path": "shell/env-connect.png"
+  },
+  {
+    "group": "设置",
+    "ref": "env-resources",
+    "label": "资源使用",
+    "detail": "本机数据为整个计算机的采样结果，不表示独立沙箱占用。",
+    "path": "shell/env-resources.png"
+  },
+  {
+    "group": "设置",
+    "ref": "skills-panel",
+    "label": "技能管理",
+    "detail": "原站 16 个摘要已对齐。内容为本地实现，启停和安装状态按项目保存。",
+    "path": "skills/portal-manager.png"
+  },
+  {
+    "group": "作品",
+    "ref": "dist-panel",
+    "label": "产物",
+    "detail": "对比无当前产物的框架。已有版本可选择、下载或启动，云端存储由本机替代。",
+    "path": "shell/dist-panel.png"
+  },
+  {
+    "group": "作品",
+    "ref": "batch",
+    "label": "批量导出",
+    "detail": "保留页面结构和渠道选择，任务与处理结果由本机服务提供。",
+    "path": "shell/batch.png"
+  },
+  {
+    "group": "作品",
+    "ref": "delivery",
+    "label": "交付",
+    "detail": "渠道规则使用 Cocos 分支，分项记录结果。压缩、混淆和商店链接需实际导出验证。",
+    "path": "shell/delivery.png"
+  },
+  {
+    "group": "作品",
+    "ref": "files",
+    "label": "资产",
+    "detail": "目录入口与分栏按原图。文件清单、缩略图、编辑器状态由当前工程决定。",
+    "path": "shell/files.png"
+  },
+  {
+    "group": "作品",
+    "ref": "git",
+    "label": "版本",
+    "detail": "左侧变更区与空态对照。本机增加独立仓、导入与备份入口。",
+    "path": "shell/git.png"
+  },
+  {
+    "group": "作品",
+    "ref": "params",
+    "label": "调整参数",
+    "detail": "对照未初始化状态。当前工程的主题和参数声明决定可编辑项。",
+    "path": "shell/params.png"
+  },
+  {
+    "group": "作品",
+    "ref": "levels",
+    "label": "关卡与场景",
+    "detail": "对照空态和初始化引导。原生示例的棋盘和三维编辑见专项报告。",
+    "path": "shell/levels.png"
+  },
+  {
+    "group": "作品",
+    "ref": "aigc",
+    "label": "新建 AIGC",
+    "detail": "保留六个媒体分类和筛选。作业查询范围为本机，外部服务需单独接入。",
+    "path": "shell/aigc.png"
+  },
+  {
+    "group": "作品",
+    "ref": "tasks",
+    "label": "任务",
+    "detail": "表格和筛选可用，构建、会话和试玩来源为本机。原站任务记录不导入。",
+    "path": "shell/tasks.png"
+  },
+  {
+    "group": "工作区",
+    "ref": "inspiration-full",
+    "label": "灵感",
+    "detail": "原站内容已遮盖。展示本机素材和模板，可搜索和引入，缺少原站内容流。",
+    "path": "pages/inspiration-2552.png"
+  },
+  {
+    "group": "工作区",
+    "ref": "gallery-full",
+    "label": "Remix 画廊",
+    "detail": "对照画廊空态。筛选栏、面板、图标和按钮位置已核对。本机示例有果冻和月港，未连接原站团队目录。",
+    "path": "pages/gallery-empty-2552.png"
+  },
+  {
+    "group": "工作区",
+    "ref": "docs-full",
+    "label": "文档",
+    "detail": "原站入口和卡片布局对应本机材料，不随原站文档同步。",
+    "path": "pages/docs-2552.png"
+  },
+  {
+    "group": "工作区",
+    "ref": "remix-full",
+    "label": "我的 Remixes",
+    "detail": "本机项目与测试副本代替账号作品，原站封面和标题已遮盖。",
+    "path": "pages/remixes-2552.png"
+  },
+  {
+    "group": "工作区",
+    "ref": "playables-full",
+    "label": "我的 Playables",
+    "detail": "本机实际导出 11 批，首屏显示 10 批，第一批展开。原站内容已遮盖，原站两条失败记录的行高与本机成功记录有差别。",
+    "path": "pages/playables-groups-2552.png"
+  },
+  {
+    "group": "工作区",
+    "ref": "library-full",
+    "label": "素材库",
+    "detail": "保留筛选和素材网格。本机用独立上传资料，容量统计取自本机。",
+    "path": "shell/library-full.png"
+  },
+  {
+    "group": "工作区",
+    "ref": "library-image",
+    "label": "图片工作室",
+    "detail": "控制区保留原尺寸。增加本机 Codex 设计与预览，使用图层绘制或本机预设。",
+    "path": "shell/library-image.png"
+  },
+  {
+    "group": "工作区",
+    "ref": "library-audio",
+    "label": "音频工作室",
+    "detail": "分开音效和音乐。本机可预听、编排音符和导出设计稿。",
+    "path": "shell/library-audio.png"
+  },
+  {
+    "group": "工作区",
+    "ref": "feedback-full",
+    "label": "我的反馈",
+    "detail": "反馈可在本机提交、追问、导出和重新打开，尚未投递至在线客服。",
+    "path": "pages/feedback-2552.png"
+  }
+]

@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-23T20:38:20.478Z",
+  "node": "v24.20.0",
+  "checks": [
+    {
+      "name": "R01 真实 Jelly 工程、两个分支、本地备份引用和独立裸仓",
+      "result": "pass"
+    },
+    {
+      "name": "R02 15 步的提交、18 步的暂存、19 步的工作树、未跟踪文件和回收站",
+      "result": "pass"
+    },
+    {
+      "name": "R03 隔离应用完整备份、清单逐条核对和命令行检查",
+      "result": "pass"
+    },
+    {
+      "name": "R04 临时源目录不可用时，从恢复副本读取完整提交、分支、暂存、草稿和裸仓",
+      "result": "pass"
+    },
+    {
+      "name": "R05 暂存与草稿独立提交，恢复副本切换两个分支并更新本机独立裸仓",
+      "result": "pass"
+    },
+    {
+      "name": "R06 只在恢复副本的本机裸仓生成新版本，实际获取、复核、快进拉取",
+      "result": "pass"
+    },
+    {
+      "name": "R07 两个检查点、二进制素材、处理历史、回收站均能在新目录使用",
+      "result": "pass"
+    },
+    {
+      "name": "R08 复查源数据及备份字节均未改变，指定编号再次恢复也写入不同新目录",
+      "result": "pass"
+    },
+    {
+      "name": "R09 真实 Git 操作锁持有期间拒绝备份，先前备份可用且副本没有遗留锁",
+      "result": "pass"
+    }
+  ],
+  "scriptSha256": "e2b1bee701902cb88a9cd6b66d07034d51bfd574aaabe571292b4187104907f4",
+  "gitVersion": "git version 2.55.0.windows.5",
+  "before": {
+    "sourceHash": "dbfb892bf91655f389e1c42496e939714cba580f8d73de2c02b7897810114bed",
+    "head": "dfc237f06603bd91f7ca7d8c31868e97f4fa476c",
+    "branch": "feature/recovery",
+    "branches": [
+      "feature/recovery",
+      "main"
+    ],
+    "backup": "dfc237f06603bd91f7ca7d8c31868e97f4fa476c",
+    "remoteHead": "dfc237f06603bd91f7ca7d8c31868e97f4fa476c",
+    "trackingHead": "dfc237f06603bd91f7ca7d8c31868e97f4fa476c",
+    "staged": [
+      {
+        "path": "assets/scripts/game/JellyBoard.ts",
+        "status": "M",
+        "staged": true
+      }
+    ],
+    "changes": [
+      {
+        "path": "assets/scripts/game/JellyBoard.ts",
+        "status": "M",
+        "staged": false
+      },
+      {
+        "path": "assets/resources/恢复说明.txt",
+        "status": "?",
+        "staged": false
+      }
+    ],
+    "commits": [
+      "744cbc88cfbbe788ef3788602899fdad91272665",
+      "dfc237f06603bd91f7ca7d8c31868e97f4fa476c"
+    ],
+    "checkpoints": [
+      "42102e4702c3",
+      "5c630bae7cd2",
+      "97577808caa0",
+      "a13f6ade5210",
+      "d26ba0d3b797",
+      "d3685e6fdb07"
+    ],
+    "indexHash": "93dfa58be4bc50497f8b7dd8b76f9161aabfca496d531f9e5a24f4766bb3c71c",
+    "workingHash": "691a653521ba62254de6197ef9d8424c27b629c3baf5a91fb0640d64f51f697f",
+    "draftHash": "5916e6697d5e83431fcd65a94576557e17e2498178d07b6ee3e1b919ab817810",
+    "assetHash": "7a2a605c8615bcee691d8522ae2fba814bd3ad181d0c69f076f674a316ae72d3",
+    "trash": [
+      "d26ba0d3b797"
+    ]
+  },
+  "lock": {
+    "activeLockRejected": true,
+    "statusRejected": true,
+    "inventoryRejected": true,
+    "reason": "版本库正在使用，请等本机 Git 操作完成后再备份。",
+    "previousBackupKept": true
+  },
+  "archive": {
+    "id": "20261223T203831436Z-a284381e3b28",
+    "files": 387,
+    "bytes": 6730405,
+    "projects": 1,
+    "manifestSha256": "57893334dad190d870f9e03a90688d176f1a6e18a761015db2be57b3db4b9878",
+    "explicitCheck": true,
+    "applicationRootIsolated": true
+  },
+  "copiedFilesContainingSourcePath": [],
+  "restored": {
+    "allFilesAndHashesMatch": true,
+    "sourceOffline": true,
+    "projectId": "8d89dfb5516a",
+    "historyMatches": true,
+    "indexMatches": true,
+    "dirtyWorktreeMatches": true,
+    "sameCheckpoints": 6,
+    "noConfiguredRemote": true,
+    "independentRepositoryPaths": true
+  },
+  "sync": {
+    "initialHead": "dfc237f06603bd91f7ca7d8c31868e97f4fa476c",
+    "restoredPush": "8007d4f2047328848117a2c5397c39ec543e3d33",
+    "restoredFastForward": "8d02c343f2ff490115a8bca3b43214f6dea417a8"
+  },
+  "restoreActions": {
+    "committedCheckpoint": "d3685e6fdb07",
+    "draftCheckpoint": "97577808caa0",
+    "committedSourceHash": "be8a9f08de2311808a3e70c6e19af4fbedffe8c527db0b54377127802f2be1ee",
+    "draftSourceHash": "dbfb892bf91655f389e1c42496e939714cba580f8d73de2c02b7897810114bed",
+    "binaryRestored": true,
+    "trashRestored": true
+  },
+  "isolation": {
+    "sourceRecreated": false,
+    "sourceUnchanged": true,
+    "archiveUnchanged": true,
+    "secondRestoreIndependent": true,
+    "checkedManifestFiles": 387
+  },
+  "elapsedMs": 29892,
+  "total": 9
+}

@@ -1,0 +1,280 @@
+[
+  {
+    "kind": "html",
+    "project": "be758b0aee70",
+    "turn": "57a4a54c7572",
+    "model": "gpt-6.3-astra",
+    "input": "lantern.html",
+    "inputHash": "86fc2d57bd3f664bc465d766160dfc2f388049e1e9deb57198024826eb20910e",
+    "prompt": "这是我自己编写的 HTML 小游戏。请先用 read_reference 查看游戏交互逻辑，并结合所附画面，在当前空白 Cocos 工程里完整重建。尽量还原布局、文案、配色和输入区域。要能开始、成功、失败、重试、下载。保留 SDK，使用 Cocos 原生节点绘制，不要嵌入 HTML、使用截图或加入声音。请直接实施并编译，自动对比由工作台按时间轴完成。",
+    "referenceOptions": {
+      "primaryId": "0e20b4b41b75",
+      "compare": true,
+      "iterations": 1,
+      "target": 99,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.76,
+          "atMs": 350
+        },
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.5,
+          "atMs": 1150
+        },
+        {
+          "type": "drag",
+          "x": 0.28,
+          "y": 0.55,
+          "atMs": 2000,
+          "toX": 0.72,
+          "toY": 0.5,
+          "durationMs": 350
+        }
+      ],
+      "times": [
+        0,
+        780,
+        1580,
+        2670
+      ]
+    },
+    "commit": "82898b58a71ede49178bb7066021dae2e0858b8f",
+    "versions": [
+      {
+        "jobId": "6fbb0b4101cc",
+        "folder": "html/v1",
+        "sourceHash": "ddeffc3061eb7024aaf0330549bd1775a12d88d1559a9df8fcdff6dc2e43e6a4",
+        "previewHash": "af618043af490295e3b020fee9c621de12bc2a2bf40140c0ae66c2192a124aad",
+        "sourceZipHash": "d02a639b4b48a3b8111439e55ba36afb9c1c5426a64ac4347d35f620c11243db",
+        "score": 90.57,
+        "frames": 4,
+        "gitTurnCommit": "82898b58a71ede49178bb7066021dae2e0858b8f"
+      },
+      {
+        "jobId": "6d84c7c6b3c5",
+        "folder": "html/v2",
+        "sourceHash": "0bb933176c2acbab67d024e9e569bc02b55f43be9f545274e9c66112e077ac0f",
+        "previewHash": "09805019e512527a5dff3d6ea443958c4738b936e19832825d81f7328baf0dd3",
+        "sourceZipHash": "49b1ab3207109fe114506c3ed079be878a1870a8e8fb8f8e7793e23f28509896",
+        "score": 97.14,
+        "frames": 4,
+        "gitCommit": "82898b58a71ede49178bb7066021dae2e0858b8f",
+        "gitTurnCommit": "82898b58a71ede49178bb7066021dae2e0858b8f"
+      }
+    ]
+  },
+  {
+    "kind": "image",
+    "project": "d1dd12a38163",
+    "turn": "61e6808731c6",
+    "model": "gpt-6.3-astra",
+    "input": "lantern.png",
+    "inputHash": "f7da32bf8eff93dbe5e973a6ae38230b2e7107471c90d6e294d3da1b074cfd9a",
+    "prompt": "请在当前空白 Cocos 工程里重建我原创的游戏首屏图片，按画面推断布局。点击开始后，中间出现三盏灯，金灯获胜，红灯失败。尽量还原布局、文案、配色和操作区域。要能开始、成功、失败、重试和下载。重试直接回选灯，底部独立下载按钮。保留 SDK，使用 Cocos 原生节点绘制，不要把整张图或视频当游戏，不加声音。请直接实施并编译，自动对比由工作台完成。",
+    "referenceOptions": {
+      "primaryId": "61d86a2a4fe8",
+      "compare": true,
+      "iterations": 1,
+      "target": 99,
+      "actions": [],
+      "times": [
+        0
+      ]
+    },
+    "commit": "fe4b0b28b70cdba9673d0ac8b82dfac7d1895477",
+    "versions": [
+      {
+        "jobId": "31f50371f124",
+        "folder": "image/v1",
+        "sourceHash": "5fd76f687f39ee8ff990177da28389159dbeaddf409e85dcc1f0760f102e8f2b",
+        "previewHash": "3a73a953d54f726db4f2dd3e5cf9e8d277073b74aa71f2099b08fa7f7c82247d",
+        "sourceZipHash": "25b7289d93b8046b520f566ec797217a3d60debc4ab3322a8aff5d7aa742f5d3",
+        "score": 96.37,
+        "frames": 1,
+        "gitTurnCommit": "fe4b0b28b70cdba9673d0ac8b82dfac7d1895477"
+      },
+      {
+        "jobId": "8f02f2790fc9",
+        "folder": "image/v2",
+        "sourceHash": "28649f1fa1c1e31e1bed51e76c99b33d5e0e945b3f8a6576b336fd18e0d615bf",
+        "previewHash": "4b16d8cb10ba561095ab00ddbaf2bf8ebbdcd4953fe6d637aca7f23c54f649c9",
+        "sourceZipHash": "f462aeec6752ab1f2846069dc29108cd0b46fd4f89bfdc0fa94845ebe44b2194",
+        "score": 94.55,
+        "frames": 1,
+        "gitCommit": "fe4b0b28b70cdba9673d0ac8b82dfac7d1895477",
+        "gitTurnCommit": "fe4b0b28b70cdba9673d0ac8b82dfac7d1895477"
+      }
+    ]
+  },
+  {
+    "kind": "video",
+    "project": "43c6b620f9bc",
+    "turn": "e6aa1b8278cd",
+    "model": "gpt-6.3-astra",
+    "input": "lantern.mp4",
+    "inputHash": "5675305f8af9322cb7227d406b95d7a331727ab3d717fe94f60f841dde901256",
+    "prompt": "请在当前空白 Cocos 工程里重建我原创的无声试玩录像，按提供的时间帧和点击位置推断状态。尽量还原布局、文案、配色和操作区域。要能开始、成功、失败、重试和下载。重试直接回选灯，底部独立下载按钮。保留 SDK，使用 Cocos 原生节点绘制，不要把整张图或视频当游戏，不加声音。请直接实施并编译，自动对比由工作台完成。",
+    "referenceOptions": {
+      "primaryId": "cdb6c0bc37f0",
+      "compare": true,
+      "iterations": 1,
+      "target": 99,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.76,
+          "atMs": 400
+        },
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.5,
+          "atMs": 1300
+        },
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.76,
+          "atMs": 2200
+        },
+        {
+          "type": "tap",
+          "x": 0.198,
+          "y": 0.5,
+          "atMs": 3100
+        },
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.875,
+          "atMs": 4000
+        },
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.76,
+          "atMs": 4900
+        }
+      ],
+      "times": [
+        0,
+        850,
+        1750,
+        2650,
+        3550,
+        4450,
+        5350
+      ]
+    },
+    "commit": "aad16f73a95119dd9820ba51cb835f8f1f1492f1",
+    "versions": [
+      {
+        "jobId": "796b7e85e0b5",
+        "folder": "video/v1",
+        "sourceHash": "13266301855729c549c286eae32a4b64bb7437ac1b0cef61c089dddc9dfe17f8",
+        "previewHash": "301114de5de7007f207fae76bec80d626bc2624b067a297c0a1871f5af26ee04",
+        "sourceZipHash": "ae63281e9aac5e9ad377fa3d1c9096282b486b6f28582d7dd5b6f931afd87072",
+        "score": 94.38,
+        "frames": 7,
+        "gitTurnCommit": "aad16f73a95119dd9820ba51cb835f8f1f1492f1"
+      },
+      {
+        "jobId": "7f66d6dc04b9",
+        "folder": "video/v2",
+        "sourceHash": "7b49bba45cbc885798094df1a47189f143378c6133e43f69d06e10b5fed675d6",
+        "previewHash": "fe13ba86daa6c7b831e57bb54218e90cdd420db8d2293f33435261b6e36726a5",
+        "sourceZipHash": "06990fd4a1de3ab967f58c8481af8074f9eb034c57546bf3422187980f23f9f0",
+        "score": 95.17,
+        "frames": 7,
+        "gitCommit": "aad16f73a95119dd9820ba51cb835f8f1f1492f1",
+        "gitTurnCommit": "aad16f73a95119dd9820ba51cb835f8f1f1492f1"
+      }
+    ]
+  },
+  {
+    "kind": "inferred",
+    "project": "dca719bf5a4a",
+    "turn": "c1852925a74b",
+    "model": "gpt-6.3-astra",
+    "input": "lantern.mp4",
+    "inputHash": "5675305f8af9322cb7227d406b95d7a331727ab3d717fe94f60f841dde901256",
+    "prompt": "请在当前空白 Cocos 工程里重建我原创的无声试玩录像。请根据视频自己推断各种状态与操作，给出可用于复测的操作时间轴。尽量还原布局、文案、配色和操作区域。要能开始、成功、失败、重试和下载。重试直接回选灯，底部独立下载按钮。保留 SDK，使用 Cocos 原生节点绘制，不要把整张图或视频当游戏，不加声音。请直接实施并编译，自动对比由工作台完成。",
+    "referenceOptions": {
+      "primaryId": "45c0add92687",
+      "compare": true,
+      "iterations": 1,
+      "target": 99,
+      "actions": [
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.76,
+          "atMs": 250
+        },
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.5,
+          "atMs": 1050
+        },
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.76,
+          "atMs": 1850
+        },
+        {
+          "type": "tap",
+          "x": 0.198,
+          "y": 0.5,
+          "atMs": 2750
+        },
+        {
+          "type": "tap",
+          "x": 0.5,
+          "y": 0.76,
+          "atMs": 4100
+        }
+      ],
+      "times": [
+        0,
+        500,
+        1500,
+        2250,
+        3250,
+        5000,
+        7000
+      ],
+      "actionSource": "model"
+    },
+    "commit": "29efb756403ea04949bba5586acc80e56b4cacfb",
+    "versions": [
+      {
+        "jobId": "fe4447ba3ea4",
+        "folder": "inferred/v1",
+        "sourceHash": "1dd672aa0d5a0401ffcbe53d22b3116383447e924300fb4019c6682aa56a1f8b",
+        "previewHash": "90e54ae5a60b73bf09d254c3aa03b4a81d1b434008c02d3efa9bfb259f88fa11",
+        "sourceZipHash": "30de430f20340b8c7a037899c444ebb70a4fb3ac7fb324c09e4c29c35f9f5465",
+        "score": 95.24,
+        "frames": 7,
+        "gitTurnCommit": "29efb756403ea04949bba5586acc80e56b4cacfb"
+      },
+      {
+        "jobId": "91bf85ff5ab6",
+        "folder": "inferred/v2",
+        "sourceHash": "b3a08470bee2ae9d63bcc19a73257337cc5df2f1cddf13905af8e340542a7811",
+        "previewHash": "c148db69fee6656a859a0c94e58d13d625e2150847a970e530ced003333cbaec",
+        "sourceZipHash": "8f87d8d9edc60971c00ab22242b2fd30da40752e70f9df28fe3948002d8dad12",
+        "score": 95.69,
+        "frames": 7,
+        "gitCommit": "29efb756403ea04949bba5586acc80e56b4cacfb",
+        "gitTurnCommit": "29efb756403ea04949bba5586acc80e56b4cacfb"
+      }
+    ]
+  }
+]

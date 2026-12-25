@@ -1,0 +1,76 @@
+[
+  {
+    "label": "产物空状态",
+    "name": "empty",
+    "original": "dist-panel",
+    "x": 8,
+    "y": 52,
+    "width": 960,
+    "height": 1202,
+    "regions": {
+      "controls": [
+        0,
+        0,
+        960,
+        188
+      ],
+      "message": [
+        320,
+        215,
+        320,
+        180
+      ]
+    },
+    "results": {
+      "all": {
+        "meanAbsRGB": 1.237,
+        "pixelsAbove20Pct": 0.665
+      },
+      "controls": {
+        "meanAbsRGB": 2.491,
+        "pixelsAbove20Pct": 1.987
+      },
+      "message": {
+        "meanAbsRGB": 5.306,
+        "pixelsAbove20Pct": 6.981
+      }
+    }
+  },
+  {
+    "label": "调整参数中的空预览",
+    "name": "empty-preview",
+    "original": "params",
+    "x": 338,
+    "y": 52,
+    "width": 630,
+    "height": 1202,
+    "regions": {
+      "message": [
+        140,
+        470,
+        350,
+        235
+      ],
+      "diagnostics": [
+        0,
+        1167,
+        630,
+        35
+      ]
+    },
+    "results": {
+      "all": {
+        "meanAbsRGB": 1.813,
+        "pixelsAbove20Pct": 1.235
+      },
+      "message": {
+        "meanAbsRGB": 4.886,
+        "pixelsAbove20Pct": 4.943
+      },
+      "diagnostics": {
+        "meanAbsRGB": 5.891,
+        "pixelsAbove20Pct": 11.016
+      }
+    }
+  }
+]

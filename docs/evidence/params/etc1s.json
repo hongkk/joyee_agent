@@ -1,0 +1,203 @@
+{
+  "checks": [
+    "Basis 解码 8×8 ETC1S 纹理，64 个 RGBA 像素均与预设值一致",
+    "外置 KTX2 经 glTF 合包及浏览器 Basis 工作线程转码，四区 WebGL 截图与 PNG 对照一致",
+    "下载内嵌 ETC1S 的 GLB，经文件选择器重新打开并保存到工程，重载后纹理字节和四色仍一致"
+  ],
+  "workers": 3,
+  "wasmLoads": 3,
+  "errors": [],
+  "external": [],
+  "texture": {
+    "width": 8,
+    "height": 8,
+    "bytes": 349,
+    "sha256": "77ac8038b703217815a8b22e6788f2c85c441c9c66cee9a493be0a86376fde39",
+    "format": "ETC1S/BasisLZ",
+    "sourceRGBA": [
+      [
+        241,
+        35,
+        51,
+        255
+      ],
+      [
+        26,
+        224,
+        92,
+        255
+      ],
+      [
+        43,
+        76,
+        241,
+        255
+      ],
+      [
+        233,
+        200,
+        26,
+        255
+      ]
+    ],
+    "exactPixels": 64
+  },
+  "preview": {
+    "size": [
+      468,
+      398
+    ],
+    "pixelsPerPass": 1156,
+    "channelTolerance": 12,
+    "pngCenters": [
+      [
+        242,
+        37,
+        50,
+        255
+      ],
+      [
+        120,
+        217,
+        122,
+        255
+      ],
+      [
+        44,
+        72,
+        222,
+        255
+      ],
+      [
+        222,
+        205,
+        74,
+        255
+      ]
+    ],
+    "referencePngSha256": "9ee60e2a817a80194e751521f5c645911d6e19c5be20cdda4fe61d4566b6fe2f",
+    "externalKtx2": {
+      "size": [
+        468,
+        398
+      ],
+      "centers": [
+        [
+          242,
+          37,
+          50,
+          255
+        ],
+        [
+          120,
+          217,
+          122,
+          255
+        ],
+        [
+          44,
+          72,
+          222,
+          255
+        ],
+        [
+          222,
+          205,
+          74,
+          255
+        ]
+      ],
+      "maxDelta": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pngSha256": "aab39cc8813ba7f0ab3ebb384dc97500fee7db69be869b2746bef65246d50642"
+    },
+    "localGlb": {
+      "size": [
+        468,
+        420
+      ],
+      "centers": [
+        [
+          242,
+          37,
+          50,
+          255
+        ],
+        [
+          120,
+          217,
+          122,
+          255
+        ],
+        [
+          44,
+          72,
+          222,
+          255
+        ],
+        [
+          222,
+          205,
+          74,
+          255
+        ]
+      ],
+      "maxDelta": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pngSha256": "339cbc18b662f5bb5665dbb1aa67df8cd4b2d7a3eccce7e98065fff024cc4ed9"
+    },
+    "savedGlb": {
+      "size": [
+        468,
+        346
+      ],
+      "centers": [
+        [
+          242,
+          37,
+          50,
+          255
+        ],
+        [
+          120,
+          217,
+          122,
+          255
+        ],
+        [
+          44,
+          72,
+          222,
+          255
+        ],
+        [
+          222,
+          205,
+          74,
+          255
+        ]
+      ],
+      "maxDelta": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "pngSha256": "a21e96350ee475f772b5357d48c1d70e6d3ff82135f0a62a120947ec7fe05d30"
+    }
+  },
+  "glb": {
+    "bytes": 1560,
+    "sha256": "3cec90b8cc4818c18bc196de85e436fa4fa06e4f93d115ca855f1e5c9ebca0d0",
+    "embeddedKtx2Unchanged": true,
+    "checkpoint": true
+  }
+}

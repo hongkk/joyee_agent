@@ -1,0 +1,33 @@
+✔ Public schema: visibility, labels, enum, step, readonly and reset (6.8954ms)
+✔ JSON5 retains comments, untouched hex fields and source punctuation (6.9309ms)
+✔ Three-file save and checkpoint restore preserve source and runtime data (826.6965ms)
+✔ Stale, busy, duplicate, invalid paths and bounds are rejected before mutation (429.8964ms)
+✔ Sparse Creator runtime languages preserve untouched locales, reset and add th (325.5893ms)
+✔ Copying an active theme and switching back does not change the original (516.17ms)
+✔ Media binding validates image signatures and paths and supports clearing (555.4138ms)
+✔ Interrupted multi-file writes restore earlier files and keep their checkpoint (269.8127ms)
+✔ Malformed source and readonly fields retain user bytes (206.7869ms)
+✔ Jelly numeric updates preserve comments, inline literals and unrelated source (13.1284ms)
+✔ Board commands preview without persistence and reject impossible initial states (528.5169ms)
+✔ Devkit JSON level copy, generated module and activation in the sample (444.0212ms)
+✔ Original level editor definition, field.set, object.transform and collection commands (220.8917ms)
+✔ YAML scalar save preserves Unicode, comments, CRLF and ambiguous strings (437.699ms)
+✔ YAML collection edits keep annotations with items across reorder and cloning (209.1649ms)
+✔ Level imports validate YAML and JSON5 without touching the project or loading unsafe types (114.5606ms)
+✔ Local TypeScript provider edits only declared literal and detects descriptor changes (244.1004ms)
+✔ CSV provider preserves typed columns and handles quoting, multiline data and checkpoints (359.4214ms)
+✔ Provider declarations never load executable modules or write outside their chosen subtree (390.7381ms)
+✔ Multi-document transactions save YAML and JSON together and reject stale source hashes (282.7795ms)
+✔ Paths reject cycles and reserved protocol extensions report the limitation (120.3354ms)
+✔ Asset-picker changes require matching files in the same project (136.3452ms)
+✔ Static discovery reports parameter candidates and references without executing scripts (83.0989ms)
+✔ Draft requests require a current build from the same project (615.8849ms)
+✔ Packed glTF embeds dependencies, checks hashes and keeps versions scoped (434.7559ms)
+ℹ tests 25
+ℹ suites 0
+ℹ pass 25
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 8194.1613

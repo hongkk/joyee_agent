@@ -1,0 +1,23 @@
+{
+  "jobId": "b784c1254dcf",
+  "bytes": 80241,
+  "durations": [
+    {
+      "kind": "work",
+      "duration": 5
+    },
+    {
+      "kind": "record",
+      "duration": 5
+    },
+    {
+      "kind": "media",
+      "duration": 5
+    }
+  ],
+  "image": {
+    "width": 360,
+    "height": 640
+  },
+  "errors": []
+}

@@ -1,0 +1,93 @@
+{
+    "builder": {
+        "common": {
+            "startScene": "0a1b2c3d-4e5f-4a6b-8c7d-9e0f1a2b3c4d"
+        },
+        "platforms": {
+            "web-desktop": {
+                "startScene": "0a1b2c3d-4e5f-4a6b-8c7d-9e0f1a2b3c4d"
+            },
+            "web-mobile": {
+                "startScene": "0a1b2c3d-4e5f-4a6b-8c7d-9e0f1a2b3c4d"
+            }
+        },
+        "splashScreen": {
+            "displayRatio": 1,
+            "totalTime": 0,
+            "watermarkLocation": "default",
+            "autoFit": true,
+            "logo": {
+                "type": "none"
+            },
+            "background": {
+                "type": "default",
+                "color": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0,
+                    "w": 1
+                }
+            }
+        }
+    },
+    "engine": {
+        "splashScreen": {
+            "displayRatio": 1,
+            "totalTime": 0,
+            "watermarkLocation": "default",
+            "autoFit": true,
+            "logo": {
+                "type": "none",
+                "image": ""
+            },
+            "background": {
+                "type": "default",
+                "color": {
+                    "x": 0,
+                    "y": 0,
+                    "z": 0,
+                    "w": 1
+                },
+                "image": ""
+            }
+        },
+        "configs": {
+            "defaultConfig": {
+                "name": "默认配置",
+                "flags": {
+                    "LOAD_BULLET_MANUALLY": true,
+                    "LOAD_PHYSX_MANUALLY": true,
+                    "LOAD_BOX2D_MANUALLY": true,
+                    "LOAD_SPINE_MANUALLY": true
+                },
+                "includeModules": [
+                    "2d",
+                    "3d",
+                    "affine-transform",
+                    "animation",
+                    "audio",
+                    "base",
+                    "custom-pipeline",
+                    "gfx-webgl",
+                    "graphics",
+                    "intersection-2d",
+                    "mask",
+                    "primitive",
+                    "rich-text",
+                    "tween",
+                    "ui",
+                    "ui-skew"
+                ],
+                "noDeprecatedFeatures": {
+                    "value": false,
+                    "version": ""
+                }
+            }
+        }
+    },
+    "scene": {
+        "tick": false
+    },
+    "version": "1.0.0",
+    "$schema": "../temp/cocos.config.schema.json"
+}

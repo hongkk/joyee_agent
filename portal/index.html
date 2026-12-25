@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN" class="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <title>PlayCraft · Agent</title>
+  <link rel="icon" type="image/svg+xml" href="/portal/brand/logo.svg">
+  <link rel="preload" href="/portal/brand/manrope_latin-s.p.df202f3d.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/portal/shell.css">
+  <link rel="stylesheet" href="/portal/environment.css">
+  <link rel="stylesheet" href="/portal/project-settings.css">
+  <link rel="stylesheet" href="/portal/chat.css">
+<link rel="stylesheet" href="/portal/reference.css">
+  <link rel="stylesheet" href="/portal/shares.css">
+  <link rel="stylesheet" href="/portal/editor.css">
+  <link rel="stylesheet" href="/portal/works.css">
+  <link rel="stylesheet" href="/portal/playtest.css">
+  <link rel="stylesheet" href="/portal/delivery.css">
+  <link rel="stylesheet" href="/portal/params.css">
+  <link rel="stylesheet" href="/portal/media.css">
+  <link rel="stylesheet" href="/portal/pages.css">
+  <link rel="stylesheet" href="/portal/skills.css">
+  <link rel="stylesheet" href="/portal/mcp.css">
+  <link rel="stylesheet" href="/portal/runtime.css">
+  <!--import-map-->
+  <script defer src="/vendor/lucide.js"></script>
+  <script defer src="/vendor/marked.js"></script>
+  <script defer src="/vendor/purify.js"></script>
+  <script type="module" src="/portal/main.js"></script>
+</head>
+<body>
+  <div id="studio">
+    <aside id="navigation" aria-label="主导航"></aside>
+    <button type="button" aria-label="关闭导航" id="nav-cover" hidden></button>
+    <div class="phone-bar" hidden></div>
+    <main id="workspace" class="pc-workspace" aria-label="Agent 工作区">
+      <div class="pc-layout">
+        <aside id="sessions" aria-label="项目与会话"></aside>
+        <div class="pc-inner">
+          <div id="conversation" class="pc-chat" aria-label="创作对话">
+            <div class="pc-loading">正在读取工程…</div>
+          </div>
+          <div id="splitter" role="separator" aria-label="调整对话与作品区域宽度" aria-orientation="vertical" tabindex="0"></div>
+          <section id="inspector" aria-label="作品面板">
+            <header id="tabs"></header>
+            <div id="tool-content"></div>
+          </section>
+        </div>
+      </div>
+    </main>
+    <main id="subpage" hidden></main>
+  </div>
+  <div id="notifications" role="status" aria-live="polite" aria-relevant="additions"></div>
+  <noscript>请启用 JavaScript 后打开 PlayCraft。</noscript>
+</body>
+</html>

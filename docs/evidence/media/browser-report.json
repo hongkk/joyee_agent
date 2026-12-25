@@ -1,0 +1,96 @@
+{
+  "passed": 20,
+  "cases": [
+    "空状态、默认目录及新建目录",
+    "批量上传、重复提示、存副本和预览",
+    "关键字、标签、列表、编辑与工程导入",
+    "聊天上下文选择器、取消和文件复用",
+    "目录上传保留路径、批量下载和窄窗口",
+    "整组导入目录与 ZIP，保留子目录文件名",
+    "图片工作室、宽高比、文字改色与导入实际 PNG",
+    "裁剪、翻转、WebP、双图比较和手绘草图",
+    "分屏透明度往返与亮度分层的像素覆盖",
+    "边缘连通抠图、色键移除、裁透明边和处理失败重试",
+    "合成音效、可解码 WAV、BGM、混音与频谱",
+    "音效板替换、保存、重新打开及加载 8 个按键",
+    "音频拼接、批处理、截取、倒放和 8 位 WAV 采样",
+    "图集分析、手动切片、JSON 与打包下载",
+    "九宫格边距及多图合并的坐标与输出像素",
+    "动画播放、暂停、逐帧和 GLB 文件格式",
+    "WebM 视频编码、回放与逐帧提取",
+    "本地回环生成器的逐次授权、取消与结果校验",
+    "AIGC 项目列表筛选、搜索、任务详情与预览",
+    "AIGC 复用参数、写入自定目录、工程文件检索"
+  ],
+  "pageErrors": [],
+  "notices": [
+    {
+      "message": "默认目录已创建",
+      "type": "success"
+    },
+    {
+      "message": "已完成 2 个素材",
+      "type": "success"
+    },
+    {
+      "message": "素材已更新",
+      "type": "success"
+    },
+    {
+      "message": "已导入 1 个素材，编译后可在作品中引用",
+      "type": "success"
+    },
+    {
+      "message": "已完成 3 个素材",
+      "type": "success"
+    },
+    {
+      "message": "文件已成组保存在 assets/resources/playcraft/上传目录",
+      "type": "info"
+    },
+    {
+      "message": "已导入 3 个素材，编译后可在作品中引用",
+      "type": "success"
+    },
+    {
+      "message": "已导入 1 个素材",
+      "type": "success"
+    },
+    {
+      "message": "素材包已保存到 图标参考.aiimage",
+      "type": "success"
+    },
+    {
+      "message": "素材包已保存到 提示声音.aiaudio",
+      "type": "success"
+    },
+    {
+      "message": "音效板已保存",
+      "type": "success"
+    },
+    {
+      "message": "素材包已保存到 跳跃动作.aiimage",
+      "type": "success"
+    },
+    {
+      "message": "文件已成组保存在 assets/resources/playcraft/跳跃动作.aiimage",
+      "type": "info"
+    },
+    {
+      "message": "已导入 15 个素材，编译后可在作品中引用",
+      "type": "success"
+    },
+    {
+      "message": "文件已成组保存在 assets/resources/playcraft/跳跃动作.aiimage",
+      "type": "info"
+    },
+    {
+      "message": "已完成 15 个素材",
+      "type": "success"
+    },
+    {
+      "message": "已导入 1 个素材",
+      "type": "success"
+    }
+  ]
+}

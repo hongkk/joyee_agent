@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: 会话 API · SSE 增量、断线重连、重复发送、追加和运行中停止
+ok 1 - 会话 API · SSE 增量、断线重连、重复发送、追加和运行中停止
+  ---
+  duration_ms: 551.1182
+  type: 'test'
+  ...
+# Subtest: 会话 API · 只读工具、范围引用、附件保存及跨项目隔离
+ok 2 - 会话 API · 只读工具、范围引用、附件保存及跨项目隔离
+  ---
+  duration_ms: 822.861
+  type: 'test'
+  ...
+# Subtest: 会话 API · 只读、审查和计划模式均不执行修改与构建建议
+ok 3 - 会话 API · 只读、审查和计划模式均不执行修改与构建建议
+  ---
+  duration_ms: 776.8748
+  type: 'test'
+  ...
+# Subtest: 会话 API · 编辑待批、错误审批编号、主动拒绝和确认期间源码变化
+ok 4 - 会话 API · 编辑待批、错误审批编号、主动拒绝和确认期间源码变化
+  ---
+  duration_ms: 1039.6534
+  type: 'test'
+  ...
+# Subtest: 会话 API · 分支只继承指定回合，单独压缩、重命名、切换及归档
+ok 5 - 会话 API · 分支只继承指定回合，单独压缩、重命名、切换及归档
+  ---
+  duration_ms: 621.5521
+  type: 'test'
+  ...
+# Subtest: 会话 API · 切会话时不串写，同工程串行，另一工程可并发
+ok 6 - 会话 API · 切会话时不串写，同工程串行，另一工程可并发
+  ---
+  duration_ms: 620.3636
+  type: 'test'
+  ...
+# Subtest: 会话 API · 运行时不可用、未登录、未知模型、响应中断后重试和补充问题
+ok 7 - 会话 API · 运行时不可用、未登录、未知模型、响应中断后重试和补充问题
+  ---
+  duration_ms: 667.3716
+  type: 'test'
+  ...
+# Subtest: 会话 API · 服务重启保留已完成记录，待批准回合失效且不会自动重发
+ok 8 - 会话 API · 服务重启保留已完成记录，待批准回合失效且不会自动重发
+  ---
+  duration_ms: 1299.8584
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7275.6301

@@ -1,0 +1,77 @@
+{
+  "checks": [
+    "实际 Cocos 构建归属匹配，图片、文本、改动摘要和试玩均默认不选，取消轮次同时清空附加选择",
+    "只读资源均通过分享专属路径提供，不返回附件原始地址、会话号、轮次号或构建编号",
+    "图片解码成功，文本附件按纯文本显示，用户点击前不启动试玩",
+    "真实回合新增一行源码，改动摘要与预览一致，只含相对路径与增删行数，不含补丁、源码或校验值",
+    "原构建文件被替换后，隔离分享副本仍可玩，画面识别到目标 28、操作后剩余 11 步",
+    "分享页及其子页面未请求分享范围之外的本机 API，未访问外部网络",
+    "管理入口撤销后已打开的游戏、图片、文本和摘要同步移除，四个资源均返回 404，原构建字节完整"
+  ],
+  "transport": "deterministic local reply",
+  "compiler": "Cocos",
+  "files": [
+    {
+      "kind": "text",
+      "bytes": 58,
+      "sha256": "9213c40859f16e6948a5cb811dacdad878e849027696bfb53954560a113d130e"
+    },
+    {
+      "kind": "image",
+      "bytes": 68,
+      "sha256": "1e834e4fb6ceacbfa7f60403cb61504f8b8e315b933d6cd623fbc99ced2ca392"
+    },
+    {
+      "kind": "text",
+      "bytes": 42,
+      "sha256": "4e7d71dc529e0417bc1dbf04fecd2f5ac45f8f3d4050fbf2124746d628b9a361"
+    },
+    {
+      "kind": "preview",
+      "bytes": 2249002,
+      "sha256": "b45f7334fd08a027d0fec8747108fb5c64b5a9e3573c1ec48fc6c1364ebfb9fd"
+    }
+  ],
+  "extracted": {
+    "goal": 28,
+    "remaining": 11,
+    "readings": {
+      "before": {
+        "width": 390,
+        "height": 845,
+        "kind": "goal",
+        "value": 28,
+        "text": "0 / 28",
+        "score": 0.9649,
+        "second": {
+          "value": 26,
+          "text": "0 / 26",
+          "score": 0.9495
+        },
+        "confident": true
+      },
+      "after": {
+        "width": 390,
+        "height": 845,
+        "kind": "remaining",
+        "value": 11,
+        "text": "剩余 11 步",
+        "score": 0.9348,
+        "second": {
+          "value": 17,
+          "text": "剩余 17 步",
+          "score": 0.902
+        },
+        "confident": true
+      }
+    }
+  },
+  "revokedStatus": [
+    404,
+    404,
+    404,
+    404
+  ],
+  "unrelatedApiRequests": 0,
+  "externalRequests": 0
+}

@@ -1,0 +1,1352 @@
+{
+  "options": {
+    "width": 360,
+    "height": 640,
+    "times": [
+      0,
+      750,
+      1500
+    ],
+    "actions": [
+      {
+        "type": "tap",
+        "atMs": 250,
+        "x": 0.5,
+        "y": 0.77
+      },
+      {
+        "type": "tap",
+        "atMs": 980,
+        "x": 0.5,
+        "y": 0.77
+      }
+    ]
+  },
+  "runs": {
+    "frozen": {
+      "score": 57.86,
+      "visualScore": 89.01,
+      "usable": true,
+      "requiresReview": true,
+      "summary": "有效对照 3/3，1500 ms 差异面积 3.48%，平均 RGB 差 2.88，结构分 90.47。左侧中部差异最集中（13.22%），差异像素均色从参考 #162535 变为作品 #98733b。局部差异集中在横向 37.5%–50%、纵向 25%–37.5%，请核对文字、数字、图标及操作后的状态。0–750 ms 参考变化 1.78%（左侧中部），作品变化 0%。作品近乎静止，请检查输入命中、状态切换和动画启动时机。评分仅描述采样画面，不能验证玩法。",
+      "warnings": [
+        "部分帧出现明显局部差异，请放大核对文字、计数或结算状态。",
+        "参考画面发生变化时，作品有区间近乎静止。"
+      ],
+      "motion": {
+        "transitions": [
+          {
+            "fromMs": 0,
+            "atMs": 750,
+            "score": 0,
+            "summary": "0–750 ms 参考变化 1.78%（左侧中部），作品变化 0%。作品近乎静止，请检查输入命中、状态切换和动画启动时机。",
+            "referenceChangedPct": 1.78,
+            "actualChangedPct": 0,
+            "referenceMoved": true,
+            "actualMoved": false
+          },
+          {
+            "fromMs": 750,
+            "atMs": 1500,
+            "score": 0,
+            "summary": "750–1500 ms 参考变化 2.31%（右侧中部），作品变化 0%。作品近乎静止，请检查输入命中、状态切换和动画启动时机。",
+            "referenceChangedPct": 2.31,
+            "actualChangedPct": 0,
+            "referenceMoved": true,
+            "actualMoved": false
+          }
+        ],
+        "score": 0,
+        "summary": "0–750 ms 参考变化 1.78%（左侧中部），作品变化 0%。作品近乎静止，请检查输入命中、状态切换和动画启动时机。"
+      },
+      "grid": {
+        "width": 180,
+        "height": 320
+      },
+      "contactSheetTimes": [
+        0,
+        750,
+        1500
+      ],
+      "contactSheet": "html-frozen.png",
+      "pairs": [
+        {
+          "atMs": 0,
+          "score": 100,
+          "summary": "归一化后像素一致。",
+          "meanAbsRGB": 0,
+          "structure": 100,
+          "changedPct": 0,
+          "unmatchedPct": 0,
+          "regions": [
+            {
+              "name": "左上",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "上方中央",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右上",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "左侧中部",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "中央",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右侧中部",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "左下",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "下方中央",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右下",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            }
+          ],
+          "focus": {
+            "xPct": 0,
+            "yPct": 0,
+            "sizePct": 12.5,
+            "changedPct": 0,
+            "meanAbsRGB": 0
+          },
+          "local": false,
+          "referenceSize": {
+            "width": 360,
+            "height": 640
+          },
+          "actualSize": {
+            "width": 360,
+            "height": 640
+          },
+          "heatmap": "html-frozen-0-diff.png"
+        },
+        {
+          "atMs": 750,
+          "score": 86.85,
+          "summary": "差异面积 2.91%，平均 RGB 差 2.4，结构分 93.75。左侧中部差异最集中（12.2%），差异像素均色从参考 #112235 变为作品 #a37a3c。局部差异集中在横向 25%–37.5%、纵向 50%–62.5%，请核对文字、数字、图标及操作后的状态。",
+          "meanAbsRGB": 2.4,
+          "structure": 93.75,
+          "changedPct": 2.91,
+          "unmatchedPct": 0,
+          "regions": [
+            {
+              "name": "左侧中部",
+              "changedPct": 12.2,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 10.4,
+              "referenceColor": "#112235",
+              "actualColor": "#a37a3c",
+              "hint": "作品偏亮，请调暗"
+            },
+            {
+              "name": "右侧中部",
+              "changedPct": 11.12,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 9.94,
+              "referenceColor": "#aa7e3c",
+              "actualColor": "#102235",
+              "hint": "作品偏暗，请提亮"
+            },
+            {
+              "name": "中央",
+              "changedPct": 2.35,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0.75,
+              "referenceColor": "#3b3731",
+              "actualColor": "#182735",
+              "hint": "作品偏暗，请提亮"
+            },
+            {
+              "name": "下方中央",
+              "changedPct": 0.41,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0.36,
+              "referenceColor": "#666f88",
+              "actualColor": "#485d6c",
+              "hint": "作品偏暗，请提亮"
+            },
+            {
+              "name": "右上",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0.03,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右下",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0.03,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "左上",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0.02,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "上方中央",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0.02,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "左下",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0.02,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            }
+          ],
+          "focus": {
+            "xPct": 25,
+            "yPct": 50,
+            "sizePct": 12.5,
+            "changedPct": 48.26,
+            "meanAbsRGB": 43.49
+          },
+          "local": true,
+          "referenceSize": {
+            "width": 360,
+            "height": 640
+          },
+          "actualSize": {
+            "width": 360,
+            "height": 640
+          },
+          "heatmap": "html-frozen-750-diff.png"
+        },
+        {
+          "atMs": 1500,
+          "score": 85.64,
+          "summary": "差异面积 3.48%，平均 RGB 差 2.88，结构分 90.47。左侧中部差异最集中（13.22%），差异像素均色从参考 #162535 变为作品 #98733b。局部差异集中在横向 37.5%–50%、纵向 25%–37.5%，请核对文字、数字、图标及操作后的状态。",
+          "meanAbsRGB": 2.88,
+          "structure": 90.47,
+          "changedPct": 3.48,
+          "unmatchedPct": 0,
+          "regions": [
+            {
+              "name": "左侧中部",
+              "changedPct": 13.22,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 10.81,
+              "referenceColor": "#162535",
+              "actualColor": "#98733b",
+              "hint": "作品偏亮，请调暗"
+            },
+            {
+              "name": "中央",
+              "changedPct": 6.99,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 5.93,
+              "referenceColor": "#a0743a",
+              "actualColor": "#122234",
+              "hint": "作品偏暗，请提亮"
+            },
+            {
+              "name": "下方中央",
+              "changedPct": 5.64,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 4.7,
+              "referenceColor": "#3e7d7d",
+              "actualColor": "#4c998f",
+              "hint": "作品偏亮，请调暗"
+            },
+            {
+              "name": "上方中央",
+              "changedPct": 4.74,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 4.16,
+              "referenceColor": "#a4803e",
+              "actualColor": "#102235",
+              "hint": "作品偏暗，请提亮"
+            },
+            {
+              "name": "左上",
+              "changedPct": 0.65,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0.23,
+              "referenceColor": "#454034",
+              "actualColor": "#122538",
+              "hint": "作品偏暗，请提亮"
+            },
+            {
+              "name": "右上",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0.03,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右下",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0.03,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "左下",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0.02,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右侧中部",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0.01,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            }
+          ],
+          "focus": {
+            "xPct": 37.5,
+            "yPct": 25,
+            "sizePct": 12.5,
+            "changedPct": 47.95,
+            "meanAbsRGB": 44.54
+          },
+          "local": true,
+          "referenceSize": {
+            "width": 360,
+            "height": 640
+          },
+          "actualSize": {
+            "width": 360,
+            "height": 640
+          },
+          "heatmap": "html-frozen-1500-diff.png"
+        }
+      ],
+      "events": [
+        {
+          "name": "pointerdown",
+          "source": "captureHost",
+          "atMs": 257
+        },
+        {
+          "name": "pointerup",
+          "source": "captureHost",
+          "atMs": 379
+        },
+        {
+          "name": "click",
+          "source": "captureHost",
+          "atMs": 379
+        },
+        {
+          "name": "pointerdown",
+          "source": "captureHost",
+          "atMs": 987
+        },
+        {
+          "name": "pointerup",
+          "source": "captureHost",
+          "atMs": 1109
+        },
+        {
+          "name": "click",
+          "source": "captureHost",
+          "atMs": 1109
+        }
+      ],
+      "captureWarnings": [
+        "各帧画面相同，无法确认操作是否改变了画面。"
+      ]
+    },
+    "working": {
+      "score": 100,
+      "visualScore": 100,
+      "usable": true,
+      "requiresReview": false,
+      "summary": "有效对照 3/3，0 ms 归一化后像素一致。0–750 ms 参考变化 1.78%（左侧中部），作品变化 1.78%（左侧中部）。画面变化较接近。评分仅描述采样画面，不能验证玩法。",
+      "warnings": [],
+      "motion": {
+        "transitions": [
+          {
+            "fromMs": 0,
+            "atMs": 750,
+            "score": 100,
+            "summary": "0–750 ms 参考变化 1.78%（左侧中部），作品变化 1.78%（左侧中部）。画面变化较接近。",
+            "referenceChangedPct": 1.78,
+            "actualChangedPct": 1.78,
+            "referenceMoved": true,
+            "actualMoved": true
+          },
+          {
+            "fromMs": 750,
+            "atMs": 1500,
+            "score": 100,
+            "summary": "750–1500 ms 参考变化 2.31%（右侧中部），作品变化 2.31%（右侧中部）。画面变化较接近。",
+            "referenceChangedPct": 2.31,
+            "actualChangedPct": 2.31,
+            "referenceMoved": true,
+            "actualMoved": true
+          }
+        ],
+        "score": 100,
+        "summary": "0–750 ms 参考变化 1.78%（左侧中部），作品变化 1.78%（左侧中部）。画面变化较接近。"
+      },
+      "grid": {
+        "width": 180,
+        "height": 320
+      },
+      "contactSheetTimes": [
+        0,
+        750,
+        1500
+      ],
+      "contactSheet": "html-working.png",
+      "pairs": [
+        {
+          "atMs": 0,
+          "score": 100,
+          "summary": "归一化后像素一致。",
+          "meanAbsRGB": 0,
+          "structure": 100,
+          "changedPct": 0,
+          "unmatchedPct": 0,
+          "regions": [
+            {
+              "name": "左上",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "上方中央",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右上",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "左侧中部",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "中央",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右侧中部",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "左下",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "下方中央",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右下",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            }
+          ],
+          "focus": {
+            "xPct": 0,
+            "yPct": 0,
+            "sizePct": 12.5,
+            "changedPct": 0,
+            "meanAbsRGB": 0
+          },
+          "local": false,
+          "referenceSize": {
+            "width": 360,
+            "height": 640
+          },
+          "actualSize": {
+            "width": 360,
+            "height": 640
+          },
+          "heatmap": "html-working-0-diff.png"
+        },
+        {
+          "atMs": 750,
+          "score": 100,
+          "summary": "归一化后像素一致。",
+          "meanAbsRGB": 0,
+          "structure": 100,
+          "changedPct": 0,
+          "unmatchedPct": 0,
+          "regions": [
+            {
+              "name": "左上",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "上方中央",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右上",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "左侧中部",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "中央",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右侧中部",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "左下",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "下方中央",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右下",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            }
+          ],
+          "focus": {
+            "xPct": 0,
+            "yPct": 0,
+            "sizePct": 12.5,
+            "changedPct": 0,
+            "meanAbsRGB": 0
+          },
+          "local": false,
+          "referenceSize": {
+            "width": 360,
+            "height": 640
+          },
+          "actualSize": {
+            "width": 360,
+            "height": 640
+          },
+          "heatmap": "html-working-750-diff.png"
+        },
+        {
+          "atMs": 1500,
+          "score": 100,
+          "summary": "归一化后像素一致。",
+          "meanAbsRGB": 0,
+          "structure": 100,
+          "changedPct": 0,
+          "unmatchedPct": 0,
+          "regions": [
+            {
+              "name": "左上",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "上方中央",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右上",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "左侧中部",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "中央",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右侧中部",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "左下",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "下方中央",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右下",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            }
+          ],
+          "focus": {
+            "xPct": 0,
+            "yPct": 0,
+            "sizePct": 12.5,
+            "changedPct": 0,
+            "meanAbsRGB": 0
+          },
+          "local": false,
+          "referenceSize": {
+            "width": 360,
+            "height": 640
+          },
+          "actualSize": {
+            "width": 360,
+            "height": 640
+          },
+          "heatmap": "html-working-1500-diff.png"
+        }
+      ],
+      "events": [
+        {
+          "name": "pointerdown",
+          "source": "captureHost",
+          "atMs": 265
+        },
+        {
+          "name": "pointerup",
+          "source": "captureHost",
+          "atMs": 385
+        },
+        {
+          "name": "click",
+          "source": "captureHost",
+          "atMs": 385
+        },
+        {
+          "name": "pointerdown",
+          "source": "captureHost",
+          "atMs": 990
+        },
+        {
+          "name": "pointerup",
+          "source": "captureHost",
+          "atMs": 1113
+        },
+        {
+          "name": "click",
+          "source": "captureHost",
+          "atMs": 1113
+        }
+      ],
+      "captureWarnings": []
+    },
+    "image": {
+      "score": 100,
+      "visualScore": 100,
+      "usable": true,
+      "requiresReview": false,
+      "summary": "有效对照 1/1，0 ms 归一化后像素一致。缺少连续有效帧，仅评估静态画面。评分仅描述采样画面，不能验证玩法。",
+      "warnings": [],
+      "motion": {
+        "transitions": [],
+        "score": null,
+        "summary": "缺少连续有效帧，仅评估静态画面。"
+      },
+      "grid": {
+        "width": 180,
+        "height": 320
+      },
+      "contactSheetTimes": [
+        0
+      ],
+      "contactSheet": "image.png",
+      "pairs": [
+        {
+          "atMs": 0,
+          "score": 100,
+          "summary": "归一化后像素一致。",
+          "meanAbsRGB": 0,
+          "structure": 100,
+          "changedPct": 0,
+          "unmatchedPct": 0,
+          "regions": [
+            {
+              "name": "左上",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "上方中央",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右上",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "左侧中部",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "中央",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右侧中部",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "左下",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "下方中央",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右下",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            }
+          ],
+          "focus": {
+            "xPct": 0,
+            "yPct": 0,
+            "sizePct": 12.5,
+            "changedPct": 0,
+            "meanAbsRGB": 0
+          },
+          "local": false,
+          "referenceSize": {
+            "width": 360,
+            "height": 640
+          },
+          "actualSize": {
+            "width": 360,
+            "height": 640
+          },
+          "heatmap": "image-0-diff.png"
+        }
+      ]
+    },
+    "video": {
+      "score": 31.25,
+      "visualScore": 48.07,
+      "usable": true,
+      "requiresReview": true,
+      "summary": "有效对照 3/3，8054 ms 差异面积 97.79%，平均 RGB 差 93.37，结构分 26.73。左侧中部差异最集中（96.6%），差异像素均色从参考 #cdbfbd 变为作品 #74b19d。作品偏暗，请提亮。1000–8054 ms 参考变化 96.09%（大部分画面），作品变化 0%。作品近乎静止，请检查输入命中、状态切换和动画启动时机。评分仅描述采样画面，不能验证玩法。",
+      "warnings": [
+        "部分帧出现明显局部差异，请放大核对文字、计数或结算状态。",
+        "参考画面发生变化时，作品有区间近乎静止。"
+      ],
+      "motion": {
+        "transitions": [
+          {
+            "fromMs": 1000,
+            "atMs": 8054,
+            "score": 0,
+            "summary": "1000–8054 ms 参考变化 96.09%（大部分画面），作品变化 0%。作品近乎静止，请检查输入命中、状态切换和动画启动时机。",
+            "referenceChangedPct": 96.09,
+            "actualChangedPct": 0,
+            "referenceMoved": true,
+            "actualMoved": false
+          },
+          {
+            "fromMs": 8054,
+            "atMs": 9993,
+            "score": 0,
+            "summary": "8054–9993 ms 参考变化 95.26%（大部分画面），作品变化 0%。作品近乎静止，请检查输入命中、状态切换和动画启动时机。",
+            "referenceChangedPct": 95.26,
+            "actualChangedPct": 0,
+            "referenceMoved": true,
+            "actualMoved": false
+          }
+        ],
+        "score": 0,
+        "summary": "1000–8054 ms 参考变化 96.09%（大部分画面），作品变化 0%。作品近乎静止，请检查输入命中、状态切换和动画启动时机。"
+      },
+      "grid": {
+        "width": 148,
+        "height": 320
+      },
+      "contactSheetTimes": [
+        1000,
+        8054,
+        9993
+      ],
+      "contactSheet": "video.png",
+      "pairs": [
+        {
+          "atMs": 1000,
+          "score": 100,
+          "summary": "归一化后像素一致。",
+          "meanAbsRGB": 0,
+          "structure": 100,
+          "changedPct": 0,
+          "unmatchedPct": 0,
+          "regions": [
+            {
+              "name": "左上",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "上方中央",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右上",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "左侧中部",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "中央",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右侧中部",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "左下",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "下方中央",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            },
+            {
+              "name": "右下",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            }
+          ],
+          "focus": {
+            "xPct": 0,
+            "yPct": 0,
+            "sizePct": 12.5,
+            "changedPct": 0,
+            "meanAbsRGB": 0
+          },
+          "local": false,
+          "referenceSize": {
+            "width": 390,
+            "height": 844
+          },
+          "actualSize": {
+            "width": 390,
+            "height": 844
+          },
+          "heatmap": "video-1000-diff.png"
+        },
+        {
+          "atMs": 8054,
+          "score": 16.17,
+          "summary": "差异面积 97.79%，平均 RGB 差 93.37，结构分 26.73。左侧中部差异最集中（96.6%），差异像素均色从参考 #cdbfbd 变为作品 #74b19d。作品偏暗，请提亮。",
+          "meanAbsRGB": 93.37,
+          "structure": 26.73,
+          "changedPct": 97.79,
+          "unmatchedPct": 0,
+          "regions": [
+            {
+              "name": "左侧中部",
+              "changedPct": 96.6,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 106.28,
+              "referenceColor": "#cdbfbd",
+              "actualColor": "#74b19d",
+              "hint": "作品偏暗，请提亮"
+            },
+            {
+              "name": "左上",
+              "changedPct": 99.36,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 97.86,
+              "referenceColor": "#424180",
+              "actualColor": "#89b6d7",
+              "hint": "作品偏亮，请调暗"
+            },
+            {
+              "name": "中央",
+              "changedPct": 97.81,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 99.27,
+              "referenceColor": "#ebc8a6",
+              "actualColor": "#9f789e",
+              "hint": "作品偏暗，请提亮"
+            },
+            {
+              "name": "右上",
+              "changedPct": 99.2,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 95.75,
+              "referenceColor": "#404284",
+              "actualColor": "#82b2e2",
+              "hint": "作品偏亮，请调暗"
+            },
+            {
+              "name": "上方中央",
+              "changedPct": 98.87,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 92.33,
+              "referenceColor": "#5a4a70",
+              "actualColor": "#8f98c4",
+              "hint": "作品偏亮，请调暗"
+            },
+            {
+              "name": "左下",
+              "changedPct": 98.43,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 87.95,
+              "referenceColor": "#3c407a",
+              "actualColor": "#78b9c0",
+              "hint": "作品偏亮，请调暗"
+            },
+            {
+              "name": "下方中央",
+              "changedPct": 98.27,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 87.02,
+              "referenceColor": "#3f4578",
+              "actualColor": "#7bc0af",
+              "hint": "作品偏亮，请调暗"
+            },
+            {
+              "name": "右下",
+              "changedPct": 98.31,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 84.4,
+              "referenceColor": "#3c3e78",
+              "actualColor": "#7cb1bf",
+              "hint": "作品偏亮，请调暗"
+            },
+            {
+              "name": "右侧中部",
+              "changedPct": 93.27,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 89.02,
+              "referenceColor": "#cdc3c7",
+              "actualColor": "#999fa8",
+              "hint": "作品偏暗，请提亮"
+            }
+          ],
+          "focus": {
+            "xPct": 25,
+            "yPct": 0,
+            "sizePct": 12.5,
+            "changedPct": 100,
+            "meanAbsRGB": 100.69
+          },
+          "local": false,
+          "referenceSize": {
+            "width": 390,
+            "height": 844
+          },
+          "actualSize": {
+            "width": 390,
+            "height": 844
+          },
+          "heatmap": "video-8054-diff.png"
+        },
+        {
+          "atMs": 9993,
+          "score": 79.59,
+          "summary": "差异面积 11.28%，平均 RGB 差 11.07，结构分 89.64。中央差异最集中（28.63%），差异像素均色从参考 #cdb5bf 变为作品 #a25188。局部差异集中在横向 25%–37.5%、纵向 75%–87.5%，请核对文字、数字、图标及操作后的状态。",
+          "meanAbsRGB": 11.07,
+          "structure": 89.64,
+          "changedPct": 11.28,
+          "unmatchedPct": 0,
+          "regions": [
+            {
+              "name": "中央",
+              "changedPct": 28.63,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 25.51,
+              "referenceColor": "#cdb5bf",
+              "actualColor": "#a25188",
+              "hint": "作品偏暗，请提亮"
+            },
+            {
+              "name": "左侧中部",
+              "changedPct": 20.49,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 22.4,
+              "referenceColor": "#e56097",
+              "actualColor": "#6cbbb4",
+              "hint": "作品偏亮，请调暗"
+            },
+            {
+              "name": "下方中央",
+              "changedPct": 23.26,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 19.03,
+              "referenceColor": "#dcaa80",
+              "actualColor": "#c0d6e2",
+              "hint": "作品偏亮，请调暗"
+            },
+            {
+              "name": "左下",
+              "changedPct": 13.91,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 13.27,
+              "referenceColor": "#dfa677",
+              "actualColor": "#90acf2",
+              "hint": "核对主体位置、大小与配色"
+            },
+            {
+              "name": "右下",
+              "changedPct": 13.42,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 13.17,
+              "referenceColor": "#dfa874",
+              "actualColor": "#7ec8cd",
+              "hint": "核对主体位置、大小与配色"
+            },
+            {
+              "name": "右侧中部",
+              "changedPct": 0.71,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 2.4,
+              "referenceColor": "#8c6a71",
+              "actualColor": "#f6be37",
+              "hint": "作品偏亮，请调暗"
+            },
+            {
+              "name": "上方中央",
+              "changedPct": 0.48,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 1.7,
+              "referenceColor": "#b0a7c3",
+              "actualColor": "#8f81ad",
+              "hint": "作品偏暗，请提亮"
+            },
+            {
+              "name": "左上",
+              "changedPct": 0.79,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 1.35,
+              "referenceColor": "#af6cab",
+              "actualColor": "#80a1ac",
+              "hint": "作品偏亮，请调暗"
+            },
+            {
+              "name": "右上",
+              "changedPct": 0,
+              "unmatchedPct": 0,
+              "meanAbsRGB": 0.87,
+              "referenceColor": null,
+              "actualColor": null,
+              "hint": "核对细节与抗锯齿"
+            }
+          ],
+          "focus": {
+            "xPct": 25,
+            "yPct": 75,
+            "sizePct": 12.5,
+            "changedPct": 61.58,
+            "meanAbsRGB": 51.56
+          },
+          "local": true,
+          "referenceSize": {
+            "width": 390,
+            "height": 844
+          },
+          "actualSize": {
+            "width": 390,
+            "height": 844
+          },
+          "heatmap": "video-9993-diff.png"
+        }
+      ]
+    }
+  }
+}

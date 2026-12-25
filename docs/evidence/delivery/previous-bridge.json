@@ -1,0 +1,48 @@
+{
+  "scope": "Earlier release before optional logo fix. Same artifacts used for Snapchat host bridge correction and replay.",
+  "generatedAt": "2026-12-23T18:42:44.782Z",
+  "initialRuntimePassed": 105,
+  "firstFailures": [
+    "snapchat-REDIRECT",
+    "snapchat-1CLICK",
+    "snapchat-2CLICKS",
+    "snapchat-3CLICKS",
+    "snapchat-4CLICKS",
+    "snapchat-5CLICKS",
+    "snapchat-30S"
+  ],
+  "rerunCount": 24,
+  "rerunPassed": 24,
+  "rerunChannels": [
+    "tiktok",
+    "bigo",
+    "snapchat"
+  ],
+  "finalRuntimePassed": 112,
+  "originalDigests": {
+    "tiktok": "c14fb8cef94d2579",
+    "tiktok-REDIRECT": "563dcef26076455e",
+    "tiktok-1CLICK": "45213f1b64adeae2",
+    "tiktok-2CLICKS": "d5a17ba9d3e2bfb8",
+    "tiktok-3CLICKS": "4f5e118483dfd53a",
+    "tiktok-4CLICKS": "6b7a524c7855af96",
+    "tiktok-5CLICKS": "e96e94c5dac28f39",
+    "tiktok-30S": "ae154821e5a23ee4",
+    "bigo": "9bb0d2c83243ac50",
+    "bigo-REDIRECT": "4124151b79683680",
+    "bigo-1CLICK": "2cf8487b6b994f7d",
+    "bigo-2CLICKS": "0e89f5376041b2fd",
+    "bigo-3CLICKS": "283012e12e61f3d1",
+    "bigo-4CLICKS": "b9c15731625d2992",
+    "bigo-5CLICKS": "1bc7e05094faf2b1",
+    "bigo-30S": "a57a481c20aca4f2",
+    "snapchat": "aa2522d4db3fac23",
+    "snapchat-REDIRECT": "a8f59d6118ec6bb9",
+    "snapchat-1CLICK": "83eb87165ebc0e4f",
+    "snapchat-2CLICKS": "cdb2259f5bb57b4d",
+    "snapchat-3CLICKS": "e0008786ded5410d",
+    "snapchat-4CLICKS": "1781ccd23e45a5e9",
+    "snapchat-5CLICKS": "ec1b462413f38cb4",
+    "snapchat-30S": "ac58f38e2533f66b"
+  }
+}

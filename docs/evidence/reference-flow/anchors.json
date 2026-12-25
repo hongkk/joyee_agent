@@ -1,0 +1,1227 @@
+{
+  "snapshotHash": "416006da95d6e166d0c1bb960b090e60621a54a1eea20b0039bbeb209cedd26b",
+  "sourceEncoding": "UTF-8",
+  "positions": "UTF-16, zero-based [start, end), one-based line and column",
+  "scope": "Nearest enclosing named function covering the entire slice, if available",
+  "digest": "SHA-256 of the UTF-8 encoded slice",
+  "browserScriptCount": 47,
+  "browserScriptLiteralMatches": {
+    "inspirationReferenceMessage": 1,
+    "splitInspirationReference": 3,
+    "\"inspirationReferenceMessage\"": 0,
+    "\"splitInspirationReference\"": 0,
+    "competitor_replica": 0,
+    "playcraft-video-understanding": 1,
+    "playcraft-replica-validation": 1,
+    "game-replica-orchestration": 0,
+    "video understand": 0,
+    "video compare": 0
+  },
+  "inspirationModuleReferences": [
+    {
+      "moduleId": "611916",
+      "use": "inspirationReferenceMessage",
+      "occurrences": [
+        {
+          "file": "webjs/148ab00141593ea4.js",
+          "start": 67258,
+          "usage": "import"
+        }
+      ]
+    },
+    {
+      "moduleId": "420032",
+      "use": "splitInspirationReference",
+      "occurrences": [
+        {
+          "file": "webjs/7d8d00236c1c32e7.js",
+          "start": 165777,
+          "usage": "import"
+        },
+        {
+          "file": "webjs/7d8d00236c1c32e7.js",
+          "start": 205566,
+          "usage": "import"
+        },
+        {
+          "file": "webjs/99116627f5deab2c.js",
+          "start": 1576860,
+          "usage": "import"
+        }
+      ]
+    },
+    {
+      "moduleId": "820141",
+      "use": "inspirationHandoffSchema",
+      "occurrences": [
+        {
+          "file": "webjs/148ab00141593ea4.js",
+          "start": 67244,
+          "usage": "import"
+        },
+        {
+          "file": "webjs/148ab00141593ea4.js",
+          "start": 76635,
+          "usage": "import"
+        },
+        {
+          "file": "webjs/7d8d00236c1c32e7.js",
+          "start": 165759,
+          "usage": "import"
+        },
+        {
+          "file": "webjs/7d8d00236c1c32e7.js",
+          "start": 205548,
+          "usage": "import"
+        },
+        {
+          "file": "webjs/99116627f5deab2c.js",
+          "start": 184155,
+          "usage": "import"
+        }
+      ]
+    }
+  ],
+  "anchors": [
+    {
+      "id": "A01",
+      "file": "webjs/6bb96947e00539f2.js",
+      "label": "工作区与目录路由",
+      "line": 1,
+      "column": 13167,
+      "start": 13166,
+      "end": 15683,
+      "sha256": "df8a622e590b8af853b30b9a43e54df1b062332b14fb9eb511fc08b80b2042bb"
+    },
+    {
+      "id": "A02",
+      "file": "webjs/873ed46f8496399d.js",
+      "label": "通用上传字段和视频类型",
+      "line": 5,
+      "column": 6890,
+      "start": 491482,
+      "end": 492066,
+      "sha256": "284ec3b7d907ebcd2090885cba31512523ba6007f4df52d1b767dc7d56d631bf"
+    },
+    {
+      "id": "A03",
+      "file": "webjs/873ed46f8496399d.js",
+      "label": "动态额度默认值和原始大小",
+      "line": 9,
+      "column": 25434,
+      "start": 587992,
+      "end": 590252,
+      "sha256": "9eb0f98f397b49fe25da8053647e72a3f01be4fc052c70861f3210a99bd38582"
+    },
+    {
+      "id": "A04",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "读取策略与缓存",
+      "line": 27,
+      "column": 69195,
+      "start": 441583,
+      "end": 443539,
+      "scope": {
+        "name": "pg",
+        "start": 441583,
+        "end": 443556
+      },
+      "sha256": "a7b0aafb20cfd4d24eb27d077baf31d312db0bf8360d1891426cca1b8474a6a8"
+    },
+    {
+      "id": "A05",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "文件分类、目录冲突和额度校验",
+      "line": 27,
+      "column": 65470,
+      "start": 437858,
+      "end": 439599,
+      "sha256": "8f42390a42ce6973e1235ab00e0d36b3ef90f82442599c7c221b3c05f55bd867"
+    },
+    {
+      "id": "A06",
+      "file": "webjs/873ed46f8496399d.js",
+      "label": "分片阈值和初始化回执",
+      "line": 13,
+      "column": 155232,
+      "start": 753651,
+      "end": 756062,
+      "sha256": "1579a897a9cf346a0f81c5bf7935362f42516d48c9086de7d36fe032098b4c56"
+    },
+    {
+      "id": "A07",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "上传分片与清理",
+      "line": 27,
+      "column": 67212,
+      "start": 439600,
+      "end": 440145,
+      "sha256": "33b8425b40623bfb2788dfa2966d1e0170d5cf137a45903e0ff908f6e343926a"
+    },
+    {
+      "id": "A08",
+      "file": "webjs/6bb96947e00539f2.js",
+      "label": "目录、分片、视频和普通附件的请求",
+      "line": 1,
+      "column": 16273,
+      "start": 16272,
+      "end": 19688,
+      "scope": {
+        "name": "x",
+        "start": 16109,
+        "end": 25217
+      },
+      "sha256": "c68a089a48a6a2182f9b1c18df2341a8890f064d0acf86639c0f9768fc616d1f"
+    },
+    {
+      "id": "A09",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "工作区逐项上传与部分失败",
+      "line": 45,
+      "column": 53025,
+      "start": 1608408,
+      "end": 1611367,
+      "scope": {
+        "name": "upload",
+        "start": 1608408,
+        "end": 1611432
+      },
+      "sha256": "a1c9ec15f7256b70faf24586942a63b012aabb0fb30685210ba8fd6db3c23cbb"
+    },
+    {
+      "id": "A10",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "视频校验错误与十进制 MB",
+      "line": 27,
+      "column": 68076,
+      "start": 440464,
+      "end": 441434,
+      "sha256": "fc0feb7ba89ac5a7d30b99f6023c5ba86924a3c63d82e9703161a85351331073"
+    },
+    {
+      "id": "A11",
+      "file": "agent-zh.html",
+      "label": "视频与权限错误文案",
+      "line": 2,
+      "column": 416089,
+      "start": 438892,
+      "end": 439712,
+      "sha256": "d5d556d537cdf6e35eadbdb30df2c668a05956f6af01fc464d0bd004bb49a300"
+    },
+    {
+      "id": "A12",
+      "file": "webjs/873ed46f8496399d.js",
+      "label": "附件回执的字段结构",
+      "line": 5,
+      "column": 23707,
+      "start": 508299,
+      "end": 508821,
+      "sha256": "53fdc6e25005d20293ad2ba3b6b6acce1a3945f2f5210e713457ac47d61906c5"
+    },
+    {
+      "id": "A13",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "草稿持久化的筛选范围",
+      "line": 27,
+      "column": 36481,
+      "start": 408869,
+      "end": 409636,
+      "sha256": "8a5627d422bd60cedce5371b0b44302aed055e8c5d3192ab42565d1dec8e35cb"
+    },
+    {
+      "id": "A14",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "素材库导入和恢复回执",
+      "line": 45,
+      "column": 46555,
+      "start": 1601938,
+      "end": 1603871,
+      "scope": {
+        "name": "SR",
+        "start": 1579578,
+        "end": 1728928
+      },
+      "sha256": "69a67f4a23f73b2ab2de2e6b918987f06be62d98f72a169349263513c8bcb467"
+    },
+    {
+      "id": "A15",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "素材库导入部分成功",
+      "line": 45,
+      "column": 52063,
+      "start": 1607446,
+      "end": 1608232,
+      "scope": {
+        "name": "importLibrary",
+        "start": 1606503,
+        "end": 1608407
+      },
+      "sha256": "7ab0e3b775ae89f5abcf9a46f725940eda3926315f4cc2b24ca497e270e34a31"
+    },
+    {
+      "id": "C01",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "工程文件与已启用技能筛选",
+      "line": 45,
+      "column": 41298,
+      "start": 1596681,
+      "end": 1597133,
+      "scope": {
+        "name": "SR",
+        "start": 1579578,
+        "end": 1728928
+      },
+      "sha256": "5d965e850326f086185f22f679cfc9302abfec66188ec949e0e962489fafc1a5"
+    },
+    {
+      "id": "C02",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "选择文件、技能和会话",
+      "line": 45,
+      "column": 4394,
+      "start": 1559777,
+      "end": 1560553,
+      "scope": {
+        "name": "Su",
+        "start": 1549377,
+        "end": 1576645
+      },
+      "sha256": "52652cf14d5c9b370cf478a2b7d638a9909aae01aa8d2a1deaf7a19a78f8f7ce"
+    },
+    {
+      "id": "C03",
+      "file": "webjs/873ed46f8496399d.js",
+      "label": "工作模式与合并后的上下文约束",
+      "line": 1,
+      "column": 482973,
+      "start": 482972,
+      "end": 484775,
+      "sha256": "3613bc3b84a6956e0e1e7ee633537b1f886b124361b12f44556879075c284e17"
+    },
+    {
+      "id": "C04",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "固定及单轮引用合并",
+      "line": 2,
+      "column": 70268,
+      "start": 182693,
+      "end": 183318,
+      "sha256": "4d6012893d889f570e007017d381f685edeca49ec44981641f5c40bf1a37f5d4"
+    },
+    {
+      "id": "C05",
+      "file": "agent-zh.html",
+      "label": "固定规则和文字追加提示",
+      "line": 2,
+      "column": 33853,
+      "start": 56656,
+      "end": 58390,
+      "sha256": "3efe83bf836f829df040c6725a220c12758f1d20a7d3c1e0b29b6301e897a0a5"
+    },
+    {
+      "id": "C06",
+      "file": "webjs/6bb96947e00539f2.js",
+      "label": "引用失效错误映射",
+      "line": 1,
+      "column": 30651,
+      "start": 30650,
+      "end": 30898,
+      "sha256": "54db19aced3be74b9a76893562349d231b7078bbe11ddbbcc687271f9159bbb4"
+    },
+    {
+      "id": "C07",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "上下文可用性和当前会话排除",
+      "line": 45,
+      "column": 23856,
+      "start": 1579239,
+      "end": 1579576,
+      "sha256": "dbb366e4ff0ec18f1269daba1d4e08e5631d684825c96bbedfb50726ef75466f"
+    },
+    {
+      "id": "C08",
+      "file": "webjs/42da1470a894ceb4.js",
+      "label": "按扩展名区分图片、视频、二进制和代码",
+      "line": 1,
+      "column": 13051,
+      "start": 13050,
+      "end": 15127,
+      "sha256": "728f225fab185b08fba999c83145edea2afda8f9010bb8e9f6af21d030922712"
+    },
+    {
+      "id": "C09",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "引用检索按工程和版本过滤缓存",
+      "line": 45,
+      "column": 39357,
+      "start": 1594740,
+      "end": 1595499,
+      "scope": {
+        "name": "SR",
+        "start": 1579578,
+        "end": 1728928
+      },
+      "sha256": "2df65c7ce00ec5c9f464d9e7b9ebc96ad407652e73b9031a7e8c7cb37359d29d"
+    },
+    {
+      "id": "I01",
+      "file": "agent-zh.html",
+      "label": "灵感详情、复刻和草稿文案",
+      "line": 2,
+      "column": 550938,
+      "start": 573741,
+      "end": 575252,
+      "sha256": "86ab7e9a4636ba34a184c7f2e1c4922b0d39c09e69bd46b08913dbeeded4810b"
+    },
+    {
+      "id": "I02",
+      "file": "agent-public.html",
+      "label": "英文灵感参考说明",
+      "line": 2,
+      "column": 858430,
+      "start": 881601,
+      "end": 881672,
+      "sha256": "5861665f12295a7725fa80c16611652026e923995a52db82e20283694f360962"
+    },
+    {
+      "id": "I03",
+      "file": "page/b93fa5ce640ac7b0.js",
+      "label": "公开页灵感查询",
+      "line": 1,
+      "column": 10775,
+      "start": 10774,
+      "end": 12604,
+      "sha256": "433618418f56a5753f86680e366b1e7c4ab25f134dd5265e17e6518abec8409f"
+    },
+    {
+      "id": "I04",
+      "file": "webjs/d8af959b476195c5.js",
+      "label": "工作区灵感查询",
+      "line": 9,
+      "column": 3461,
+      "start": 9295,
+      "end": 11125,
+      "sha256": "84ad58eadf6f8f6ff0b87930e001c97d5c7d6fbaeccbe5df0864852e118f5652"
+    },
+    {
+      "id": "I05",
+      "file": "webjs/148ab00141593ea4.js",
+      "label": "灵感接入、团队与版本检查",
+      "line": 60,
+      "column": 23359,
+      "start": 67572,
+      "end": 69375,
+      "scope": {
+        "name": "m",
+        "start": 67572,
+        "end": 71434
+      },
+      "sha256": "9830539ba79a54abcfc58f4d380d25c0378c95e4b3066f5d9634ca58dbb76be5"
+    },
+    {
+      "id": "I06",
+      "file": "webjs/148ab00141593ea4.js",
+      "label": "二次取详情、组装、移除和发送门槛",
+      "line": 61,
+      "column": 304,
+      "start": 69680,
+      "end": 71461,
+      "sha256": "05494b982ce37183712a70de2dddd5a91ecaa535e473a850c166555171887425"
+    },
+    {
+      "id": "I07",
+      "file": "webjs/148ab00141593ea4.js",
+      "label": "按团队和分析版本读取详情",
+      "line": 61,
+      "column": 5159,
+      "start": 74535,
+      "end": 74697,
+      "scope": {
+        "name": "detail",
+        "start": 74535,
+        "end": 74705
+      },
+      "sha256": "59ee977a355fbcc73425835a53c0fca1bd414586b4f664bff51feea3a92b12cd"
+    },
+    {
+      "id": "I08",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "已有工作区启用创作",
+      "line": 45,
+      "column": 87668,
+      "start": 1643051,
+      "end": 1643151,
+      "scope": {
+        "name": "SR",
+        "start": 1579578,
+        "end": 1728928
+      },
+      "sha256": "38f57c0456af6fd97c284ac59fc1ce4b2a2b34f6738b9b1150bd59ab3f4e675b"
+    },
+    {
+      "id": "I09",
+      "file": "webjs/148ab00141593ea4.js",
+      "label": "会话灵感归因接口",
+      "line": 60,
+      "column": 21068,
+      "start": 65281,
+      "end": 65423,
+      "scope": {
+        "name": "o",
+        "start": 64532,
+        "end": 67078
+      },
+      "sha256": "a270f1245070dfce10117284c45bd8154aea1162b20e575c55ef704e59add447"
+    },
+    {
+      "id": "I10",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "回合提交前先绑定灵感",
+      "line": 33,
+      "column": 20882,
+      "start": 619771,
+      "end": 619884,
+      "scope": {
+        "name": "xs",
+        "start": 619771,
+        "end": 619885
+      },
+      "sha256": "37a98d0e5315a416f16b21dd62a4b546996fe6e45d2b773fcaa67eb29d09b1c3"
+    },
+    {
+      "id": "I11",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "归因回执和来源校验",
+      "line": 45,
+      "column": 269171,
+      "start": 1824554,
+      "end": 1824828,
+      "scope": {
+        "name": "ek",
+        "start": 1824245,
+        "end": 1824924
+      },
+      "sha256": "78254c3f099d1e8f79674188a5082fe0fe5efc0c73f69e4a8047412d259b556b"
+    },
+    {
+      "id": "I12",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "绑定来源时传目录",
+      "line": 45,
+      "column": 311415,
+      "start": 1866798,
+      "end": 1866891,
+      "scope": {
+        "name": "ir",
+        "start": 1862669,
+        "end": 1867460
+      },
+      "sha256": "eba9e4a99afa81ce3160c7b772d68bac86b20f4db537b2841f00a82bad3ab603"
+    },
+    {
+      "id": "I13",
+      "file": "webjs/7d8d00236c1c32e7.js",
+      "label": "消息还原灵感卡与原素材链接",
+      "line": 1,
+      "column": 165814,
+      "start": 165813,
+      "end": 166647,
+      "scope": {
+        "name": "k",
+        "start": 165813,
+        "end": 166726
+      },
+      "sha256": "33e23cc0295903123ed3dc50f658e87b2350ad11f8c10e1c265d2dbf374b6afc"
+    },
+    {
+      "id": "I14",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "快捷开场只写草稿并聚焦",
+      "line": 45,
+      "column": 151789,
+      "start": 1707172,
+      "end": 1707385,
+      "scope": {
+        "name": "SR",
+        "start": 1579578,
+        "end": 1728928
+      },
+      "sha256": "c23cc21e6c92759d2ea65030b02e8ec2a43adcd6aa1743caf137b0397f47ef55"
+    },
+    {
+      "id": "I15",
+      "file": "agent-zh.html",
+      "label": "快捷开场提示词",
+      "line": 2,
+      "column": 433358,
+      "start": 456161,
+      "end": 456215,
+      "sha256": "f7c0b29d3a0dae88a7035fe037b09e342fa91d41c43c8eb6f1dee4d3aa3c8cee"
+    },
+    {
+      "id": "I16",
+      "file": "agent-zh.html",
+      "label": "其他场景的品类及 URL 入口文案",
+      "line": 2,
+      "column": 253573,
+      "start": 276376,
+      "end": 277097,
+      "sha256": "a3467bf6993c80719ef41bc4026d1938959a5ad7926e6ed77c7e068035416dd6"
+    },
+    {
+      "id": "I17",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "清理匹配工作区和会话的灵感参数",
+      "line": 33,
+      "column": 20996,
+      "start": 619885,
+      "end": 620472,
+      "scope": {
+        "name": "xo",
+        "start": 619885,
+        "end": 620485
+      },
+      "sha256": "f2aa9c38f6f0bbbb27c0d1448949814b6f78c219761f10f6996469d44001d054"
+    },
+    {
+      "id": "R01",
+      "file": "webjs/7d8d00236c1c32e7.js",
+      "label": "候选列表和已导入快照查询",
+      "line": 1,
+      "column": 116972,
+      "start": 116971,
+      "end": 117563,
+      "sha256": "043d374c9144da744c2b49c1f0f57f1a1717dea43365cccd179f70ff432d1667"
+    },
+    {
+      "id": "R02",
+      "file": "webjs/873ed46f8496399d.js",
+      "label": "Remix 候选与导出限制",
+      "line": 1,
+      "column": 477620,
+      "start": 477619,
+      "end": 481210,
+      "sha256": "8c118446a95f2af09d3ba2b88368d05b73ee8dd4962c8cd7e044d9fe754428c8"
+    },
+    {
+      "id": "R03",
+      "file": "webjs/873ed46f8496399d.js",
+      "label": "导入回执与本轮引用字段",
+      "line": 1,
+      "column": 481421,
+      "start": 481420,
+      "end": 482010,
+      "sha256": "fb45e5d89bd487613a693c69b6eb267e3a2628d0221e5baa74fa001409e4663c"
+    },
+    {
+      "id": "R04",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "按工程排队、核对回执、合并引用",
+      "line": 45,
+      "column": 82281,
+      "start": 1637664,
+      "end": 1641992,
+      "scope": {
+        "name": "SR",
+        "start": 1579578,
+        "end": 1728928
+      },
+      "sha256": "7498418089c787d60fd0047dd2c73e14312bbe9e7cad2266480bf566100abd45"
+    },
+    {
+      "id": "R05",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "导入错误、重试与移除",
+      "line": 27,
+      "column": 111888,
+      "start": 484276,
+      "end": 485605,
+      "scope": {
+        "name": "ho",
+        "start": 483287,
+        "end": 485877
+      },
+      "sha256": "d456ed09a90eaae3402bbf89ab9a8f5d98f321590cc9304a24905187035a5e55"
+    },
+    {
+      "id": "R06",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "引用详情同时核对标识与摘要",
+      "line": 27,
+      "column": 108030,
+      "start": 480418,
+      "end": 480622,
+      "scope": {
+        "name": "hn",
+        "start": 480175,
+        "end": 483268
+      },
+      "sha256": "5b4122fe660c141752b6eaaf718713b650e17b60486d7814c22862fc73db6aad"
+    },
+    {
+      "id": "R07",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "首条消息等待 Remix 导入",
+      "line": 45,
+      "column": 98104,
+      "start": 1653487,
+      "end": 1654573,
+      "scope": {
+        "name": "SR",
+        "start": 1579578,
+        "end": 1728928
+      },
+      "sha256": "a54e70f67fc0b85c9eff725369c83cb135b9d11dae26124cb6819add37ab53b4"
+    },
+    {
+      "id": "S01",
+      "file": "webjs/873ed46f8496399d.js",
+      "label": "旧版视频相关技能名称",
+      "line": 1,
+      "column": 446995,
+      "start": 446994,
+      "end": 447921,
+      "sha256": "9f3ac05439a1613acdc6d27886d348e6dcf91e1f07e3ef883f155f9510db4ddc"
+    },
+    {
+      "id": "S02",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "迁移入口的来源校验",
+      "line": 34,
+      "column": 7507,
+      "start": 1043903,
+      "end": 1044356,
+      "scope": {
+        "name": "jp",
+        "start": 1038029,
+        "end": 1044900
+      },
+      "sha256": "96ce9251e9efd914048fb0489dd1e69b0659899359bbea78dcc04fda62d06156"
+    },
+    {
+      "id": "S03",
+      "file": "web-skills.cjs",
+      "label": "历史摘要中的技能及可选项",
+      "line": 7,
+      "column": 2,
+      "start": 778,
+      "end": 3175,
+      "sha256": "61462cbb600e2d25edf65aaa7ebda1a0a273ee7af35e038b00189cb2e00c648c"
+    },
+    {
+      "id": "S04",
+      "file": "web-skills.cjs",
+      "label": "历史报告列出的命令族",
+      "line": 32,
+      "column": 2,
+      "start": 4052,
+      "end": 4613,
+      "sha256": "aa628d32b9865e0704a0c78eb11849c3fb0eded08951be116bcb42d427e74d32"
+    },
+    {
+      "id": "T01",
+      "file": "agent-zh.html",
+      "label": "只读、确认和自动模式的界面说明",
+      "line": 2,
+      "column": 408667,
+      "start": 431470,
+      "end": 431811,
+      "sha256": "bc5d5361e925eaf77a27c4324fb18a3e5b513532625d8cf2cdc28024071fdba1"
+    },
+    {
+      "id": "T02",
+      "file": "webjs/873ed46f8496399d.js",
+      "label": "权限枚举",
+      "line": 1,
+      "column": 454970,
+      "start": 454969,
+      "end": 455538,
+      "sha256": "57552e8596cf2483ccfedddab9d6edda8191c18009c3bebd2c65888cd6764c84"
+    },
+    {
+      "id": "T03",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "项目访问与编辑门槛",
+      "line": 45,
+      "column": 26420,
+      "start": 1581803,
+      "end": 1585764,
+      "scope": {
+        "name": "SR",
+        "start": 1579578,
+        "end": 1728928
+      },
+      "sha256": "e8c79c7c746689db2e534fdd09d36259add60bb09a73e00025e83815aea804de"
+    },
+    {
+      "id": "T04",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "工作中阻止上传与限制补充",
+      "line": 45,
+      "column": 81805,
+      "start": 1637188,
+      "end": 1642774,
+      "scope": {
+        "name": "SR",
+        "start": 1579578,
+        "end": 1728928
+      },
+      "sha256": "43daae7244d47620f830570694a1e8aa6ee39dd40587ca058daa1b95d65816a0"
+    },
+    {
+      "id": "T05",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "补充只送文字，正常回合可带附件或引用",
+      "line": 45,
+      "column": 103512,
+      "start": 1658895,
+      "end": 1660450,
+      "scope": {
+        "name": "sX",
+        "start": 1658895,
+        "end": 1661278
+      },
+      "sha256": "79e12aea2a2238095ad2d8bc3f70ace1941c7d13c74ef3602dd87503afc2a3b6"
+    },
+    {
+      "id": "T06",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "回合请求、附件标识和归因失败",
+      "line": 45,
+      "column": 108480,
+      "start": 1663863,
+      "end": 1664510,
+      "scope": {
+        "name": "SR",
+        "start": 1579578,
+        "end": 1728928
+      },
+      "sha256": "2394426f5c422bdb4f75a4babfe5a673cad95ed2fc24f5099f80d7f87491c417"
+    },
+    {
+      "id": "T07",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "分配回合标识前后的失败恢复",
+      "line": 45,
+      "column": 110930,
+      "start": 1666313,
+      "end": 1667507,
+      "scope": {
+        "name": "SR",
+        "start": 1579578,
+        "end": 1728928
+      },
+      "sha256": "f67010cdae1156c1b21f13eebcb5478d4784aa0abaae85023902d134dab192b8"
+    },
+    {
+      "id": "T08",
+      "file": "webjs/873ed46f8496399d.js",
+      "label": "操作属性和状态集合",
+      "line": 9,
+      "column": 28916,
+      "start": 591474,
+      "end": 593888,
+      "sha256": "ff04607621b353f79c09b28ae6602167bda3f08b6433ba8b2af482872c22778c"
+    },
+    {
+      "id": "T09",
+      "file": "webjs/873ed46f8496399d.js",
+      "label": "运行时回执可选字段",
+      "line": 9,
+      "column": 32790,
+      "start": 595348,
+      "end": 597807,
+      "sha256": "faf04e049324aee20a0d3cc4434275870b0effb282ddf5b9186cc9d91789e14d"
+    },
+    {
+      "id": "T10",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "排队、核对与等待审批",
+      "line": 45,
+      "column": 113373,
+      "start": 1668756,
+      "end": 1670490,
+      "scope": {
+        "name": "SR",
+        "start": 1579578,
+        "end": 1728928
+      },
+      "sha256": "27660d10f4c716409a6cf589f615244a720f4b2daeb4c908fbc8e34711017efd"
+    },
+    {
+      "id": "T11",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "审批授权与作答分离",
+      "line": 45,
+      "column": 155138,
+      "start": 1710521,
+      "end": 1710738,
+      "scope": {
+        "name": "SR",
+        "start": 1579578,
+        "end": 1728928
+      },
+      "sha256": "5b91f07b9ff80e04f9feb0fb39c49903dba59dba4ec350919c280b0125de97f5"
+    },
+    {
+      "id": "T12",
+      "file": "webjs/6bb96947e00539f2.js",
+      "label": "SSE 按游标重连",
+      "line": 1,
+      "column": 27809,
+      "start": 27808,
+      "end": 28115,
+      "scope": {
+        "name": "E",
+        "start": 27449,
+        "end": 29656
+      },
+      "sha256": "966b8cade428845dc15b2c614a2289c4e198727a48c9bb272a42abbce63423e3"
+    },
+    {
+      "id": "T13",
+      "file": "webjs/7d8d00236c1c32e7.js",
+      "label": "审批类型",
+      "line": 1,
+      "column": 135981,
+      "start": 135980,
+      "end": 136185,
+      "sha256": "0305e8f0fb663cc065017341fb3df03ff0f8623d0d613d9eec80c6b60646face"
+    },
+    {
+      "id": "T14",
+      "file": "webjs/7d8d00236c1c32e7.js",
+      "label": "消息、条目与回合终态事件",
+      "line": 1,
+      "column": 138935,
+      "start": 138934,
+      "end": 139196,
+      "sha256": "11b4e4d34b062b906b136205528903bebc23755ec0767d3f2d7a855ed3e55372"
+    },
+    {
+      "id": "T15",
+      "file": "webjs/7d8d00236c1c32e7.js",
+      "label": "累积命令输出",
+      "line": 1,
+      "column": 147866,
+      "start": 147865,
+      "end": 148093,
+      "scope": {
+        "name": "eI",
+        "start": 145608,
+        "end": 156570
+      },
+      "sha256": "8f9243f97d87bd153f5273af4082cbdfd7e4665353826594b3174e8335ee3d5d"
+    },
+    {
+      "id": "T16",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "已提交占位与历史去重",
+      "line": 45,
+      "column": 154424,
+      "start": 1709807,
+      "end": 1710260,
+      "scope": {
+        "name": "SR",
+        "start": 1579578,
+        "end": 1728928
+      },
+      "sha256": "7ec4db90387ec7780da5725698aa6393988e859ba71700397c4df152fdf7023f"
+    },
+    {
+      "id": "T17",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "继续请求面向已分配原生回合的失败或中断",
+      "line": 45,
+      "column": 173545,
+      "start": 1728928,
+      "end": 1729075,
+      "scope": {
+        "name": "S$",
+        "start": 1728928,
+        "end": 1729101
+      },
+      "sha256": "029bb14b0a33bdcb0910067e562bb04d88f78116d64b90d04858b82cd6497722"
+    },
+    {
+      "id": "U01",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "输入区菜单顺序",
+      "line": 45,
+      "column": 14690,
+      "start": 1570073,
+      "end": 1572857,
+      "scope": {
+        "name": "Su",
+        "start": 1549377,
+        "end": 1576645
+      },
+      "sha256": "2d4c033fe5a06f622ddd8f87f7130eb837cb36195d9988d7294c50c8e4a81f8f"
+    },
+    {
+      "id": "U02",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "输入法组合保护",
+      "line": 45,
+      "column": 10670,
+      "start": 1566053,
+      "end": 1566869,
+      "scope": {
+        "name": "Su",
+        "start": 1549377,
+        "end": 1576645
+      },
+      "sha256": "ac36667c970ce258d5cb4daadcb58d9601c2f5f01f41ac02af58cd08b999b9c1"
+    },
+    {
+      "id": "U03",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "空项目草稿与发送校验",
+      "line": 45,
+      "column": 242727,
+      "start": 1798110,
+      "end": 1801139,
+      "scope": {
+        "name": "CR",
+        "start": 1798110,
+        "end": 1809174
+      },
+      "sha256": "ab7744e7e5bc80e06f1442fa2f1e50cba0903f6375a1e0333c00d98b774fa973"
+    },
+    {
+      "id": "U04",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "空项目去重与选择校验",
+      "line": 45,
+      "column": 246134,
+      "start": 1801517,
+      "end": 1801705,
+      "scope": {
+        "name": "ev",
+        "start": 1801271,
+        "end": 1801745
+      },
+      "sha256": "38a815159bfb8511da16c86409ffa9970926f2bc224bb0ca4f8471b572326fe5"
+    },
+    {
+      "id": "U05",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "空项目附件、素材与 Remix",
+      "line": 45,
+      "column": 250985,
+      "start": 1806368,
+      "end": 1808192,
+      "scope": {
+        "name": "CR",
+        "start": 1798110,
+        "end": 1809174
+      },
+      "sha256": "ef489077410b532c3ea2405c9cf8c9151e32010e25a66ebdcf35968ccf39c58c"
+    },
+    {
+      "id": "U06",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "首次发送建默认项目",
+      "line": 45,
+      "column": 278743,
+      "start": 1834126,
+      "end": 1835256,
+      "scope": {
+        "name": "Cz",
+        "start": 1809563,
+        "end": 1881343
+      },
+      "sha256": "7a3dfccd99cc0be6d16089aad277b321a9dacfe52d6a7e93bc2b91696a752d26"
+    },
+    {
+      "id": "U07",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "首次上传数量核对与建会话",
+      "line": 45,
+      "column": 96171,
+      "start": 1651554,
+      "end": 1653145,
+      "scope": {
+        "name": "SR",
+        "start": 1579578,
+        "end": 1728928
+      },
+      "sha256": "0889b017000b7f1af4c9830f50ca06348c638bc349ea2a582907048dfe430c9f"
+    },
+    {
+      "id": "U08",
+      "file": "agent-zh.html",
+      "label": "首次发送、失败及重选文案",
+      "line": 2,
+      "column": 388148,
+      "start": 410951,
+      "end": 411771,
+      "sha256": "4cd6bc98156a349f8500de782d17114931d81337d2c4056197e971f30ce82227"
+    },
+    {
+      "id": "U09",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "已有工作区拖放、选择和移除",
+      "line": 45,
+      "column": 161847,
+      "start": 1717230,
+      "end": 1719399,
+      "scope": {
+        "name": "SR",
+        "start": 1579578,
+        "end": 1728928
+      },
+      "sha256": "ac52c09ac5b12e46f21ecf0c4271978d568abc6d67ae5d832f3564981b1f4017"
+    },
+    {
+      "id": "U10",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "工作区上传弹窗",
+      "line": 27,
+      "column": 120136,
+      "start": 492524,
+      "end": 496837,
+      "scope": {
+        "name": "hN",
+        "start": 492524,
+        "end": 496849
+      },
+      "sha256": "63b0c9c77eef0ead5d87cc91c5343160d2c8eb832cc3f42e0e6319f40a267133"
+    },
+    {
+      "id": "U11",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "工作区附件入口与回焦",
+      "line": 45,
+      "column": 171834,
+      "start": 1727217,
+      "end": 1727711,
+      "scope": {
+        "name": "SR",
+        "start": 1579578,
+        "end": 1728928
+      },
+      "sha256": "ea72c5e8026ac647144367b2c95047f1f3ddeeceb07973435a730da059fd5468"
+    },
+    {
+      "id": "U12",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "拖放文件和递归读取目录",
+      "line": 27,
+      "column": 100281,
+      "start": 472669,
+      "end": 473639,
+      "sha256": "ab7322ab979214675362b67a6c0a18af86e4694e727858df1f7b610434ab13e0"
+    },
+    {
+      "id": "U13",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "作用域切换、剪贴板与拖入",
+      "line": 27,
+      "column": 101263,
+      "start": 473651,
+      "end": 475407,
+      "scope": {
+        "name": "p5",
+        "start": 473651,
+        "end": 475452
+      },
+      "sha256": "042661a1f54879ed885e195b7b68a082d7e747cba01b29762aa652e6b641049b"
+    },
+    {
+      "id": "U14",
+      "file": "agent-zh.html",
+      "label": "上传对话框及失败说明",
+      "line": 2,
+      "column": 417089,
+      "start": 439892,
+      "end": 440426,
+      "sha256": "b87fe6dcea9fc5a1f9b58edd6e57fe7b01dc412b293d96ad4e6d9402152d825b"
+    },
+    {
+      "id": "U15",
+      "file": "webjs/99116627f5deab2c.js",
+      "label": "工作区输入框绑定附件、素材库、云盘和 Remix",
+      "line": 45,
+      "column": 165427,
+      "start": 1720810,
+      "end": 1721055,
+      "scope": {
+        "name": "SR",
+        "start": 1579578,
+        "end": 1728928
+      },
+      "sha256": "5f1ac9dff19d0acf64609e4f24faa99c5c70e02b10e5d3cf133cb85fbebc211b"
+    },
+    {
+      "id": "V01",
+      "file": "webjs/148ab00141593ea4.js",
+      "label": "预览媒体分类",
+      "line": 66,
+      "column": 103077,
+      "start": 186128,
+      "end": 186569,
+      "sha256": "88b2dcc80e95873c886e16a1467cc6d398cc216ed0b456fabe61c5f6509ce9a4"
+    },
+    {
+      "id": "V02",
+      "file": "webjs/7d8d00236c1c32e7.js",
+      "label": "来源对话框按类型展示",
+      "line": 1,
+      "column": 106397,
+      "start": 106396,
+      "end": 108812,
+      "scope": {
+        "name": "J",
+        "start": 106396,
+        "end": 110082
+      },
+      "sha256": "6266ba4c32b13f8c81e5001789d79a700faebb1ff6021067beca44f595ca3428"
+    },
+    {
+      "id": "V03",
+      "file": "webjs/7d8d00236c1c32e7.js",
+      "label": "HTML 作为文本读取",
+      "line": 1,
+      "column": 110083,
+      "start": 110082,
+      "end": 111592,
+      "sha256": "990abe7f90991ded96f265b86c7c2bb77251531633d22145621a79ea22f88776"
+    },
+    {
+      "id": "V04",
+      "file": "webjs/7d8d00236c1c32e7.js",
+      "label": "附件卡分类和预览条件",
+      "line": 1,
+      "column": 111888,
+      "start": 111887,
+      "end": 116330,
+      "sha256": "27026e29247f7beed76a59fb4766be0c6d676248181e52243a759d518d217f8a"
+    },
+    {
+      "id": "V05",
+      "file": "webjs/7d8d00236c1c32e7.js",
+      "label": "历史附件内容与来源卡",
+      "line": 1,
+      "column": 243566,
+      "start": 243565,
+      "end": 244052,
+      "scope": {
+        "name": "e4",
+        "start": 242660,
+        "end": 245292
+      },
+      "sha256": "acbc6d420992a402c2cea99f9496557e300efc6de06962a6c4c8429af6d03371"
+    },
+    {
+      "id": "V06",
+      "file": "webjs/7d8d00236c1c32e7.js",
+      "label": "历史消息的参考区解析器",
+      "line": 1,
+      "column": 134491,
+      "start": 134490,
+      "end": 135963,
+      "sha256": "9190e24f748f23262e85dc16cd7801b48a3241b4ecf2543637b677242fed414b"
+    }
+  ]
+}

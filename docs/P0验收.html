@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; connect-src 'none'; object-src 'none'; frame-src 'none'; script-src 'self' file:; style-src 'self' 'unsafe-inline'">
+<title>PlayCraft · 参考生成与 Git 验收</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;scroll-padding-top:20px}
+body{margin:0;color:#eef3ff;background:#0e1624;font:15px/1.64 "Segoe UI","Microsoft YaHei",sans-serif}
+a{color:#b4acff;text-underline-offset:4px;text-decoration-thickness:1px}a:hover{color:white}
+button,a{touch-action:manipulation}button{font:inherit;font-size:14px;cursor:pointer;border:1px solid #394861;color:inherit;border-radius:9px;background:#202d42;padding:7px 14px}button:hover{border-color:#a99cf7}
+button[aria-pressed=true]{background:#39346a;border-color:#9986ff;color:white}
+button:disabled{opacity:.48;cursor:default}
+:focus-visible{outline:3px solid #73e0bc;outline-offset:4px}
+header,main,footer{margin:auto;width:min(1170px,94%)}
+header,.row,.controls,.links,.labels,footer{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+header,footer{padding:18px 0;border-bottom:1px solid #2d3a50;justify-content:space-between}
+header img{width:29px;height:29px}header b{font-size:19px;letter-spacing:.1px}small,.muted,figcaption,footer{font-size:13px;color:#a9bbd3}
+header small,.eyebrow{letter-spacing:.08em;color:#80e8c4}h1{font-size:clamp(26px,3.8vw,42px);margin:20px 0 0;letter-spacing:-.03em;line-height:1.36}
+h2,h3,p,figure{margin:0}h2{font-size:23px}h3{font-size:17px}
+.lead{margin:6px 0 18px;color:#bac9e0;max-width:68em}
+.controls{gap:7px}.links{gap:8px 19px}.row{justify-content:space-between}
+.panel{border:1px solid #32415b;background:#172234;border-radius:16px;padding:18px}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(292px,340px);gap:24px}
+.stage>*,.images>*{min-width:0}
+.images{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+.images figcaption{text-align:center;margin:2px auto 8px}
+.images img{display:block;width:100%;max-height:425px;aspect-ratio:390/844;object-fit:contain;border-radius:9px;background:#0b1321}
+aside{border-left:1px solid #36415a;padding-left:24px;display:flex;flex-direction:column;gap:14px}
+.score{display:flex;gap:14px;align-items:baseline}.score strong{font-size:41px;color:#70e4c1;font-weight:650;line-height:1.18}
+.score small{font-size:15px}
+.data{border-block:1px solid #32415b;padding:12px 0;display:grid;grid-template-columns:85px 1fr;gap:5px;color:#b8c9df}
+code{font:14px/1.75 Consolas,monospace;letter-spacing:.3px;color:white;overflow-wrap:anywhere}
+hr{border:none;border-top:1px solid #2d3a50;margin:28px 0}input[type=range]{flex:1 1 120px;min-width:75px;accent-color:#ad9afd}
+.jump{border-radius:8px;text-decoration:none;background:#6753dc;color:white;display:inline-block;padding:7px 14px}
+.jump:hover{background:#816bf9}#timeline{font-variant-numeric:tabular-nums}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:15px 0}
+.steps img{display:block;width:100%;aspect-ratio:1.72;object-fit:cover;object-position:top;border-radius:8px;border:1px solid #364560;margin-bottom:14px}
+.steps p{margin-top:6px;color:#bbcae1;font-size:14px}
+footer{border-top:1px solid #2d3a50;border-bottom:none;margin-top:30px;padding:24px 0}
+.colors{display:inline-block;border-radius:50%;background:#80e8c4;width:8px;height:8px;margin-right:8px}
+@media(max-width:870px){.stage{grid-template-columns:1fr}aside{border-left:none;border-top:1px solid #32415b;padding:18px 0 0;gap:12px}.steps{grid-template-columns:1fr}.steps img{max-height:330px}.images img{max-height:375px}}
+@media(max-width:530px){body{font-size:14px}header small{display:none}header,footer{gap:10px;padding:14px 0}.panel{padding:12px}.images{gap:5px}.controls{gap:6px}.controls button{font-size:13px;padding:6px 10px}.images figcaption{font-size:12px}.links{gap:8px 12px}.row{gap:8px}.stage{gap:14px}.score strong{font-size:34px}.jump{font-size:13px;padding:6px 10px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="controls"><img src="../portal/brand/logo.svg" alt=""><b>PlayCraft</b><small>本机工作台 · 0.3.0</small></div>
+  <nav class="links"><a href="验收导航.html">全部验收</a><a class="jump" href="http://127.0.0.1:4380/agent">打开 Agent</a></nav>
+</header>
+<main>
+  <h1>从参考素材到可玩游戏</h1>
+  <p class="lead">用原创游戏《暮色信标》做四次独立测试。每次从空白 Cocos 工程开始，调用本机 Codex 生成一次、修正一次。</p>
+  <div class="stage panel">
+    <section aria-label="逐帧对比">
+      <div class="controls" role="group" aria-label="选择输入">
+        <button data-case="html" aria-pressed="true">HTML</button>
+        <button data-case="image">首屏图</button>
+        <button data-case="video">视频＋标注</button>
+        <button data-case="inferred">视频自动推测</button>
+      </div>
+      <div class="images">
+        <figure><figcaption>原始参考</figcaption><a id="source" target="_blank" rel="noopener"><img alt="参考素材的采样画面"></a></figure>
+        <figure><figcaption>Cocos 试玩</figcaption><a id="actual" target="_blank" rel="noopener"><img alt="真实构建的浏览器截图"></a></figure>
+        <figure><figcaption>差异热图</figcaption><a id="diff" target="_blank" rel="noopener"><img alt="同一时点的画面差异"></a></figure>
+      </div>
+      <div class="controls">
+        <button id="prev" aria-label="上一帧">←</button><input type="range" min="0" step="1" value="0" aria-label="选择时间点" id="position">
+        <button id="next" aria-label="下一帧">→</button>
+        <small id="timeline" aria-live="polite"></small>
+      </div>
+      <p class="muted">点图查看原图。橙红色标记像素差异，紫色斜纹提示画幅比例差异。</p>
+    </section>
+    <aside aria-label="测量结果">
+      <h2 id="case-title">HTML</h2>
+      <div class="controls" role="group" aria-label="选择版本"><button data-version="0">首次</button><button data-version="1">修正后</button></div>
+      <div><div class="score"><strong id="rating"></strong><small id="grade"></small></div>
+        <p id="trial" class="muted"></p>
+      </div>
+      <p id="finding"></p>
+      <div class="data">
+        <span>构建</span><code id="job"></code>
+        <span>对话回合</span><code id="turn"></code>
+        <span id="relation">源码提交</span><code id="commit"></code>
+      </div>
+      <div class="links"><a id="report">原始记录</a><a id="group">完整对比图</a><a id="input">查看输入</a></div>
+      <p class="muted">测试目标设为 99 分，四组均未达到。画面分只衡量采样时刻的视觉差异。另行操作游戏，四组修正版都触发了开局、成功、失败、重试和下载事件。</p>
+    </aside>
+  </div>
+  <hr>
+  <div class="row"><h2>自己试一次</h2><div class="links"><a href="../release/Lantern-playable.html" target="_blank" rel="noopener">试玩 HTML 修正版</a><a class="jump" href="../release/Lantern-reference-kit.zip" download>下载 8 份源码与可玩包</a></div></div>
+  <p class="lead">解压后，把 <code>inputs</code> 里的一个文件拖进空白工程的对话框。点击素材卡片核对采样时间，按需设置点击、拖动和最多两次额外修正。发送时可能使用账号额度。</p>
+  <p class="panel">请根据我上传的原创参考，在当前 Cocos 工程中还原界面和交互，保留打点，完成开局、胜负、重试和下载。请编译，按参考时间轴试玩并修正差异。</p>
+  <hr>
+  <div class="row"><h2>如何回到以前的版本</h2><a href="git-ui.md">Git 操作说明</a></div>
+  <div class="steps">
+    <article class="panel"><a href="evidence/p0/git-ui/chat-history.png"><img src="evidence/p0/git-ui/chat-history.png" alt="对话中的 Git 提交卡片"></a>
+      <h3>01　从对话找提交</h3><p>有实际文件变动的同一轮对话会合并提交。点击回复下方的短编号，核对来源对话、差异和对应构建。</p></article>
+    <article class="panel"><a href="evidence/p0/image-repeat/highest.png"><img src="evidence/p0/image-repeat/highest.png" alt="在对比面板选取首屏分数最高的构建"></a>
+      <h3>02　找回中间版本</h3><p>对比面板里可以直接试玩每次成功的构建。点击“另存为新工程”可按该版源码建立独立仓库，原工程不变。</p></article>
+    <article class="panel"><a href="evidence/p0/git-ui/rollback-preview.png"><img src="evidence/p0/git-ui/rollback-preview.png" alt="确认前查看回滚涉及的文件"></a>
+      <h3>03　恢复历史提交</h3><p>在版本记录中选中目标，预览差异再确认。回滚会新增一条提交。存在未提交修改时，先核对并处理本地文件。</p></article>
+  </div>
+  <p class="muted"><span class="colors"></span>受控补丁回归已核对 Git、构建和两次服务重启。回滚后真实点击，35 颗 15 步版本剩 14 步，初始版本剩 11 步。</p>
+</main>
+<footer><span>PlayCraft · 本机离线验收</span><div class="links"><a href="原站参考生成流程.md">原站流程</a><a href="P0验收.md">复测步骤</a><a href="evidence/p0/tests.tap">267 项测试</a><a href="evidence/p0/git-qa/result.json">Git 记录</a></div></footer>
+<script src="evidence/p0/examples.js"></script>
+<script src="p0-guide.js"></script>
+</body></html>

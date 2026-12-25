@@ -1,0 +1,39 @@
+{
+  "checks": [
+    "已建立成功构建和可操作的首版预览",
+    "删去一个成功事件后构建失败，明确提示新修改未生效，旧版仍能消除且剩 11 步",
+    "真实模型读取了 build_log，补丁与原正确文件逐字节相符，用户确认前保持失败版本",
+    "批准后建立检查点，新构建成功，源文件摘要恢复，点击后果冻剩余 11 步",
+    "主动释放本工程运行环境，历史继续可读，页面无未处理异常"
+  ],
+  "request": "请使用 build_log 读取当前工程最新失败的构建日志，结合源码找出遗漏的 SDK 埋点，补回缺失的调用并重新编译。仅修复这一个调用，不改动其他逻辑、格式或资源。请说明证据。",
+  "errors": [],
+  "initial": {
+    "id": "cee604263ff1",
+    "sourceHash": "ce3d91dc881417caac6accbcd4d0e8aaf2088856d0bc3d0b2bdc7004b612939d"
+  },
+  "rejected": {
+    "id": "4691ea7175d4",
+    "sourceHash": "f79ec23a0252a2230c08043e94f9d25150240ea341859e6e99b4c57c58b1143a",
+    "error": "❌ 缺少必须的埋点方法: onPlaycraftChallengeSuccess (游戏挑战成功)"
+  },
+  "fix": {
+    "session": "738b15da1da6",
+    "thread": "296c2e1a970d6543",
+    "codexTurn": "1a3be139c0fcefa4",
+    "model": "gpt-6.3-astra",
+    "tools": [
+      "build_log",
+      "read_file",
+      "search_files",
+      "read_file",
+      "read_file"
+    ],
+    "answer": "**失败原因已定位。**\n\n- 最新构建 `4691ea7175d4` 日志显示必需埋点仅 **5/6**，缺少 `onPlaycraftChallengeSuccess`。\n- `JellyBoard.ts` 第 620 行的胜利分支为 `void 0`，未上报挑战成功。\n- SDK 源码第 28 行已绑定成功事件，无需修改 SDK。\n\n仅将 `void 0` 替换为 `sdk.playcraftRecordSuccess()`，保留其他逻辑、格式和资源不变。补丁应用后重新编译。",
+    "checkpoint": "d7d0925c7e73",
+    "diff": "Index: assets/scripts/game/JellyBoard.ts\n===================================================================\n--- assets/scripts/game/JellyBoard.ts\t\n+++ assets/scripts/game/JellyBoard.ts\t\n@@ -617,7 +617,7 @@\n     if (this.pending > 0 && (this.pending -= t) <= 0) {\n       this.pending = 0;\n       this.ended = true;\n-      if (this.score >= this.goal) void 0;\n+      if (this.score >= this.goal) sdk.playcraftRecordSuccess();\n       else sdk.playcraftRecordFailed();\n       sdk.playcraftFinish();\n     }\n",
+    "job": "f4c6f3e2f49a",
+    "sourceHash": "ce3d91dc881417caac6accbcd4d0e8aaf2088856d0bc3d0b2bdc7004b612939d",
+    "usedCache": null
+  }
+}

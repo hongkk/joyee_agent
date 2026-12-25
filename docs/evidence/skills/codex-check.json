@@ -1,0 +1,52 @@
+{
+  "result": "passed",
+  "projectId": "fa198fb5b818",
+  "before": "012a68770879f9a6745818c54dc3c9ea9f7f27db6848efe2aef29e502dfc4d89",
+  "enabledTools": [
+    "inspect_skill",
+    "read_skill"
+  ],
+  "preflight": "confirmed",
+  "cliVersion": "0.180.0-alpha.5",
+  "mode": "read",
+  "model": "gpt-6.3-astra",
+  "turnId": "128f7ba87039",
+  "status": "completed",
+  "answer": "- 技能版本：`1.0.0`\n- 德语覆盖：**2/6** 个键\n- 缺失键示例：`loading_title`\n\n已依次调用两个工具，全程只读。",
+  "realTurns": 1,
+  "activity": [
+    {
+      "tool": "read_skill",
+      "status": "completed",
+      "detail": "playable-multi-language"
+    },
+    {
+      "tool": "inspect_skill",
+      "status": "completed",
+      "detail": "playable-multi-language"
+    }
+  ],
+  "events": [
+    {
+      "id": "playable-multi-language",
+      "revision": "0e1ee53d3999a3d644d83de4fde0dcb08a835ae69533c7a9ccb96bf8a458647e",
+      "event": "inspect",
+      "result": "review",
+      "at": 1798050367673
+    },
+    {
+      "id": "playable-multi-language",
+      "revision": "0e1ee53d3999a3d644d83de4fde0dcb08a835ae69533c7a9ccb96bf8a458647e",
+      "event": "read",
+      "at": 1798050365539
+    },
+    {
+      "id": "playable-multi-language",
+      "revision": "0e1ee53d3999a3d644d83de4fde0dcb08a835ae69533c7a9ccb96bf8a458647e",
+      "event": "prepared",
+      "reason": "explicit",
+      "at": 1798050358424
+    }
+  ],
+  "after": "012a68770879f9a6745818c54dc3c9ea9f7f27db6848efe2aef29e502dfc4d89"
+}

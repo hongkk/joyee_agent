@@ -1,0 +1,289 @@
+{
+  "kind": "audio",
+  "duration": 4,
+  "design": {
+    "category": "sfx",
+    "echo": 16,
+    "notes": [
+      {
+        "voice": "bell",
+        "start": 0,
+        "end": 112,
+        "pitch": 76,
+        "to": 76,
+        "volume": 76,
+        "pan": -14
+      },
+      {
+        "voice": "pluck",
+        "start": 0,
+        "end": 105,
+        "pitch": 60,
+        "to": 60,
+        "volume": 43,
+        "pan": -28
+      },
+      {
+        "voice": "bass",
+        "start": 0,
+        "end": 218,
+        "pitch": 48,
+        "to": 48,
+        "volume": 44,
+        "pan": 0
+      },
+      {
+        "voice": "bell",
+        "start": 63,
+        "end": 163,
+        "pitch": 79,
+        "to": 79,
+        "volume": 69,
+        "pan": 12
+      },
+      {
+        "voice": "pluck",
+        "start": 94,
+        "end": 172,
+        "pitch": 67,
+        "to": 67,
+        "volume": 31,
+        "pan": 24
+      },
+      {
+        "voice": "bell",
+        "start": 125,
+        "end": 244,
+        "pitch": 84,
+        "to": 84,
+        "volume": 81,
+        "pan": -6
+      },
+      {
+        "voice": "sine",
+        "start": 126,
+        "end": 236,
+        "pitch": 72,
+        "to": 72,
+        "volume": 20,
+        "pan": 0
+      },
+      {
+        "voice": "pluck",
+        "start": 188,
+        "end": 246,
+        "pitch": 64,
+        "to": 64,
+        "volume": 35,
+        "pan": -22
+      },
+      {
+        "voice": "bell",
+        "start": 250,
+        "end": 355,
+        "pitch": 81,
+        "to": 81,
+        "volume": 72,
+        "pan": 16
+      },
+      {
+        "voice": "bass",
+        "start": 250,
+        "end": 462,
+        "pitch": 41,
+        "to": 41,
+        "volume": 43,
+        "pan": 0
+      },
+      {
+        "voice": "pluck",
+        "start": 250,
+        "end": 362,
+        "pitch": 65,
+        "to": 65,
+        "volume": 42,
+        "pan": -25
+      },
+      {
+        "voice": "bell",
+        "start": 313,
+        "end": 401,
+        "pitch": 84,
+        "to": 84,
+        "volume": 68,
+        "pan": -12
+      },
+      {
+        "voice": "pluck",
+        "start": 344,
+        "end": 435,
+        "pitch": 69,
+        "to": 69,
+        "volume": 32,
+        "pan": 25
+      },
+      {
+        "voice": "bell",
+        "start": 375,
+        "end": 492,
+        "pitch": 88,
+        "to": 88,
+        "volume": 77,
+        "pan": 9
+      },
+      {
+        "voice": "bell",
+        "start": 438,
+        "end": 515,
+        "pitch": 86,
+        "to": 86,
+        "volume": 58,
+        "pan": -18
+      },
+      {
+        "voice": "bass",
+        "start": 500,
+        "end": 704,
+        "pitch": 43,
+        "to": 43,
+        "volume": 47,
+        "pan": 0
+      },
+      {
+        "voice": "pluck",
+        "start": 500,
+        "end": 615,
+        "pitch": 62,
+        "to": 62,
+        "volume": 43,
+        "pan": -24
+      },
+      {
+        "voice": "bell",
+        "start": 500,
+        "end": 611,
+        "pitch": 83,
+        "to": 83,
+        "volume": 73,
+        "pan": 5
+      },
+      {
+        "voice": "pluck",
+        "start": 563,
+        "end": 655,
+        "pitch": 67,
+        "to": 67,
+        "volume": 36,
+        "pan": 22
+      },
+      {
+        "voice": "bell",
+        "start": 594,
+        "end": 678,
+        "pitch": 79,
+        "to": 79,
+        "volume": 63,
+        "pan": -15
+      },
+      {
+        "voice": "bell",
+        "start": 656,
+        "end": 748,
+        "pitch": 86,
+        "to": 86,
+        "volume": 75,
+        "pan": 14
+      },
+      {
+        "voice": "pluck",
+        "start": 688,
+        "end": 759,
+        "pitch": 71,
+        "to": 71,
+        "volume": 32,
+        "pan": -20
+      },
+      {
+        "voice": "bass",
+        "start": 750,
+        "end": 963,
+        "pitch": 48,
+        "to": 48,
+        "volume": 49,
+        "pan": 0
+      },
+      {
+        "voice": "pluck",
+        "start": 750,
+        "end": 917,
+        "pitch": 60,
+        "to": 60,
+        "volume": 44,
+        "pan": -26
+      },
+      {
+        "voice": "bell",
+        "start": 750,
+        "end": 985,
+        "pitch": 84,
+        "to": 84,
+        "volume": 83,
+        "pan": 0
+      },
+      {
+        "voice": "pad",
+        "start": 750,
+        "end": 1000,
+        "pitch": 64,
+        "to": 64,
+        "volume": 24,
+        "pan": -15
+      },
+      {
+        "voice": "pad",
+        "start": 750,
+        "end": 997,
+        "pitch": 67,
+        "to": 67,
+        "volume": 22,
+        "pan": 15
+      },
+      {
+        "voice": "pluck",
+        "start": 766,
+        "end": 925,
+        "pitch": 67,
+        "to": 67,
+        "volume": 35,
+        "pan": 23
+      },
+      {
+        "voice": "bell",
+        "start": 781,
+        "end": 965,
+        "pitch": 76,
+        "to": 76,
+        "volume": 45,
+        "pan": -19
+      },
+      {
+        "voice": "bell",
+        "start": 813,
+        "end": 978,
+        "pitch": 79,
+        "to": 79,
+        "volume": 39,
+        "pan": 19
+      },
+      {
+        "voice": "bell",
+        "start": 844,
+        "end": 1000,
+        "pitch": 96,
+        "to": 96,
+        "volume": 27,
+        "pan": 5
+      }
+    ]
+  }
+}

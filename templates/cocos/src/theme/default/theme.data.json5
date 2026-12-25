@@ -1,0 +1,17 @@
+{
+  // 只写与 schema 默认值不同的覆盖项
+  name: "默认主题",
+  id: "default",
+
+  visual: {
+    backgroundColor: 0x1c1c1c,
+    primaryColor: 0x4a90e2,
+    secondaryColor: 0x3498db,
+    textColor: "#ffffff",
+  },
+
+  gameplay: {
+    difficulty: 5,
+    enableHints: true,
+  },
+}

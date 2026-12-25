@@ -1,0 +1,13 @@
+{
+  /* Base configuration. Do not edit this field. */
+  "extends": "./temp/tsconfig.cocos.json",
+
+  /* Add your custom configuration here. */
+  "compilerOptions": {
+    "strict": false,
+    "paths": {
+      "@playcraft/adsdk": ["./node_modules/@playcraft/adsdk/dist/index"],
+      "@playcraft/adsdk/cjs": ["./node_modules/@playcraft/adsdk/dist/index"]
+    }
+  }
+}

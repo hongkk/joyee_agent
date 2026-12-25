@@ -1,0 +1,48 @@
+{
+  "checks": [
+    "空对话从作品标签菜单进入分享，提示完成一轮后再试",
+    "三轮可选，补充要求可见，中断轮隐藏，标题由选中内容推导，空选择和空标题禁用提交",
+    "桌面切换 360 像素窄屏后，选择弹窗无横向溢出，提交可见，恢复桌面后选中内容仍保留",
+    "通过真实对话框提交选定两轮，复制的链接与当前回环服务返回值一致",
+    "新标签页只读展示两轮、表格和代码，顺序正确且未出现其他轮次、附件与操作日志",
+    "360 像素视口无水平溢出，导出的 Markdown 逐字匹配所选轮次",
+    "源会话追加新轮次并改名后，刷新快照仍显示原有两轮和旧标题",
+    "模拟浏览器没有剪贴板接口时展示可手动复制的只读地址",
+    "我的分享只列当前项目，取消撤销后原链接仍有效",
+    "确认撤销后已打开的标签自动清空，重载无法导出，正文接口返回 404，原会话保留",
+    "独立浏览器上下文未收到标签广播时也自动复核并清空撤销的分享",
+    "撤销记录只显示撤销时间，移除记录不会恢复旧链接",
+    "201 轮真实会话存储默认选最近 200 轮，替换首尾后成功保存第 1 到 200 轮"
+  ],
+  "transport": "deterministic local replies",
+  "rows": {
+    "completed": 3,
+    "cancelled": 1,
+    "selected": 2,
+    "addedAfterSharing": 1
+  },
+  "mobile": {
+    "width": 360,
+    "scrollWidth": 360,
+    "saveRight": 344,
+    "articleWidth": 328
+  },
+  "narrowDialog": {
+    "width": 344,
+    "scrollWidth": 344,
+    "inside": true
+  },
+  "selectionLimit": {
+    "source": 201,
+    "selected": 200
+  },
+  "markdownSha256": "87470dd5a04f677a8d723cc567c4f0d4f1b8edb0d378e786ad80aa86902d133b",
+  "revocation": {
+    "openTabCleared": true,
+    "isolatedTabCleared": true,
+    "readStatus": 404,
+    "sourcePreserved": true
+  },
+  "externalRequests": 0,
+  "browserErrors": 0
+}

@@ -1,0 +1,35 @@
+{
+  "steps": [
+    "delivery",
+    "batch",
+    "batch-mobile",
+    "confirm-mobile",
+    "confirm",
+    "spec-adikteev",
+    "records",
+    "detail",
+    "112-artifact-archive",
+    "browser-download-batch-raw-report",
+    "records-light",
+    "cancel-from-record",
+    "restore-settings",
+    "production-tabs-and-single-export",
+    "portal-csp"
+  ],
+  "checkedJob": "25cdcd5c7bfb",
+  "errors": [],
+  "comparisons": {
+    "delivery": {
+      "width": 960,
+      "height": 1202,
+      "meanAbsoluteRGBError": 1.655,
+      "percentOver32": 0.611
+    },
+    "batch": {
+      "width": 960,
+      "height": 1202,
+      "meanAbsoluteRGBError": 3.661,
+      "percentOver32": 2.647
+    }
+  }
+}

@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; font-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>PlayCraft · 界面对照</title>
+<style>
+@font-face{font-family:Syne;src:url(../portal/brand/syne_latin-s.p.07ec2f9c.woff2)}
+*{box-sizing:border-box}
+html{color-scheme:dark;--muted:#9eafc6;--line:#253249;--highlight:#ad9afe;--soft:#1b2435;--ground:#101724;background:var(--ground)}
+body{margin:0;font:14px/1.62 'Segoe UI','Microsoft YaHei',system-ui,sans-serif;color:#eef3fc}
+a{color:#b7a8ff;text-decoration:none}a:hover{text-decoration:underline}
+button,select{cursor:pointer;font:inherit;color:inherit;border:none;background:transparent}
+:focus-visible{outline:2px solid #cebfff;outline-offset:2px}
+header{background:#141d2c;display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--line);padding:18px 26px;min-height:78px}
+header>div{display:flex;align-items:center;gap:10px}header img{width:29px;height:29px}
+header strong{font:700 24px/1 Syne,system-ui;color:#b3a2ff}header span{border-left:1px solid #3f4d64;padding-left:15px;margin-left:4px;font-weight:600}
+header a{font-size:13px;margin-left:15px}
+#layout{display:grid;grid-template-columns:238px minmax(0,1fr)}
+aside{background:#131c2b;border-right:1px solid var(--line);height:calc(100dvh - 78px);overflow:auto;scrollbar-width:thin;scrollbar-color:#384663 transparent;position:sticky;top:0;padding:18px 14px}
+nav h2{font-size:12px;font-weight:600;color:#96a6be;margin:14px 11px 7px;letter-spacing:.08em}
+nav h2:first-child{margin-top:0}
+nav button{display:flex;width:100%;align-items:center;text-align:left;gap:12px;border-radius:7px;min-height:35px;padding:5px 11px;color:#c9d4e5}
+nav button span{font:12px/1.5 Consolas,monospace;font-variant-numeric:tabular-nums;opacity:.65}
+nav button:hover{background:#202b3e}nav button[aria-current=true]{background:#322d51;color:#cbbfff;font-weight:600}
+main{padding:26px 32px 30px;max-width:2100px;width:100%;margin:0 auto;min-width:0}
+#mobile{display:none}
+.kicker{display:flex;align-items:center;gap:9px;color:#a1afc1;font-size:13px}
+#ordinal{font:600 13px/1.5 Consolas,monospace;letter-spacing:.03em;color:var(--highlight)}
+h1{font-size:25px;line-height:1.3;margin:4px 0 0}h1,#size,#ordinal,.stats b{font-variant-numeric:tabular-nums}
+.row{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.actions,.seg,.pages{display:flex;align-items:center;gap:8px}
+.seg{border-radius:8px;padding:3px;background:#0b111e;border:1px solid var(--line);gap:0}
+.seg button,.actions>button,.pages button{color:#b1bfd5;padding:7px 15px;border-radius:6px;line-height:1.45;font-size:13px}
+.seg button[aria-pressed=true],.seg button:hover{background:#2d3a51;color:white}
+.pages button,.actions>button{border:1px solid #354661;background:#192334}
+.pages button:hover,.actions>button:hover,.actions>button[aria-pressed=true]{color:#e2daff;background:#342d52;border-color:#7663bd}
+.pages button{min-width:38px;padding:6px 8px;font-size:19px}
+#detail{color:#bdcbe1;max-width:1080px;margin:12px 0 20px;line-height:1.75}
+.stage{border:1px solid #2b394e;background:#0d1421;border-radius:13px;overflow:hidden}
+.legend{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;color:#c6d2e4;padding:13px 18px;border-bottom:1px solid var(--line)}
+.legend a{display:inline-flex;align-items:center;gap:8px;color:#cfdaef}.legend a:before{content:'';width:9px;height:9px;border-radius:3px;background:#7796bb}.legend a:last-child:before{background:#ab93ff}
+#viewport{overflow:auto;scrollbar-color:#435472 transparent;scrollbar-width:thin;max-height:max(38vh,calc(100dvh - 395px));padding:12px;background-color:#0a1120;background-image:radial-gradient(#31415e50 .7px,transparent .9px);background-size:15px 15px}
+#scene{--gap:12px;--cut:50%;display:grid;position:relative;margin:auto;align-items:center;min-height:230px}
+#scene.side{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--gap);width:min(100%,calc(2 * var(--source) + var(--gap)))}
+#scene img{display:block;width:100%;height:auto;border-radius:1px;user-select:none;box-shadow:0 0 0 1px #34405882}
+#scene.wipe{display:block;min-height:0;width:min(100%,var(--source))}
+.wipe img+img{position:absolute;left:0;top:0;clip-path:inset(0 0 0 var(--cut))}.wipe:after{content:'';position:absolute;left:var(--cut);top:0;bottom:0;width:2px;background:#cbb8ff;box-shadow:0 0 8px #090c1e;pointer-events:none}
+#scene.full.side{width:calc(2 * var(--source) + var(--gap))}#scene.full.wipe{width:var(--source)}
+#slider{padding:13px 25px 15px;display:flex;align-items:center;gap:14px;color:#c9d2e4;font-size:12px}
+#slider[hidden]{display:none}input[type=range]{flex:1;min-width:40px;accent-color:#a694fa;cursor:ew-resize}
+footer{display:flex;gap:16px;align-items:center;justify-content:space-between;margin-top:20px;color:var(--muted);font-size:13px}
+footer p{margin:0}footer a{color:#b8c8e4}#state{color:#ffd196}#state:empty{display:none}
+@media(max-width:1050px){#layout{grid-template-columns:195px minmax(0,1fr)}main{padding:21px 18px}aside{padding:14px 9px}.actions{flex-wrap:wrap}}
+@media(max-width:820px){header{padding:15px;min-height:58px}header strong{font-size:20px}header a{margin:0}header>div:last-child a:first-child{display:none}#layout{display:block}aside{display:none}#mobile{display:block;width:100%;padding:9px;border:1px solid #3f4a65;border-radius:7px;background:#172134;margin-bottom:16px}main{padding:16px}.row{gap:12px}.seg button{padding:7px 11px}h1{font-size:22px}footer{flex-direction:column;align-items:start}#viewport{max-height:70dvh}#scene.side:not(.full){display:flex;flex-direction:column;width:100%;min-height:0}#scene.side:not(.full) img{max-width:var(--source);margin:auto}.legend{padding:11px 13px}.legend a{font-size:12px}}
+@media(max-width:430px){header>div:last-child{display:none}.pages button{min-width:32px;padding:3px 6px}.seg button,.actions>button{padding:7px 10px}#viewport{padding:7px}}
+</style>
+</head>
+<body>
+<header><div><img src="../portal/brand/logo.svg" alt=""><strong>PlayCraft</strong><span>界面对照</span></div><div><a href="evidence/reference/metrics.json">差异数据 ↗</a><a href="evidence/reference/inventory.json">原站操作索引 ↗</a></div></header>
+<div id="layout">
+<aside><nav aria-label="页面与弹窗"></nav></aside>
+<main>
+<select id="mobile" aria-label="选择界面"></select>
+<div class="row">
+<div><div class="kicker"><span id="ordinal"></span> · <span id="group"></span> · <span id="size"></span></div><h1>界面对照</h1></div>
+<div class="actions">
+<div class="seg"><button type="button" data-mode="side" aria-pressed="true">并排查看</button><button type="button" data-mode="wipe" aria-pressed="false">滑动对照</button></div>
+<button type="button" id="zoom" aria-pressed="false">原尺寸</button>
+<div class="pages"><button type="button" title="上一页" aria-label="上一页" id="prev">‹</button><button type="button" title="下一页" aria-label="下一页" id="next">›</button></div>
+</div>
+</div>
+<p id="detail"></p>
+<div class="stage">
+<div class="legend"><a target="_blank" rel="noreferrer" id="ref-open">原站截图 ↗</a><a target="_blank" rel="noreferrer" id="local-open">本机截图 ↗</a></div>
+<div id="viewport"><div id="scene" class="side"><img id="before" alt="原站截图"><img id="after" alt="本机工作台截图"></div></div>
+<label id="slider" hidden>原站<input id="drag" type="range" min="0" max="100" value="50" aria-label="原站截图比例">本机</label>
+</div>
+<p role="status" id="state"></p>
+<footer><p>两侧采集尺寸相同。斜纹区遮盖原站账号、会话或项目内容。本机使用独立测试数据。</p><a href="evidence/reference/mask.json">遮盖范围 ↗</a></footer>
+</main>
+</div>
+<script>
+const pages=[
+  {
+    "group": "Agent",
+    "ref": "home-hq",
+    "label": "已有会话",
+    "detail": "收起右侧后输入框宽 1024 像素。原站项目名称与消息已遮盖。本机使用实际只读问答，模型与用量由当前账号提供。",
+    "path": "shell/home-hq.png"
+  },
+  {
+    "group": "Agent",
+    "ref": "project-menu",
+    "label": "项目菜单",
+    "detail": "保留项目操作顺序。归档可以从本机项目列表恢复。",
+    "path": "shell/project-menu.png"
+  },
+  {
+    "group": "Agent",
+    "ref": "new-project-panel",
+    "label": "新建项目",
+    "detail": "原站工作区信息改为本机保存说明。可创建基础模板、示例和已有工程副本。",
+    "path": "shell/new-project.png"
+  },
+  {
+    "group": "Agent",
+    "ref": "attach",
+    "label": "附件与工作模式",
+    "detail": "可引入本机文件和素材库，团队云盘需使用已同步文件。",
+    "path": "shell/attach.png"
+  },
+  {
+    "group": "Agent",
+    "ref": "attach-bottom",
+    "label": "上下文菜单尾部",
+    "detail": "滚至底部查看压缩和上下文。百分比按当前对话估算，实际可用上下文以模型返回为准。",
+    "path": "shell/attach-bottom.png"
+  },
+  {
+    "group": "Agent",
+    "ref": "permission-panel",
+    "label": "修改权限",
+    "detail": "沿用三级选择，本机文案明确只读、确认和自动执行范围。",
+    "path": "shell/permission-panel.png"
+  },
+  {
+    "group": "Agent",
+    "ref": "model-popup",
+    "label": "模型与推理强度",
+    "detail": "两行菜单进入二级选择。显示本机实际模型目录，值可能和原站不同。",
+    "path": "shell/model-popup.png"
+  },
+  {
+    "group": "Agent",
+    "ref": "tab-select",
+    "label": "打开作品工具",
+    "detail": "原站入口顺序保留，在列表末尾增加本机工具。可滚动或用方向键查看。",
+    "path": "shell/tab-select.png"
+  },
+  {
+    "group": "设置",
+    "ref": "settings-info",
+    "label": "基本信息",
+    "detail": "相同尺寸对照。原站身份信息已遮盖，本机多出源码下载和配置入口。",
+    "path": "shell/settings-info.png"
+  },
+  {
+    "group": "设置",
+    "ref": "settings-tools",
+    "label": "工具配置",
+    "detail": "两个管理入口保留。MCP 限已登记服务，权限说明有变化。",
+    "path": "shell/settings-tools.png"
+  },
+  {
+    "group": "设置",
+    "ref": "settings-runtime",
+    "label": "运行与资源",
+    "detail": "本机 CPU、内存及磁盘数据随运行状态变化。连接状态表示实际可用的本机服务。",
+    "path": "shell/settings-runtime.png"
+  },
+  {
+    "group": "设置",
+    "ref": "settings-more",
+    "label": "管理",
+    "detail": "采用可恢复归档，增加启动示例和本机构建缓存管理。",
+    "path": "shell/settings-more.png"
+  },
+  {
+    "group": "设置",
+    "ref": "env-main",
+    "label": "环境概览",
+    "detail": "使用本机工作区和组件版本。没有云端租约。",
+    "path": "shell/env-main.png"
+  },
+  {
+    "group": "设置",
+    "ref": "env-connect",
+    "label": "连接与诊断",
+    "detail": "本机诊断显示实际连接与目录可用性。站点账号字段已遮盖。",
+    "path": "shell/env-connect.png"
+  },
+  {
+    "group": "设置",
+    "ref": "env-resources",
+    "label": "资源使用",
+    "detail": "本机数据为整个计算机的采样结果，不表示独立沙箱占用。",
+    "path": "shell/env-resources.png"
+  },
+  {
+    "group": "设置",
+    "ref": "skills-panel",
+    "label": "技能管理",
+    "detail": "原站 16 个摘要已对齐。内容为本地实现，启停和安装状态按项目保存。",
+    "path": "skills/portal-manager.png"
+  },
+  {
+    "group": "作品",
+    "ref": "dist-panel",
+    "label": "产物",
+    "detail": "对比无当前产物的框架。已有版本可选择、下载或启动，云端存储由本机替代。",
+    "path": "shell/dist-panel.png"
+  },
+  {
+    "group": "作品",
+    "ref": "batch",
+    "label": "批量导出",
+    "detail": "保留页面结构和渠道选择，任务与处理结果由本机服务提供。",
+    "path": "shell/batch.png"
+  },
+  {
+    "group": "作品",
+    "ref": "delivery",
+    "label": "交付",
+    "detail": "渠道规则使用 Cocos 分支，分项记录结果。压缩、混淆和商店链接需实际导出验证。",
+    "path": "shell/delivery.png"
+  },
+  {
+    "group": "作品",
+    "ref": "files",
+    "label": "资产",
+    "detail": "目录入口与分栏按原图。文件清单、缩略图、编辑器状态由当前工程决定。",
+    "path": "shell/files.png"
+  },
+  {
+    "group": "作品",
+    "ref": "git",
+    "label": "版本",
+    "detail": "左侧变更区与空态对照。本机增加独立仓、导入与备份入口。",
+    "path": "shell/git.png"
+  },
+  {
+    "group": "作品",
+    "ref": "params",
+    "label": "调整参数",
+    "detail": "对照未初始化状态。当前工程的主题和参数声明决定可编辑项。",
+    "path": "shell/params.png"
+  },
+  {
+    "group": "作品",
+    "ref": "levels",
+    "label": "关卡与场景",
+    "detail": "对照空态和初始化引导。原生示例的棋盘和三维编辑见专项报告。",
+    "path": "shell/levels.png"
+  },
+  {
+    "group": "作品",
+    "ref": "aigc",
+    "label": "新建 AIGC",
+    "detail": "保留六个媒体分类和筛选。作业查询范围为本机，外部服务需单独接入。",
+    "path": "shell/aigc.png"
+  },
+  {
+    "group": "作品",
+    "ref": "tasks",
+    "label": "任务",
+    "detail": "表格和筛选可用，构建、会话和试玩来源为本机。原站任务记录不导入。",
+    "path": "shell/tasks.png"
+  },
+  {
+    "group": "工作区",
+    "ref": "inspiration-full",
+    "label": "灵感",
+    "detail": "原站内容已遮盖。展示本机素材和模板，可搜索和引入，缺少原站内容流。",
+    "path": "pages/inspiration-2552.png"
+  },
+  {
+    "group": "工作区",
+    "ref": "gallery-full",
+    "label": "Remix 画廊",
+    "detail": "对照画廊空态。筛选栏、面板、图标和按钮位置已核对。本机示例有果冻和月港，未连接原站团队目录。",
+    "path": "pages/gallery-empty-2552.png"
+  },
+  {
+    "group": "工作区",
+    "ref": "docs-full",
+    "label": "文档",
+    "detail": "原站入口和卡片布局对应本机材料，不随原站文档同步。",
+    "path": "pages/docs-2552.png"
+  },
+  {
+    "group": "工作区",
+    "ref": "remix-full",
+    "label": "我的 Remixes",
+    "detail": "本机项目与测试副本代替账号作品，原站封面和标题已遮盖。",
+    "path": "pages/remixes-2552.png"
+  },
+  {
+    "group": "工作区",
+    "ref": "playables-full",
+    "label": "我的 Playables",
+    "detail": "本机实际导出 11 批，首屏显示 10 批，第一批展开。原站内容已遮盖，原站两条失败记录的行高与本机成功记录有差别。",
+    "path": "pages/playables-groups-2552.png"
+  },
+  {
+    "group": "工作区",
+    "ref": "library-full",
+    "label": "素材库",
+    "detail": "保留筛选和素材网格。本机用独立上传资料，容量统计取自本机。",
+    "path": "shell/library-full.png"
+  },
+  {
+    "group": "工作区",
+    "ref": "library-image",
+    "label": "图片工作室",
+    "detail": "控制区保留原尺寸。增加本机 Codex 设计与预览，使用图层绘制或本机预设。",
+    "path": "shell/library-image.png"
+  },
+  {
+    "group": "工作区",
+    "ref": "library-audio",
+    "label": "音频工作室",
+    "detail": "分开音效和音乐。本机可预听、编排音符和导出设计稿。",
+    "path": "shell/library-audio.png"
+  },
+  {
+    "group": "工作区",
+    "ref": "feedback-full",
+    "label": "我的反馈",
+    "detail": "反馈可在本机提交、追问、导出和重新打开，尚未投递至在线客服。",
+    "path": "pages/feedback-2552.png"
+  }
+];
+const $=q=>document.querySelector(q);
+const nav=$('nav'),select=$('#mobile'),main=$('main'),scene=$('#scene'),viewport=$('#viewport');
+const digits=n=>String(n).padStart(2,'0');
+let ix=0,iteration=0;
+let group='';
+for(const [i,row] of pages.entries()){
+  if(group!==row.group){
+    const title=document.createElement('h2');
+    title.textContent=group=row.group;
+    nav.append(title);
+  }
+  const button=document.createElement('button'),num=document.createElement('span');
+  num.textContent=digits(i+1);
+  button.dataset.ref=row.ref;button.append(num,document.createTextNode(row.label));
+  button.onclick=()=>show(i);
+  nav.append(button);
+  select.add(new Option(digits(i+1)+' / '+group+' · '+row.label,String(i)));
+}
+function changeMode(mode){
+  scene.classList.toggle('side',mode==='side');
+  scene.classList.toggle('wipe',mode==='wipe');
+  $('#slider').hidden=mode!=='wipe';
+  for(const b of document.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',String(b.dataset.mode===mode));
+  viewport.scrollTo(0,0);
+}
+async function show(n){
+  const run=++iteration;
+  ix=(n+pages.length)%pages.length;select.value=String(ix);
+  const entry=pages[ix];
+  for(const b of nav.querySelectorAll('button')){
+    const active=b.dataset.ref===entry.ref;
+    b.setAttribute('aria-current',String(active));
+    if(active&&b.offsetParent)b.scrollIntoView({block:'nearest'});
+  }
+  delete main.dataset.loaded;
+  location.replace('#'+entry.ref);
+  $('h1').textContent=entry.label;
+  $('#group').textContent=entry.group;
+  $('#ordinal').textContent=digits(ix+1)+' / '+digits(pages.length);
+  $('#detail').textContent=entry.detail;
+  $('#state').textContent='';
+  const before=$('#before'),after=$('#after');
+  before.src=$('#ref-open').href='evidence/reference/'+entry.ref+'.jpg';
+  after.src=$('#local-open').href='evidence/'+entry.path;
+  try{
+    await Promise.all([before.decode(),after.decode()]);
+    if(run!==iteration)return;
+    const width=before.naturalWidth,height=before.naturalHeight;
+    if(width!==after.naturalWidth||height!==after.naturalHeight)throw Error();
+    $('#size').textContent=width+' × '+height;
+    scene.style.setProperty('--source',width+'px');
+    viewport.scrollTo(0,0);
+    document.title=entry.label+' · PlayCraft 界面对照';
+    main.dataset.loaded=entry.ref;
+  }catch{
+    if(run===iteration)$('#state').textContent='图片缺失或尺寸不同。请检查相邻的 evidence 目录。';
+  }
+}
+select.onchange=()=>show(Number(select.value));
+$('#prev').onclick=()=>show(ix-1);$('#next').onclick=()=>show(ix+1);
+$('#drag').oninput=e=>scene.style.setProperty('--cut',e.target.value+'%');
+$('#zoom').onclick=e=>{
+  const v=scene.classList.toggle('full');
+  e.target.setAttribute('aria-pressed',String(v));
+  e.target.textContent=v?'适应窗口':'原尺寸';
+  viewport.scrollTo(0,0);
+};
+for(const b of document.querySelectorAll('[data-mode]'))b.onclick=()=>changeMode(b.dataset.mode);
+document.addEventListener('keydown',e=>{
+  if(e.altKey||e.metaKey||e.ctrlKey||['INPUT','SELECT'].includes(e.target.tagName))return;
+  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(ix+(e.key==='ArrowLeft'?-1:1))}
+});
+const init=pages.findIndex(x=>location.hash==='#'+x.ref);
+show(Math.max(0,init));
+</script>
+</body>
+</html>

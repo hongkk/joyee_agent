@@ -1,0 +1,12 @@
+{
+  "reference": "skills-panel.jpg",
+  "output": "portal-manager.png",
+  "referenceHash": "009875db9b43e9f108cd4d09bff46b052e02e193ff8ea99cb922b9e3074d3374",
+  "outputHash": "cbd58836c1c37909174f200ae2ec0c480467a4cd6af4c2b5009e3505723d1cb7",
+  "width": 514,
+  "height": 1079,
+  "threshold": 20,
+  "pixels": 554606,
+  "withinThreshold": 538061,
+  "rgbMeanAbsoluteError": 4.31817061721922
+}

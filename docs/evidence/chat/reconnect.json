@@ -1,0 +1,122 @@
+{
+  "scope": "独立故障专项。同一个网页文档、真实服务进程与临时工程，模型采用受控测试传输。无真实 CLI 调用或编译。",
+  "checked": "2026-12-23T20:24:44.916Z",
+  "plan": 15,
+  "passed": 15,
+  "partial": 0,
+  "failed": 0,
+  "blocked": 0,
+  "untested": 0,
+  "counters": {
+    "loads": 1,
+    "documents": 1,
+    "processes": 6,
+    "stops": 2,
+    "crashes": 3,
+    "cuts": 8,
+    "failedSSE": 1,
+    "snapshotTimeoutMs": 21285,
+    "reloads": 0,
+    "submitted": 8,
+    "supplements": 3,
+    "responses": 2,
+    "modelRuns": 9,
+    "modelSteers": 3,
+    "sseOpen": 17,
+    "temporary503": 2
+  },
+  "reconnects": [
+    "draft",
+    "stop",
+    "held-first-frame",
+    "503",
+    "running",
+    "crash",
+    "approval",
+    "crash",
+    "question",
+    "crash",
+    "stop",
+    "snapshot-timeout",
+    "switch-project",
+    "pageshow"
+  ],
+  "sourceUnchanged": true,
+  "results": [
+    {
+      "name": "R01 两个独立草稿与附件，仅断开事件流后原页恢复",
+      "pass": true,
+      "elapsedMs": 2540
+    },
+    {
+      "name": "R02 等待一次端口拒绝后重启真实服务，原页恢复并隔离草稿",
+      "pass": true,
+      "elapsedMs": 4251
+    },
+    {
+      "name": "R03 事件流握手已完成，持有首个状态快照时仍阻止误发",
+      "pass": true,
+      "elapsedMs": 2315
+    },
+    {
+      "name": "R04 事件流暂时返回 503 后自动重试且不刷新页面",
+      "pass": true,
+      "elapsedMs": 3358
+    },
+    {
+      "name": "R05 执行中断开事件流，同回合续接增量且补充只处理一次",
+      "pass": true,
+      "elapsedMs": 2315
+    },
+    {
+      "name": "R06 后端执行中突然退出，旧回合结束、补充不丢、不自动重放",
+      "pass": true,
+      "elapsedMs": 2777
+    },
+    {
+      "name": "R07 恢复后新消息使用新请求编号，新补充只绑定新回合",
+      "pass": true,
+      "elapsedMs": 306
+    },
+    {
+      "name": "R08 修改审批中仅断开事件流，暂禁确认，恢复后拒绝只提交一次",
+      "pass": true,
+      "elapsedMs": 2663
+    },
+    {
+      "name": "R09 等待修改审批期间服务退出，过期审批消失且补丁未应用",
+      "pass": true,
+      "elapsedMs": 2582
+    },
+    {
+      "name": "R10 追问期间事件流恢复原问题与未提交答案，回答只触发一次续答",
+      "pass": true,
+      "elapsedMs": 2510
+    },
+    {
+      "name": "R11 服务已接收新任务但 HTTP 回执丢失，重启后按编号核对且不重复",
+      "pass": true,
+      "elapsedMs": 2342
+    },
+    {
+      "name": "R12 正常关闭执行中的服务后恢复，新请求可完成且旧会话无重复执行",
+      "pass": true,
+      "elapsedMs": 2756
+    },
+    {
+      "name": "R13 只收到握手和心跳时，20 秒后自动重新请求会话快照",
+      "pass": true,
+      "elapsedMs": 23349
+    },
+    {
+      "name": "R14 重连退避期间切换工程，旧工程定时器不能干扰新会话",
+      "pass": true,
+      "elapsedMs": 4160
+    },
+    {
+      "name": "R15 模拟 pagehide 和缓存 pageshow 事件，关闭旧流并仅重建一次",
+      "pass": true,
+      "elapsedMs": 179
+    }
+  ]
+}

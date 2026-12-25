@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-23T18:56:09.230Z",
+  "environment": {
+    "installed": true,
+    "node": "24.20.0",
+    "template": "3.8.6",
+    "cli": "0.2.0-beta.2",
+    "engine": "4.0.0-beta.2",
+    "devkit": "1.0.36",
+    "adsdk": "1.0.31",
+    "ads-tracking": "1.2.2"
+  },
+  "commands": [
+    {
+      "command": "build preview",
+      "jobId": "26f6dfd48320",
+      "status": "completed",
+      "sourceHash": "2d2ffa956cde5cf77248d6c853443ccd03461c319e4a3e69e4d2522e7aad6581",
+      "phases": [
+        "启动任务",
+        "Cocos 编译",
+        "生成试玩 AppLovin",
+        "核对构建产物",
+        "编译完成"
+      ],
+      "durationMs": 54291,
+      "reused": false,
+      "channels": [
+        "applovin",
+        "mintegral"
+      ]
+    },
+    {
+      "command": "build export",
+      "jobId": "8db26c269049",
+      "status": "completed",
+      "sourceHash": "2d2ffa956cde5cf77248d6c853443ccd03461c319e4a3e69e4d2522e7aad6581",
+      "phases": [
+        "启动任务 · applovin",
+        "打包 AppLovin · applovin",
+        "生成试玩 Mintegral · applovin",
+        "导出完成 · applovin"
+      ],
+      "durationMs": 4334,
+      "reused": true,
+      "download": {
+        "channel": "applovin",
+        "sha256": "88a1a54b0e709c2e0664ef8ef1c89edd90e0594f9fdd0fa241789289bc439eba",
+        "bytes": 816705
+      },
+      "logVerified": true
+    }
+  ],
+  "errors": [],
+  "browser": "159.0.8154.59"
+}

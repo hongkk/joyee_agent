@@ -1,0 +1,19 @@
+{
+  "results": [
+    {
+      "input": "image.design.json",
+      "file": "lighthouse-65272fa1c4.png",
+      "size": 55773,
+      "hash": "65272fa1c4e76ec347999e003732f5fce36aeb4472bd84a5f0da2e55b7df23f5",
+      "identical": true
+    },
+    {
+      "input": "audio.design.json",
+      "file": "beacon-669330a420.wav",
+      "size": 705644,
+      "hash": "669330a420a33a045c6bccbe6d4786a9221cfaa5cc8d734e780ae1f96d2b967a",
+      "identical": true
+    }
+  ],
+  "workspaceChanged": false
+}

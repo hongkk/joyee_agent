@@ -1,0 +1,139 @@
+{
+  "checks": [
+    {
+      "label": "空项目、显式上传进度、取消与不支持格式提示"
+    },
+    {
+      "label": "素材列表失败后重试，离开会话中止上传"
+    },
+    {
+      "label": "引用标签和卡片转义名称与 ID，拒绝外站缩略图，锁定时禁用编辑"
+    },
+    {
+      "label": "从本项目选取静态解析的 HTML，源码以纯文本分页，明细可查"
+    },
+    {
+      "label": "采样时间校验、实际隔离采样与原素材保留",
+      "samples": [
+        0,
+        400,
+        900
+      ]
+    },
+    {
+      "label": "关键帧轮播、放大、按实际图片标记点击与拖动、目标校验和保存时自动采样"
+    },
+    {
+      "label": "PNG 实际解析、预览失败重试、切换主参考、图片仅首帧、关闭自动对比"
+    },
+    {
+      "label": "附件上限、查看其他素材时移除主参考、移除全部后保存"
+    },
+    {
+      "label": "模拟采样失败保留编辑，宽高与动作冲突校验，复原后保存"
+    },
+    {
+      "label": "真实视频通道、重采样、自定义空操作与窄屏"
+    },
+    {
+      "label": "320 像素窄窗、素材搜索及取消保留原草稿"
+    },
+    {
+      "label": "真实帧双版本、热图与大图、同一时间点、只读复用、构建记录按编号定位和回退",
+      "scores": [
+        57.01,
+        100
+      ]
+    },
+    {
+      "label": "浅色主题、高分复核、对比失败区分历史版本、证据不足与切换工程"
+    },
+    {
+      "label": "本机 Agent 菜单、静态 HTML、直接上传图片、草稿刷新、选取已解析文件、切换主参考"
+    },
+    {
+      "label": "可选现场录制 VP8 WebM，经真实对话上传后查看关键帧",
+      "bytes": 5569,
+      "frames": 5
+    }
+  ],
+  "images": [
+    "library-empty.png",
+    "html-reference.png",
+    "gesture-editor.png",
+    "video-narrow.png",
+    "library-narrow.png",
+    "comparison.png",
+    "comparison-narrow.png",
+    "review-light.png",
+    "chat-draft.png",
+    "chat-modal.png",
+    "chat-recording.png"
+  ],
+  "requests": [
+    "list",
+    "list",
+    "list",
+    "source",
+    "source",
+    "source",
+    "detail",
+    "sample",
+    "file",
+    "file",
+    "file",
+    "sample",
+    "file",
+    "file",
+    "file",
+    "file",
+    "file",
+    "file",
+    "file",
+    "file",
+    "file",
+    "file",
+    "list",
+    "sample",
+    "file",
+    "file",
+    "file",
+    "list",
+    "file",
+    "file",
+    "file",
+    "file",
+    "file",
+    "file",
+    "file",
+    "file",
+    "list",
+    "file",
+    "file",
+    "file",
+    "file",
+    "file",
+    "upload",
+    "upload",
+    "file",
+    "file",
+    "list",
+    "file",
+    "file",
+    "file",
+    "file",
+    "file",
+    "file",
+    "file",
+    "video",
+    "file",
+    "file",
+    "file",
+    "file",
+    "file"
+  ],
+  "errors": [],
+  "blocked": [],
+  "modelCalls": 0,
+  "realRecording": true
+}

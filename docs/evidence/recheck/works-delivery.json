@@ -1,0 +1,69 @@
+{
+  "project": "71bc0c203bcc",
+  "job": "06b7cb54bd5c",
+  "checks": [
+    "三个渠道各两个版本的真实产物进入集合，按渠道包筛选",
+    "从产物卡片启动 1CLICK 版本，下载摘要与打包结果相符",
+    "InMobi 的真实 SDK 在首屏和点击后产生三个事件",
+    "历史导出 ZIP 含六份原始产物与 checks.json，明细跳转对应版本",
+    "试玩录像面板加载，服务端实机试跑、事件断言和 MP4 录制成功",
+    "录屏详情按编号与摘要定位，MP4 回放、原件下载和封面可用",
+    "故障注入测试中仅一项验包失败，构建记录筛选和重试仅指向失败渠道"
+  ],
+  "events": [
+    "Ad_Load_Start",
+    "Ad_Viewable",
+    "First_Engagement"
+  ],
+  "injectedFailure": {
+    "id": "mintegral-1CLICK",
+    "retryChannels": [
+      "mintegral"
+    ]
+  },
+  "recording": {
+    "id": "311a20e045dd",
+    "size": [
+      390,
+      844
+    ],
+    "bytes": 85202,
+    "sha256": "7aaa881acc66b2fbc7f5469272afb07a4575423ec427033b621c120a979429e1",
+    "steps": {
+      "passed": 5,
+      "total": 5
+    }
+  },
+  "files": [
+    {
+      "id": "applovin",
+      "bytes": 816697,
+      "sha256": "4402839e0439deb1300867b631b504ed0644487c04c78b5a8e437c75277da078"
+    },
+    {
+      "id": "applovin-1CLICK",
+      "bytes": 794517,
+      "sha256": "38583c8a9c2767a396d886e6c720f4274bdbeab1fafd58a5801b35deb5f2a07a"
+    },
+    {
+      "id": "mintegral",
+      "bytes": 602532,
+      "sha256": "2fe453fecfbcc19cae5c791b08102cde09bf8420cb93f76bd3efb47f75507662"
+    },
+    {
+      "id": "mintegral-1CLICK",
+      "bytes": 601694,
+      "sha256": "2e68c66efb19e9e02ee4619d3bcca03d5aca5321ab61646a13d89a16a1f74695"
+    },
+    {
+      "id": "inmobi",
+      "bytes": 602723,
+      "sha256": "f5ddbee342c459d9455d02324f5fe4ccc172f8efad37f8d54e0e4797115561f3"
+    },
+    {
+      "id": "inmobi-1CLICK",
+      "bytes": 601860,
+      "sha256": "b60ecb61f332a388b435f5b91e53bf91ef55d0e8d31ac3bce8ebf3e12f446a02"
+    }
+  ]
+}

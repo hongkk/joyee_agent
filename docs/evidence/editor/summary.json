@@ -1,0 +1,543 @@
+{
+  "scope": "本机用例",
+  "planned": 100,
+  "passed": 100,
+  "partial": 0,
+  "failed": 0,
+  "blocked": 0,
+  "untested": 0,
+  "includingExternal": {
+    "planned": 104,
+    "passed": 100,
+    "partial": 0,
+    "failed": 0,
+    "blocked": 4,
+    "untested": 0,
+    "external": [
+      {
+        "title": "X01 远程 Git 服务推送与拉取",
+        "reason": "本地备份、独立裸仓库和可携带备份均已验证。未启用外部 Git 网络传输。",
+        "status": "blocked"
+      },
+      {
+        "title": "X02 从远端仓库创建项目",
+        "reason": "支持本机项目复制、源码 ZIP 和完整 Git 备份恢复。未接入网络仓库读取服务。",
+        "status": "blocked"
+      },
+      {
+        "title": "X03 公网 HTTPS 文件导入",
+        "reason": "浏览器和文件服务限制在本机，未配置受控下载代理",
+        "status": "blocked"
+      },
+      {
+        "title": "X04 云盘选择器导入",
+        "reason": "没有云盘授权或服务商适配器",
+        "status": "blocked"
+      }
+    ]
+  },
+  "browser": "159.0.8154.59",
+  "node": "v24.20.0",
+  "cases": [
+    {
+      "title": "F01 真实资产页、展开、键盘定位、收起和重置宽度",
+      "status": "pass",
+      "ms": 1645
+    },
+    {
+      "title": "F02 路径搜索、代码类型、按大小降序、网格与多选上限",
+      "status": "pass",
+      "ms": 616
+    },
+    {
+      "title": "F03 全文搜索匹配与 Monaco 定位、选区上下文",
+      "status": "pass",
+      "ms": 2415
+    },
+    {
+      "title": "F04 新建目录和源码、真实输入、Ctrl+S 写盘",
+      "status": "pass",
+      "ms": 2671
+    },
+    {
+      "title": "F05 切换前阻止丢稿、关闭弹窗保留、重挂和刷新恢复",
+      "status": "pass",
+      "ms": 1638
+    },
+    {
+      "title": "F06 同一行冲突、合并期间再写入、保留手改结果和最终确认落盘",
+      "status": "pass",
+      "ms": 3634
+    },
+    {
+      "title": "F07 自动合并独立修改、取消后重新确认",
+      "status": "pass",
+      "ms": 2864
+    },
+    {
+      "title": "F08 重命名、文件内容无损、树和预览同步",
+      "status": "pass",
+      "ms": 987
+    },
+    {
+      "title": "F09 文件删除、回收站还原、取消目录删除",
+      "status": "pass",
+      "ms": 2555
+    },
+    {
+      "title": "F10 本地上传、同名自动重命名、跳过和带版本替换",
+      "status": "pass",
+      "ms": 3358
+    },
+    {
+      "title": "F11 ZIP 检查、导入相对目录与 UTF-8 文件名",
+      "status": "pass",
+      "ms": 862
+    },
+    {
+      "title": "F12 本机拖放、PNG 预览和缩放、附件下载",
+      "status": "pass",
+      "ms": 2557
+    },
+    {
+      "title": "F13 工程 ZIP 与多选 ZIP 下载内容核验",
+      "status": "pass",
+      "ms": 2214
+    },
+    {
+      "title": "F14 390 像素窄窗口侧栏、预览来回切换",
+      "status": "pass",
+      "ms": 731
+    },
+    {
+      "title": "F15 资源加载失败时纯文本回退和保存",
+      "status": "pass",
+      "ms": 1509
+    },
+    {
+      "title": "F16 无页面异常、外部请求与 CSP 违规",
+      "status": "pass",
+      "ms": 1
+    },
+    {
+      "title": "G01 本地 Git 初始化、空状态和初始提交",
+      "status": "pass",
+      "ms": 1816
+    },
+    {
+      "title": "G02 真实文件变化、左右对比和统一差异切换",
+      "status": "pass",
+      "ms": 1267
+    },
+    {
+      "title": "G03 逐个暂存、撤销、全部暂存和全部撤销",
+      "status": "pass",
+      "ms": 3439
+    },
+    {
+      "title": "G04 存在暂存项时 Ctrl+Enter 仅提交暂存文件",
+      "status": "pass",
+      "ms": 1772
+    },
+    {
+      "title": "G05 无暂存项时提交全部、查看历史和真实差异",
+      "status": "pass",
+      "ms": 1484
+    },
+    {
+      "title": "G06 历史还原为未暂存、放弃全部和恢复当前提交",
+      "status": "pass",
+      "ms": 2477
+    },
+    {
+      "title": "G07 推送到本地备份、拉取同一版本",
+      "status": "pass",
+      "ms": 1615
+    },
+    {
+      "title": "G08 创建分支、更改、提交和切回主分支",
+      "status": "pass",
+      "ms": 2933
+    },
+    {
+      "title": "G09 冲突标记与中止合并",
+      "status": "pass",
+      "ms": 3338
+    },
+    {
+      "title": "G10 三方冲突解决、采用传入并产生双父合并提交",
+      "status": "pass",
+      "ms": 3084
+    },
+    {
+      "title": "G11 手动检查点、双版本比较和单文件恢复",
+      "status": "pass",
+      "ms": 1982
+    },
+    {
+      "title": "G12 检查点并发保护与全量恢复、可恢复上一步",
+      "status": "pass",
+      "ms": 1801
+    },
+    {
+      "title": "G13 窄窗口变更列表与差异、二进制提示",
+      "status": "pass",
+      "ms": 935
+    },
+    {
+      "title": "G14 Git 历史图、分支筛选和打开提交",
+      "status": "pass",
+      "ms": 604
+    },
+    {
+      "title": "G15 无页面异常、无外部调用与 CSP 问题",
+      "status": "pass",
+      "ms": 1
+    },
+    {
+      "title": "I01 加载错误、可见反馈与原地重试",
+      "status": "pass",
+      "ms": 950
+    },
+    {
+      "title": "I02 快速切换文件时忽略迟到响应",
+      "status": "pass",
+      "ms": 1245
+    },
+    {
+      "title": "I03 工程切换时草稿与真实文件相互隔离",
+      "status": "pass",
+      "ms": 3012
+    },
+    {
+      "title": "I04 工程内音频元数据和拖动播放",
+      "status": "pass",
+      "ms": 896
+    },
+    {
+      "title": "I05 视频解码和播放",
+      "status": "pass",
+      "ms": 1881
+    },
+    {
+      "title": "I06 三维模型在资产页内渲染、调整和复位",
+      "status": "pass",
+      "ms": 1915
+    },
+    {
+      "title": "I07 源文件拖至已有目录、关联 meta 同步移动",
+      "status": "pass",
+      "ms": 3252
+    },
+    {
+      "title": "I08 中文输入法回车不误创建、混合字符保留",
+      "status": "pass",
+      "ms": 1739
+    },
+    {
+      "title": "I09 主题切换与 Monaco 同步",
+      "status": "pass",
+      "ms": 284
+    },
+    {
+      "title": "I10 全文搜索翻页、大小写切换与第 260 行定位",
+      "status": "pass",
+      "ms": 3847
+    },
+    {
+      "title": "I11 已保存的素材处理记录、来源、批次筛选与修改和缺失提示",
+      "status": "pass",
+      "ms": 3098
+    },
+    {
+      "title": "I12 模型依赖检查、资源状态、材质通道推断与打开关联贴图",
+      "status": "pass",
+      "ms": 1540
+    },
+    {
+      "title": "I13 无页面异常与远端请求",
+      "status": "pass",
+      "ms": 1
+    },
+    {
+      "title": "S01 真实主界面、展开作品区与原站尺寸的加载状态",
+      "status": "pass",
+      "ms": 1276
+    },
+    {
+      "title": "S02 真实主面板编辑保存与发送文件上下文到对话草稿",
+      "status": "pass",
+      "ms": 4668
+    },
+    {
+      "title": "S03 主面板下载源码、版本空状态对照及未建独立仓库时离线导出",
+      "status": "pass",
+      "ms": 4380
+    },
+    {
+      "title": "S04 主壳素材库选择器和任务列表",
+      "status": "pass",
+      "ms": 424
+    },
+    {
+      "title": "S05 新项目中复制本机已有工程、不触发构建",
+      "status": "pass",
+      "ms": 850
+    },
+    {
+      "title": "S06 新项目中导入已下载 ZIP、不触发构建",
+      "status": "pass",
+      "ms": 1043
+    },
+    {
+      "title": "S07 没有页面脚本错误或网页跨站请求",
+      "status": "pass",
+      "ms": 1
+    },
+    {
+      "title": "Q01 多选素材、预设、编辑要求、取消或加入聊天草稿，不自动发消息",
+      "status": "pass",
+      "ms": 5381
+    },
+    {
+      "title": "Q02 混合队列逐项处理、透明 JPEG 保护与失败继续",
+      "status": "pass",
+      "ms": 429
+    },
+    {
+      "title": "Q03 PNG 按比缩小、WAV 双声道八位、归一化、逐个预览、关闭保存窗后重试",
+      "status": "pass",
+      "ms": 1014
+    },
+    {
+      "title": "Q04 保存成功项、原件逐字节不变、来源文件过滤历史、核对结果真实规格",
+      "status": "pass",
+      "ms": 1918
+    },
+    {
+      "title": "Q05 排队期间源文件变化会中止该项，取消处理无额外落盘",
+      "status": "pass",
+      "ms": 2046
+    },
+    {
+      "title": "Q06 剪贴板粘贴事件导入图片，记录来源且不读取系统剪贴板",
+      "status": "pass",
+      "ms": 1112
+    },
+    {
+      "title": "Q07 目录选择器导入子文件夹，重复导入整组重命名",
+      "status": "pass",
+      "ms": 1741
+    },
+    {
+      "title": "Q08 批处理没有页面错误、跨站请求或 CSP 报错",
+      "status": "pass",
+      "ms": 2
+    },
+    {
+      "title": "Y01 从 ↑↓ 打开同步与备份，不自动创建或传输，取消后无写入",
+      "status": "pass",
+      "ms": 2354
+    },
+    {
+      "title": "Y02 明确创建裸仓、复核推送、取消和首次同步",
+      "status": "pass",
+      "ms": 1992
+    },
+    {
+      "title": "Y03 复核期间工程变化，409 阻止过期推送，刷新后重新确认",
+      "status": "pass",
+      "ms": 3384
+    },
+    {
+      "title": "Y04 独立仓库前进，取消获取无变化，确认获取后仅跟踪记录更新",
+      "status": "pass",
+      "ms": 4576
+    },
+    {
+      "title": "Y05 查看已获取的差异、取消和确认快进，工作区更新并可恢复",
+      "status": "pass",
+      "ms": 3151
+    },
+    {
+      "title": "Y06 分叉后拒绝直推和拉取，保留为独立分支再人工合并",
+      "status": "pass",
+      "ms": 8455
+    },
+    {
+      "title": "Y07 分支菜单和窄屏操作，合并后单独复核推送，原有本地备份不变",
+      "status": "pass",
+      "ms": 1855
+    },
+    {
+      "title": "Y08 下载 .bundle，真实校验并离线克隆全部分支，排除未提交修改",
+      "status": "pass",
+      "ms": 1624
+    },
+    {
+      "title": "Y09 下载错误不报成功，拒绝未识别目标，刷新重新获取本机状态",
+      "status": "pass",
+      "ms": 586
+    },
+    {
+      "title": "Y10 仅明确确认产生同步 POST，页面无外部请求或脚本错误",
+      "status": "pass",
+      "ms": 0
+    },
+    {
+      "title": "Z01 真实版本页从未初始化状态打开导入，错误文件留在本机且不创建仓库",
+      "status": "pass",
+      "ms": 1101
+    },
+    {
+      "title": "Z02 创建真实分支历史和未提交修改，浏览器导出完整 Git 备份",
+      "status": "pass",
+      "ms": 7809
+    },
+    {
+      "title": "Z03 从分支菜单检查文件，核对摘要与分支，取消复核和关闭检查均不创建项目",
+      "status": "pass",
+      "ms": 1123
+    },
+    {
+      "title": "Z04 仅接受本机文件与已确认的分支提交，拒绝不完整包和无效选择",
+      "status": "pass",
+      "ms": 874
+    },
+    {
+      "title": "Z05 同步面板拖入备份，窄屏检查，复核后只新建一次并打开所选分支",
+      "status": "pass",
+      "ms": 4094
+    },
+    {
+      "title": "Z06 全量文件、提交编号、历史和原工作区逐项核对，不触发编译与脚本",
+      "status": "pass",
+      "ms": 484
+    },
+    {
+      "title": "Z07 恢复后切换分支再独立提交，原工程仍保留未提交内容与原分支",
+      "status": "pass",
+      "ms": 2088
+    },
+    {
+      "title": "Z08 从全新未初始化的工程直接恢复默认分支，不更改入口工程",
+      "status": "pass",
+      "ms": 4606
+    },
+    {
+      "title": "Z09 末次保存故障撤销新项目目录与 Git 数据，受保护配置在旧版本出现也拒绝整包",
+      "status": "pass",
+      "ms": 4190
+    },
+    {
+      "title": "Z10 全程只向本机上传，确认两次创建两个副本，没有页面异常或自动任务",
+      "status": "pass",
+      "ms": 140
+    },
+    {
+      "title": "P01 本机工程复制到标准模板，源码不共享，构建脚本与包配置保留标准版本",
+      "ms": 633.8011,
+      "status": "pass"
+    },
+    {
+      "title": "P02 下载源码 ZIP 原样导入、持久化、无自动构建",
+      "ms": 381.5749,
+      "status": "pass"
+    },
+    {
+      "title": "P03 单层包装目录与自定义主题入口生成，不执行附带的主题代码",
+      "ms": 257.7653,
+      "status": "pass"
+    },
+    {
+      "title": "P04 不接受系统路径、URL、越权工程号、重名和错误请求方法",
+      "ms": 13.0304,
+      "status": "pass"
+    },
+    {
+      "title": "P05 拒绝缺少游戏入口、不兼容 Creator、无关项目、自动安装钩子和危险配置",
+      "ms": 561.5807,
+      "status": "pass"
+    },
+    {
+      "title": "P06 ZIP 文件路径、同名冲突、符号链接属性、加密与 CRC 校验",
+      "ms": 35.0667,
+      "status": "pass"
+    },
+    {
+      "title": "P07 ZIP 数量与单项大小上限在解压前校验",
+      "ms": 313.6579,
+      "status": "pass"
+    },
+    {
+      "title": "P08 用户工程忙时拒绝复制，持久化失败时仅清理本次新目录",
+      "ms": 225.2888,
+      "status": "pass"
+    },
+    {
+      "title": "R01 tree parents and bounded panel sizing match gg/gx",
+      "ms": 0.1652,
+      "status": "pass"
+    },
+    {
+      "title": "R02 hierarchy, numeric compare and descending sort, files with unspecified sizes last",
+      "ms": 6.6049,
+      "status": "pass"
+    },
+    {
+      "title": "R03 media type, Monaco language and ignore/glsl",
+      "ms": 0.2125,
+      "status": "pass"
+    },
+    {
+      "title": "R04 import collision modes, grouped model paths, file to folder conflict and case protection",
+      "ms": 0.6486,
+      "status": "pass"
+    },
+    {
+      "title": "R05 automatic and adjacent three-way edits, empty ranges, pick both and manual resolution",
+      "ms": 0.8523,
+      "status": "pass"
+    },
+    {
+      "title": "R06 deterministic randomized one-sided, identical and repetitive line changes",
+      "ms": 8.1219,
+      "status": "pass"
+    },
+    {
+      "title": "R07 ZIP checks names, unsupported encryption and CRC before writing",
+      "ms": 3.5574,
+      "status": "pass"
+    },
+    {
+      "title": "R08 material suffix rules, channel order and directory / resolution isolation",
+      "ms": 0.6872,
+      "status": "pass"
+    },
+    {
+      "title": "R09 glTF URI and size rules, repeated references deduplicated and dependency cap",
+      "ms": 3.5598,
+      "status": "pass"
+    },
+    {
+      "title": "R10 GLB JSON and binary chunks, embedded image offsets and invalid lengths",
+      "ms": 0.3303,
+      "status": "pass"
+    },
+    {
+      "title": "R11 PCM WAV 8 / 16 bit rounding, clipping, stereo interleave and RIFF padding",
+      "ms": 1.8882,
+      "status": "pass"
+    },
+    {
+      "title": "R12 batch file limits, original image proportions and no enlargement",
+      "ms": 0.6265,
+      "status": "pass"
+    },
+    {
+      "title": "B01 ZIP 导入后手动生成预览，并在 Chrome 点击消除",
+      "status": "pass",
+      "ms": 65280
+    }
+  ]
+}

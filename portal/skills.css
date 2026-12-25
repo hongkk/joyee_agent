@@ -1,0 +1,223 @@
+/* The project skills panel and its native modal dialogs have isolated styles. */
+:is(.pc-skills,.pc-skills-dialog){
+  --sk-muted:var(--muted,#94a3b8);
+  --sk-line:color-mix(in srgb,var(--border,#334155) 75%,transparent);
+  --sk-hover:color-mix(in srgb,var(--text,#e2e8f0) 6%,transparent);
+  --sk-soft:color-mix(in srgb,var(--text,#e2e8f0) 3%,transparent);
+  --sk-highlight:color-mix(in srgb,var(--accent,#7b61ff) 74%,var(--text,#e2e8f0));
+  --sk-mono:var(--font-geist-mono,"Geist Mono",ui-monospace,Consolas,monospace);
+  color:var(--text,#e2e8f0);
+  font:inherit;
+  font-size:14px;
+  line-height:1.45;
+  text-align:left;
+  min-width:0;
+  min-height:0;
+  scrollbar-width:thin;
+}
+.pc-skills{display:block;overflow:auto;container-type:inline-size}
+.pc-skills-dialog{
+  position:fixed;inset:0;margin:auto;
+  border:1px solid var(--border);border-radius:12px;
+  background:var(--surface,#1e293b);padding:0;
+  width:min(580px,calc(100vw - 24px));max-width:100vw;max-height:85dvh;
+  box-shadow:0 24px 80px #0005;overflow:auto;overscroll-behavior:contain;
+}
+.pc-skills-dialog.sk-wide{width:min(768px,calc(100vw - 24px))}
+.pc-skills-dialog::backdrop{background:#03081199}
+:is(.pc-skills,.pc-skills-dialog) :is(button,input,select,textarea){
+  color:inherit;font:inherit;box-sizing:border-box;margin:0;
+}
+:is(.pc-skills,.pc-skills-dialog) :is(p,h2,h3,h4,pre,dl,dd,figure){margin:0}
+:is(.pc-skills,.pc-skills-dialog) h2{font-size:18px;line-height:1.35;font-weight:600;overflow-wrap:anywhere}
+:is(.pc-skills,.pc-skills-dialog) h3{font-size:14px;font-weight:500}
+:is(.pc-skills,.pc-skills-dialog) h4{font-size:13px;font-weight:500}
+:is(.pc-skills,.pc-skills-dialog) [hidden]{display:none!important}
+:is(.pc-skills,.pc-skills-dialog) button{appearance:none;cursor:pointer;border:0;background:transparent;padding:0}
+:is(.pc-skills,.pc-skills-dialog) :is(button,a,input,select,summary,textarea):focus-visible{outline:2px solid var(--accent,#7b61ff);outline-offset:2px}
+:is(.pc-skills,.pc-skills-dialog) button:disabled{cursor:not-allowed;opacity:.47}
+:is(.pc-skills,.pc-skills-dialog) button svg{flex:none}
+:is(.pc-skills,.pc-skills-dialog) :is(.sk-btn,.sk-icon){
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  color:inherit;min-height:32px;min-width:32px;
+  padding:5px 11px;font-size:13px;font-weight:500;line-height:20px;
+  background:var(--sk-soft);border:1px solid var(--border,#334155);border-radius:7px;
+  text-decoration:none;white-space:normal;text-align:left;transition:background .12s;
+}
+:is(.pc-skills,.pc-skills-dialog) .sk-icon{padding:6px}
+:is(.pc-skills,.pc-skills-dialog) :is(.sk-ghost,.sk-icon){border-color:transparent;background:transparent}
+:is(.pc-skills,.pc-skills-dialog) :is(.sk-btn,.sk-icon):hover:not(:disabled){background:var(--sk-hover)}
+:is(.pc-skills,.pc-skills-dialog) .sk-primary{background:var(--primary,#7b61ff);border-color:transparent;color:white}
+:is(.pc-skills,.pc-skills-dialog) .sk-primary:hover:not(:disabled){background:color-mix(in srgb,var(--primary,#7b61ff) 86%,black)}
+:is(.pc-skills,.pc-skills-dialog) .sk-btn[aria-pressed=true]{background:var(--elevated,#263449)}
+:is(.pc-skills,.pc-skills-dialog) .sk-link{font-size:12px;color:var(--sk-highlight);text-decoration:none}
+:is(.pc-skills,.pc-skills-dialog) .sk-link:hover{text-decoration:underline}
+.pc-skills .sk-page,.pc-skills-dialog .sk-dialog{display:flex;flex-direction:column;gap:16px;min-width:0}
+.pc-skills .sk-page{padding:16px}
+.pc-skills-dialog .sk-dialog{padding:24px}
+.pc-skills-dialog .sk-dialog>header{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+.pc-skills-dialog .sk-dialog>header .sk-icon{margin:-5px -6px 0 auto;color:var(--sk-muted)}
+.pc-skills-dialog .sk-dialog>footer{padding-top:4px}
+:is(.pc-skills,.pc-skills-dialog) .sk-grow{min-width:0;flex:1}
+:is(.pc-skills,.pc-skills-dialog) .sk-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;min-width:0}
+:is(.pc-skills,.pc-skills-dialog) .sk-tight{gap:4px}
+:is(.pc-skills,.pc-skills-dialog) .sk-between{justify-content:space-between}
+:is(.pc-skills,.pc-skills-dialog) .sk-hint{color:var(--sk-muted);font-size:12px;line-height:20px}
+:is(.pc-skills,.pc-skills-dialog) .sk-break{overflow-wrap:anywhere}
+:is(.pc-skills,.pc-skills-dialog) .sk-intro{display:grid;gap:4px;max-width:32rem}
+:is(.pc-skills,.pc-skills-dialog) .sk-intro>p:first-child{font-weight:500}
+:is(.pc-skills,.pc-skills-dialog) .sk-box{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:8px;border:1px solid var(--border);border-radius:8px;background:var(--sk-soft)}
+.pc-skills .sk-imports{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;min-width:0;border-top:1px solid var(--border);padding-top:8px}
+.pc-skills .sk-imports .sk-btn{width:100%;justify-content:flex-start;padding:6px 11px;overflow-wrap:anywhere}
+.pc-skills .sk-search{position:relative;display:block}
+.pc-skills .sk-search svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--sk-muted);pointer-events:none}
+:is(.pc-skills,.pc-skills-dialog) .sk-field{
+  display:block;width:100%;min-width:0;min-height:36px;padding:7px 11px;
+  background:var(--sk-soft);border:1px solid var(--border);border-radius:7px;
+  font-size:14px;line-height:20px;
+}
+:is(.pc-skills,.pc-skills-dialog) .sk-field::placeholder{color:var(--sk-muted)}
+.pc-skills .sk-search .sk-field{padding-left:36px}
+:is(.pc-skills,.pc-skills-dialog) .sk-field:read-only{color:var(--sk-muted)}
+:is(.pc-skills,.pc-skills-dialog) label{font-size:13px}
+:is(.pc-skills,.pc-skills-dialog) label:not(.sk-search) .sk-field{margin-top:6px}
+:is(.pc-skills,.pc-skills-dialog) .sk-list{display:flex;flex-direction:column;gap:8px}
+:is(.pc-skills,.pc-skills-dialog) .sk-entry{
+  display:flex;align-items:flex-start;gap:12px;padding:12px;min-width:0;
+  border:1px solid var(--sk-line);border-radius:8px;
+}
+.pc-skills .sk-entry:not(.sk-noclick){cursor:pointer}
+.pc-skills .sk-entry:not(.sk-noclick):hover{background:var(--sk-hover)}
+:is(.pc-skills,.pc-skills-dialog) .sk-skill-name{
+  display:block;min-width:0;max-width:100%;text-align:left;overflow:hidden;
+  text-overflow:ellipsis;white-space:nowrap;font-size:14px;font-weight:500;
+}
+:is(.pc-skills,.pc-skills-dialog) .sk-skill-name:hover{color:var(--sk-highlight)}
+:is(.pc-skills,.pc-skills-dialog) .sk-subtitle{color:var(--sk-muted);margin-top:2px;font:11px/1.5 var(--sk-mono);overflow-wrap:anywhere}
+:is(.pc-skills,.pc-skills-dialog) .sk-description{
+  font-size:12px;line-height:16px;color:var(--sk-muted);margin-top:2px;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;
+}
+:is(.pc-skills,.pc-skills-dialog) .sk-badge{
+  display:inline-flex;align-items:center;flex:none;font-size:10px;font-weight:500;
+  line-height:14px;border:1px solid var(--border);padding:1px 7px;border-radius:5px;
+}
+:is(.pc-skills,.pc-skills-dialog) .sk-toggle{
+  display:flex;flex-direction:column;align-items:flex-end;flex:none;gap:4px;
+  padding-top:2px;font-size:10px;color:var(--sk-muted);
+}
+:is(.pc-skills,.pc-skills-dialog) .sk-switch{
+  position:relative;width:32px;height:18px;flex:none;
+  border-radius:999px;background:var(--border,#334155);transition:background .15s;
+}
+:is(.pc-skills,.pc-skills-dialog) .sk-switch span{
+  position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;
+  background:#fff;box-shadow:0 1px 2px #0003;transition:transform .15s ease;
+}
+:is(.pc-skills,.pc-skills-dialog) .sk-switch[aria-checked=true]{background:var(--primary,#7b61ff)}
+:is(.pc-skills,.pc-skills-dialog) .sk-switch[aria-checked=true] span{transform:translateX(14px)}
+:is(.pc-skills,.pc-skills-dialog) .sk-alert{color:var(--danger,#fb7185);font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+:is(.pc-skills,.pc-skills-dialog) .sk-alert:empty{display:none}
+:is(.pc-skills,.pc-skills-dialog) .sk-empty{text-align:center;font-size:14px;padding:40px 12px;color:var(--sk-muted)}
+:is(.pc-skills,.pc-skills-dialog) .sk-options,:is(.pc-skills,.pc-skills-dialog) .sk-tools{display:flex;flex-direction:column;min-width:0;gap:12px}
+:is(.pc-skills,.pc-skills-dialog) .sk-editor{resize:vertical;min-height:140px;font:13px/1.65 var(--sk-mono);tab-size:2}
+.pc-skills-dialog .sk-lock{padding:8px 12px;border:1px solid var(--border);border-radius:6px;font-size:12px}
+.pc-skills-dialog .sk-lock summary{cursor:pointer;font-weight:500}
+.pc-skills-dialog .sk-lock dl{margin:12px 0}
+.pc-skills-dialog .sk-lock dt{margin:12px 0 4px;color:var(--sk-muted)}
+.pc-skills-dialog .sk-lock dd{font:12px/1.4 var(--sk-mono);word-break:break-all;user-select:text}
+.pc-skills-dialog .sk-lock .sk-hint{margin-top:8px}
+.pc-skills-dialog .sk-md{border:1px solid var(--sk-line);padding:24px 28px;min-height:256px;border-radius:6px;margin-top:12px;font-size:14px;line-height:1.7;overflow-wrap:anywhere;overflow-x:auto}
+.pc-skills-dialog .sk-md :is(h1,h2,h3,h4){font-weight:600;margin:12px 0;font-size:16px}
+.pc-skills-dialog .sk-md h1{font-size:20px;margin-top:0}
+.pc-skills-dialog .sk-md :is(ol,ul){margin:12px 0;padding-left:1.5em}
+.pc-skills-dialog .sk-md li{margin:8px 0}
+.pc-skills-dialog .sk-md p{margin:6px 0}
+.pc-skills-dialog .sk-md pre{overflow:auto}
+.pc-skills-dialog .sk-text{
+  font:13px/1.7 var(--sk-mono);white-space:pre-wrap;overflow-wrap:anywhere;
+  max-height:55dvh;overflow:auto;text-align:left;user-select:text;
+}
+.pc-skills-dialog .sk-check{display:flex;align-items:flex-start;gap:10px}
+.pc-skills-dialog [data-status=block]{color:var(--danger,#fb7185)}
+.pc-skills-dialog [data-status=pass]{color:var(--ok,#34d399)}
+.pc-skills-dialog [data-status=warn]{color:var(--warn,#fbbf24)}
+.pc-skills-dialog .sk-table{min-width:0;overflow:auto;max-height:320px}
+.pc-skills-dialog table{font-size:12px;width:100%;border-collapse:collapse}
+.pc-skills-dialog :is(th,td){text-align:left;border-bottom:1px solid var(--border);padding:6px 9px;overflow-wrap:anywhere;vertical-align:top}
+.pc-skills-dialog th{font-weight:500;color:var(--sk-muted);white-space:nowrap}
+.pc-skills-dialog .sk-grid{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.pc-skills-dialog .sk-measure-card{display:flex;gap:10px;align-items:center}
+.pc-skills-dialog .sk-measure-card img{display:block;background:var(--bg);width:80px;height:80px;object-fit:contain;border-radius:4px}
+.pc-skills-dialog .sk-strip{width:100%;max-height:55dvh;object-fit:contain;background:var(--bg);border-radius:6px}
+.pc-skills-dialog .sk-strip[hidden]{display:none}
+@media(max-width:639px){.pc-skills .sk-imports{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+  .pc-skills-dialog .sk-dialog{padding:16px}
+  .pc-skills-dialog .sk-md{padding:16px 18px}
+  .pc-skills-dialog .sk-grid{grid-template-columns:minmax(0,1fr)}
+}
+
+/* Project settings opens the original compact manager. The workspace panel
+   remains fluid and uses the same list and mutation handlers. */
+.pc-skills-manager{
+  position:fixed;inset:0;margin:auto;padding:0;
+  width:min(514px,calc(100vw - 24px));height:min(1079px,85dvh);
+  max-width:100vw;max-height:100dvh;overflow:hidden;
+  color:var(--text);background:var(--background);border:1px solid var(--border);
+  border-radius:8px;box-shadow:0 8px 24px #0003;
+  text-align:left;font:inherit;
+}
+.pc-skills-manager[open]{display:flex;flex-direction:column;gap:16px}
+.pc-skills-manager::backdrop{background:#000b}
+.pc-skills-manager>header{
+  flex:none;display:flex;align-items:center;justify-content:space-between;
+  box-sizing:border-box;height:44px;padding:12px 16px;border-bottom:1px solid var(--sk-manager-line,var(--border));
+}
+.pc-skills-manager h2{margin:0;font-size:18px;font-weight:600;line-height:18px;outline:none}
+.pc-skills-manager>header button{
+  width:24px;height:24px;margin-right:-4px;transform:translateY(2px);color:inherit;opacity:.7;display:grid;place-items:center;
+  border:0;padding:0;background:transparent;border-radius:4px;cursor:pointer;
+}
+.pc-skills-manager>header button:hover{opacity:1;background:var(--pc-soft)}
+.pc-skills-manager .sk-manager-body{
+  flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;
+  scrollbar-color:auto;scrollbar-width:auto;scrollbar-gutter:stable;
+  --sk-line:color-mix(in srgb,var(--border) 60%,transparent);
+}
+.dark .pc-skills-manager{--sk-manager-line:#262e3a}
+.pc-skills-manager .sk-page{gap:16px;padding:18px 16px 16px}
+.pc-skills-manager .sk-intro{margin-bottom:-4px;line-height:20px}
+.pc-skills-manager .sk-intro>p:first-child{line-height:18px;margin-bottom:2px}
+.pc-skills-manager .sk-box{
+  background:color-mix(in srgb,var(--border) 20%,transparent);
+}
+.pc-skills-manager .sk-box .sk-btn{
+  border-radius:6px;line-height:20px;font-size:14px;font-weight:600;
+  padding-inline:12px;
+}
+.pc-skills-manager .sk-box .sk-btn:not(.sk-ghost){background:color-mix(in srgb,var(--border) 30%,transparent)}
+.pc-skills-manager .sk-box .sk-btn:hover:not(:disabled){background:color-mix(in srgb,var(--border) 62%,transparent)}
+.pc-skills-manager .sk-box .sk-icon{border-radius:6px;position:relative}
+.pc-skills-manager .sk-box .sk-icon:hover:not(:disabled){background:transparent}
+.pc-skills-manager .sk-box .sk-icon:is(:hover,:focus-visible)::after{
+  content:attr(aria-label);position:absolute;bottom:calc(100% + 8px);z-index:1;left:50%;transform:translateX(-50%);
+  padding:6px 12px;border:1px solid var(--border);white-space:nowrap;font-size:12px;line-height:16px;
+  color:var(--text);background:var(--surface);border-radius:5px;box-shadow:0 2px 8px #0003;pointer-events:none;
+}
+.pc-skills-manager .sk-search .sk-field{
+  border-radius:6px;background:color-mix(in srgb,var(--border) 30%,transparent);padding-block:8px 6px;
+}
+.pc-skills-manager .sk-entry{background:transparent}
+.pc-skills-manager .sk-entry .sk-skill-name{font-size:14px;font-weight:500;line-height:20px}
+.pc-skills-manager .sk-entry .sk-badge{border-radius:99px;line-height:17px;padding:1px 8px}
+.pc-skills-manager .sk-entry .sk-subtitle{font-size:11px;line-height:17px;letter-spacing:0}
+.pc-skills-manager .sk-entry .sk-description{position:relative;top:1px;font-size:12px;line-height:20px}
+.pc-skills-manager .sk-entry .sk-toggle{font-size:10px;line-height:15px}
+.pc-skills-manager .sk-entry .sk-switch{width:44px;height:24px}
+.pc-skills-manager .sk-entry .sk-switch span{width:20px;height:20px;background:var(--background)}
+.pc-skills-manager .sk-entry .sk-switch[aria-checked=true] span{transform:translateX(20px)}
+@media(max-width:424px){
+  .pc-skills-manager .sk-page{padding-inline:12px}
+  .pc-skills-manager .sk-entry{gap:8px;padding:10px}
+}

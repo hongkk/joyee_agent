@@ -1,0 +1,54 @@
+{
+  "rects": {
+    ":scope": [
+      0,
+      0,
+      514,
+      1079
+    ],
+    "header": [
+      1,
+      1,
+      512,
+      44
+    ],
+    ".sk-intro": [
+      17,
+      79,
+      465,
+      44
+    ],
+    ".sk-box": [
+      17,
+      135,
+      465,
+      163
+    ],
+    ".sk-search": [
+      17,
+      314,
+      465,
+      36
+    ],
+    ".sk-entry": [
+      17,
+      366,
+      465,
+      108
+    ],
+    ".sk-switch": [
+      425,
+      381,
+      44,
+      24
+    ]
+  },
+  "steps": [
+    "opened 514 × 1079 project dialog with original 44 × 24 switches",
+    "persisted both switch states and updated the workspace tab",
+    "returned from nested detail and closed the manager on chat selection",
+    "kept a single-column layout at 390 px and closed by button and Escape",
+    "cleared both dialogs when the active project changed"
+  ],
+  "errors": []
+}

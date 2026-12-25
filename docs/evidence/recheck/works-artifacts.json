@@ -1,0 +1,145 @@
+{
+  "projectId": "161314b60ec6",
+  "checks": [
+    "原站 960 × 1202 产物空面板几何",
+    "参数页右侧空预览状态",
+    "dist 安全发现、忽略隐藏资源与硬链接、快照去重和项目摘要不变",
+    "图片真实渲染、目录类型与多词组合筛选",
+    "旧版本保持、查看最新、回看与校验下载原始字节",
+    "单文件 HTML 隔离试玩及刷新后保留构建内存档",
+    "媒体分段读取、尾部定位与越界请求拒绝",
+    "WAV 与 WebM 实际解码、播放暂停",
+    "dist 模型内嵌 Three.js 渲染",
+    "摘要校验失败时提示下载错误，不向用户写入损坏的文件",
+    "版本归属、跨工程隔离及文件变更校验"
+  ],
+  "geometry": [
+    [
+      "wk-art-collectionHeading",
+      0,
+      0,
+      960,
+      50
+    ],
+    [
+      "wk-art-search",
+      16,
+      50,
+      928,
+      34
+    ],
+    [
+      "wk-art-filterSelect",
+      16,
+      92,
+      108,
+      34
+    ],
+    [
+      "wk-art-filterSelect wk-art-directorySelect",
+      132,
+      92,
+      220,
+      34
+    ],
+    [
+      "wk-art-filterSelect wk-art-sortSelect",
+      360,
+      92,
+      148,
+      34
+    ],
+    [
+      "wk-btn ",
+      16,
+      138,
+      130,
+      32
+    ],
+    [
+      "wk-art-empty",
+      16,
+      190,
+      928,
+      240
+    ]
+  ],
+  "inventory": {
+    "items": [
+      {
+        "id": "b5e890457327",
+        "name": "静态图片.png",
+        "path": "dist/media/静态图片.png",
+        "versions": [
+          {
+            "id": "66bf41dbf8ed",
+            "size": 68,
+            "sha256": "1e834e4fb6ceacbfa7f60403cb61504f8b8e315b933d6cd623fbc99ced2ca392",
+            "mime": "image/png",
+            "createdAt": 1798059513065,
+            "generatedAt": 1798059513048,
+            "kind": "image"
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "73c2ffb53993",
+        "name": "test.bin",
+        "path": "dist/media/test.bin",
+        "versions": [
+          {
+            "id": "2bccac6fb954",
+            "size": 4,
+            "sha256": "dce8e125cc41a56ea02407a10727c0fbced6827fea37a619f5c3cc98f1ee4968",
+            "mime": "application/octet-stream",
+            "createdAt": 1798059513062,
+            "generatedAt": 1798059513049,
+            "kind": "file"
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "a3ac6a7082c7",
+        "name": "interactive.html",
+        "path": "dist/interactive.html",
+        "versions": [
+          {
+            "id": "43732dd2da28",
+            "size": 318,
+            "sha256": "64eca1202ac2f101d32f0ccb5187d2b7b0082928ec13812c5c7df08a210e7ade",
+            "mime": "text/plain",
+            "createdAt": 1798059513059,
+            "generatedAt": 1798059513050,
+            "kind": "playable"
+          }
+        ],
+        "missing": false
+      },
+      {
+        "id": "cf155b6f8779",
+        "name": "hello.txt",
+        "path": "dist/hello.txt",
+        "versions": [
+          {
+            "id": "e4aa1c073868",
+            "size": 38,
+            "sha256": "3fc5f4527d850a52350802579ce75a0ba064fd53a25546a6815ea784c418d9b3",
+            "mime": "text/plain",
+            "createdAt": 1798059513055,
+            "generatedAt": 1798059513047,
+            "kind": "document"
+          }
+        ],
+        "missing": false
+      }
+    ],
+    "skipped": 3,
+    "limits": {
+      "files": 4096,
+      "file": 104857600,
+      "total": 536870912
+    }
+  }
+}

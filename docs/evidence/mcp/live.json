@@ -1,0 +1,30 @@
+{
+  "prompt": "请使用本工程的 MCP 工具 mcp_memory_find 搜索“启航”，并用 mcp_docs_search 查“AppLovin”。只告诉我笔记中规定的启航色号和 AppLovin 的 Cocos 成品格式。不要修改任何内容。",
+  "checks": [
+    "真实只读回合调用了项目笔记和文档两个本机 MCP 子进程",
+    "随机色号及 Cocos HTML 格式同时吻合，工程字节和构建清单未变",
+    "撤销启用后，工具配置清空且当前模型线程已释放"
+  ],
+  "errors": [],
+  "before": "eea43a1bf2759bdb9a44229934986d3d78ce81ae4d884011d96cff7b283a4e43",
+  "notes": "码头栏杆使用木色。\n本局启航色指定为 #B3660A。\n渡船外观为海鸥主题。",
+  "model": "gpt-6.3-astra",
+  "answer": "- 启航色号：`#B3660A`\n- AppLovin 成品格式：Cocos HTML（MRAID，< 5 MB）",
+  "actions": [
+    {
+      "tool": "mcp_memory_find",
+      "status": "completed"
+    },
+    {
+      "tool": "mcp_docs_search",
+      "status": "completed"
+    },
+    {
+      "tool": "read_file",
+      "status": "completed"
+    }
+  ],
+  "after": "eea43a1bf2759bdb9a44229934986d3d78ce81ae4d884011d96cff7b283a4e43",
+  "thread": "823fcc3ddee0cdb8",
+  "turn": "73e79371f4455fe0"
+}

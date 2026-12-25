@@ -1,0 +1,355 @@
+{
+  "snapshotHash": "416006da95d6e166d0c1bb960b090e60621a54a1eea20b0039bbeb209cedd26b",
+  "files": [
+    {
+      "file": "agent-public.html",
+      "kind": "shell",
+      "bytes": 901797,
+      "utf16": 900029,
+      "sha256": "f817576c12d2034ae6e504129ff13052d50f8a7e3811773ccbea27e7e15dcbf7"
+    },
+    {
+      "file": "agent-zh.html",
+      "kind": "shell",
+      "bytes": 864456,
+      "utf16": 586472,
+      "sha256": "d0390969821f91e68be1f6f478715e2a6105ca68afdc4b743ec0418796796bdb"
+    },
+    {
+      "file": "page/0bcaeb3770ccdd29.js",
+      "kind": "browser-script",
+      "bytes": 44107,
+      "utf16": 44107,
+      "sha256": "a953556237a231a3af7a73c37464c1be4fa42238269016bbe54e851593859014"
+    },
+    {
+      "file": "page/2a8457374e6d92af.js",
+      "kind": "browser-script",
+      "bytes": 42103,
+      "utf16": 42103,
+      "sha256": "b3955adc9dddee1f31c43a64261d3749501e94c4151c4ac438e159bfcb929dce"
+    },
+    {
+      "file": "page/5b4ff3365dcf2263.js",
+      "kind": "browser-script",
+      "bytes": 18405,
+      "utf16": 18405,
+      "sha256": "8aed0e8e3b5dd399f21c45dae209ea3f08e9482332927ec18df3a6773642f4b5"
+    },
+    {
+      "file": "page/b93fa5ce640ac7b0.js",
+      "kind": "browser-script",
+      "bytes": 39713,
+      "utf16": 39670,
+      "sha256": "1b3c8920ab06f685cddab41a55d18816b3f62119969eaa728908c66913363b2f"
+    },
+    {
+      "file": "page/e12c649c6df94f32.js",
+      "kind": "browser-script",
+      "bytes": 137833,
+      "utf16": 137833,
+      "sha256": "4e3f0818f0d1b659ea1ed3a3a0a78d36cbd8deff190aac6134556c9ef6650c4b"
+    },
+    {
+      "file": "page/e3eeec2ab7e5a94e.js",
+      "kind": "browser-script",
+      "bytes": 64898,
+      "utf16": 64898,
+      "sha256": "6c55faa9e234085f7f3fc2af93b358323ca372b97e457a16bdaefb542c150723"
+    },
+    {
+      "file": "page/f819c2cc737db5ed.js",
+      "kind": "browser-script",
+      "bytes": 22672,
+      "utf16": 22672,
+      "sha256": "e95f85138c70b8e31ccd8967687499a8490ce282e6035a917085bb2a1bcf851e"
+    },
+    {
+      "file": "web-skills.cjs",
+      "kind": "historical-summary",
+      "bytes": 8450,
+      "utf16": 4864,
+      "sha256": "e658fa8a1f89b2299dd1b53ff0d757ce95948138139003795a804f7bce76b514"
+    },
+    {
+      "file": "webjs/042421b78112208d.js",
+      "kind": "browser-script",
+      "bytes": 32399,
+      "utf16": 32399,
+      "sha256": "ea67f0e57d8e59522727b3a2efbd440f4c0200c82c76dbc45f9d664ff0f3ae14"
+    },
+    {
+      "file": "webjs/073ec8ca9f02d89f.js",
+      "kind": "browser-script",
+      "bytes": 65569,
+      "utf16": 65564,
+      "sha256": "cca991d851066ed425585bffe4cbc9a2500a6d5dc6c55bd97ff19675e56558ee"
+    },
+    {
+      "file": "webjs/148ab00141593ea4.js",
+      "kind": "browser-script",
+      "bytes": 194679,
+      "utf16": 194418,
+      "sha256": "ee5623a2ae95c3fc6e1d2153ca2180c98f5b585f3cc9d5f5db747c913119958b"
+    },
+    {
+      "file": "webjs/18a54d2ed52f77ac.js",
+      "kind": "browser-script",
+      "bytes": 18405,
+      "utf16": 18405,
+      "sha256": "24596d7b757cf6630105a095a0ea8998c71f467dc5745fd147508c7c3be87b55"
+    },
+    {
+      "file": "webjs/1c11f38af2723f22.js",
+      "kind": "browser-script",
+      "bytes": 76000,
+      "utf16": 76000,
+      "sha256": "fad171a2ebd82999d2662dca60a24500e87b7f174f65ceeb6f6ce93e57430c74"
+    },
+    {
+      "file": "webjs/2a92ffca3529e2a8.js",
+      "kind": "browser-script",
+      "bytes": 241089,
+      "utf16": 229836,
+      "sha256": "cbfbc2772806177f94c6e7637bd518ff1da12171917c0c2898a331ff643debba"
+    },
+    {
+      "file": "webjs/3d1b91d1f08e35c3.js",
+      "kind": "browser-script",
+      "bytes": 35117,
+      "utf16": 35115,
+      "sha256": "6532f6d80d941ae96bdd504b32ddeea80c06742a6966d62605891754e1e84ecc"
+    },
+    {
+      "file": "webjs/42da1470a894ceb4.js",
+      "kind": "browser-script",
+      "bytes": 45012,
+      "utf16": 45011,
+      "sha256": "d59f5cdc0b11b684c31900e095746b87ff3611b60b01645ce5a92e4ae66bc286"
+    },
+    {
+      "file": "webjs/483953376b004f52.js",
+      "kind": "browser-script",
+      "bytes": 31487,
+      "utf16": 31481,
+      "sha256": "dbafc3b26b1d0638b34dbf6d539851e7b9021d5b2eaab5cc0696ebca343958b3"
+    },
+    {
+      "file": "webjs/4921df1dcad4bf33.js",
+      "kind": "browser-script",
+      "bytes": 46329,
+      "utf16": 46329,
+      "sha256": "b950275e80b51623569e9749e39e442f8830f7f3ad9661c9ba748bed2d8548bd"
+    },
+    {
+      "file": "webjs/525a3aab006031d4.js",
+      "kind": "browser-script",
+      "bytes": 32657,
+      "utf16": 32631,
+      "sha256": "5f47e7d573a4ca59639dc018e8fce7f5f92f3d8ce1bed6ec62fd8b91eb551ed2"
+    },
+    {
+      "file": "webjs/5588b84d839160b4.js",
+      "kind": "browser-script",
+      "bytes": 92271,
+      "utf16": 92269,
+      "sha256": "c5ecdc896a89221870b2fd2468df6f03e594156ef40e0aac0b8851505d5a5a00"
+    },
+    {
+      "file": "webjs/5bafbcd5a5c4b803.js",
+      "kind": "browser-script",
+      "bytes": 30218,
+      "utf16": 30216,
+      "sha256": "845c409fa62a9e49da85c4a668b1e8de2befe925cc6259fd5e6e8a0f7480db38"
+    },
+    {
+      "file": "webjs/628794c02927fe82.js",
+      "kind": "browser-script",
+      "bytes": 36751,
+      "utf16": 36741,
+      "sha256": "3de98f934b6f92b8ef6a78fe4861de8e2f6ef19ee65bba0603ab728ee0f0e7d3"
+    },
+    {
+      "file": "webjs/6ba5868b9716e45e.js",
+      "kind": "browser-script",
+      "bytes": 48331,
+      "utf16": 48331,
+      "sha256": "39e098ef95476bb12fee18670caabfab2dab140096a1cf2d6aff9aba488db489"
+    },
+    {
+      "file": "webjs/6bb96947e00539f2.js",
+      "kind": "browser-script",
+      "bytes": 178460,
+      "utf16": 176395,
+      "sha256": "858af3e07b49d3a13c7bdb86cf19df36b9c4f009e23eef9d7c36d453be3f5037"
+    },
+    {
+      "file": "webjs/725a9d98bb0d0220.js",
+      "kind": "browser-script",
+      "bytes": 64898,
+      "utf16": 64898,
+      "sha256": "b8f9649f25587b2d00e4a58dcbf38c7fc82958c259519322d6241c1b2f8db058"
+    },
+    {
+      "file": "webjs/75af39cafc07a522.js",
+      "kind": "browser-script",
+      "bytes": 26921,
+      "utf16": 26921,
+      "sha256": "6062847f5acea7cfa810ccfcac196f373148dbaf196180ac9c320a8405d9c28a"
+    },
+    {
+      "file": "webjs/76f1e006548bd11f.js",
+      "kind": "browser-script",
+      "bytes": 75060,
+      "utf16": 71150,
+      "sha256": "eab48452fe683c1a727ff87173d6d2d191daf0e24f0c9ea52432aaf40c049337"
+    },
+    {
+      "file": "webjs/7c94e98d104d116c.js",
+      "kind": "browser-script",
+      "bytes": 48093,
+      "utf16": 48093,
+      "sha256": "53f1d03b2c496fcc5a613897757bc3f96c7b875d70e284bb1fb158e8502c4ec9"
+    },
+    {
+      "file": "webjs/7d8d00236c1c32e7.js",
+      "kind": "browser-script",
+      "bytes": 275911,
+      "utf16": 275889,
+      "sha256": "899c673efdcc7cac8a5951ca42b884e19de0467159ad64e4ac16e0aaf44957ff"
+    },
+    {
+      "file": "webjs/8086254b0e5616bc.js",
+      "kind": "browser-script",
+      "bytes": 27412,
+      "utf16": 27412,
+      "sha256": "944d5df895c55a35b0d114c16712e4e8a75989762ccb1a73b2db325984827b14"
+    },
+    {
+      "file": "webjs/873ed46f8496399d.js",
+      "kind": "browser-script",
+      "bytes": 807541,
+      "utf16": 807507,
+      "sha256": "0ba432b29ea6aebb7239907fd250d69531cb056e59f53a788c40a943e2a7f89b"
+    },
+    {
+      "file": "webjs/8aa1ad98ebe79225.js",
+      "kind": "browser-script",
+      "bytes": 30269,
+      "utf16": 30269,
+      "sha256": "fb12cdf0802e9ee70a787d41f63a87e80d5eab3f800eeaa3777a25e2bd4e71ea"
+    },
+    {
+      "file": "webjs/94e6537855ebbcf9.js",
+      "kind": "browser-script",
+      "bytes": 36095,
+      "utf16": 36089,
+      "sha256": "efde0252c0086d919d988f74e9c9c2f67cc7658a78863fd84d56668817ca2bb3"
+    },
+    {
+      "file": "webjs/95e1dab471d50815.js",
+      "kind": "browser-script",
+      "bytes": 43135,
+      "utf16": 43134,
+      "sha256": "255be304003d300b21e017b3a99391643313899262a139f2d3835019777ad341"
+    },
+    {
+      "file": "webjs/97b5ca851e8d53c7.js",
+      "kind": "browser-script",
+      "bytes": 639409,
+      "utf16": 636191,
+      "sha256": "09e6c94e9a104c2e09a529f6f612e967ff4fa323416f090bb44668560f73547c"
+    },
+    {
+      "file": "webjs/99116627f5deab2c.js",
+      "kind": "browser-script",
+      "bytes": 1898834,
+      "utf16": 1882129,
+      "sha256": "e42ca162fa3f623b324b56dd516f9d17e8ee6d229fa2167be83a1d4df1b963d0"
+    },
+    {
+      "file": "webjs/b52802e4a24ddcdf.js",
+      "kind": "browser-script",
+      "bytes": 141511,
+      "utf16": 141501,
+      "sha256": "791b5ee58a62fb3945b72995e97617d39f41503cdc9cef5752ee398b5b32e80f"
+    },
+    {
+      "file": "webjs/baaf605d06abac65.js",
+      "kind": "browser-script",
+      "bytes": 38577,
+      "utf16": 38567,
+      "sha256": "9e4fe597c9c7604cd52b068b2c07fe9e05c0ac8f5aab13d31d720eca7c329b82"
+    },
+    {
+      "file": "webjs/c3caf6bcff659ea5.js",
+      "kind": "browser-script",
+      "bytes": 38552,
+      "utf16": 38540,
+      "sha256": "c54d762b02c7ca4a9fc2da03a0e7568ed247bb6b60b0e45b200663c328c00db9"
+    },
+    {
+      "file": "webjs/c68e76f45019cbdd.js",
+      "kind": "browser-script",
+      "bytes": 63349,
+      "utf16": 62764,
+      "sha256": "ae1fd5154684cd78df86259dfce02f85be0b9b5e87b8a2da52081028bb0b7968"
+    },
+    {
+      "file": "webjs/cfd2f07185f9e801.js",
+      "kind": "browser-script",
+      "bytes": 24016,
+      "utf16": 24014,
+      "sha256": "02eac7afbb463e57aa808480e29050fda086d2b9471c7eb11d49e9e2e1477773"
+    },
+    {
+      "file": "webjs/d23a18a3e1d80ce6.js",
+      "kind": "browser-script",
+      "bytes": 262203,
+      "utf16": 259362,
+      "sha256": "6f916df4ac34e5a91affb61cc568d92f8665c8d69337a760856cd11d09e8e2f4"
+    },
+    {
+      "file": "webjs/d54de273c6be8d19.js",
+      "kind": "browser-script",
+      "bytes": 78844,
+      "utf16": 78830,
+      "sha256": "54ee35de84edf4c5f5e5d872b6b3256475837872396432456db91d6f36e97706"
+    },
+    {
+      "file": "webjs/d8af959b476195c5.js",
+      "kind": "browser-script",
+      "bytes": 60015,
+      "utf16": 60008,
+      "sha256": "dc9e0d68d2e0070b1994c4a16e0f94bd180c833fdc52e49184c9e28611a3e43e"
+    },
+    {
+      "file": "webjs/d98cf86a812a7137.js",
+      "kind": "browser-script",
+      "bytes": 33556,
+      "utf16": 33556,
+      "sha256": "88d912ae8bbcee17871634fdbf2cd9b9b8902516cb293ee1400c4f1043d80ee5"
+    },
+    {
+      "file": "webjs/e4f0bc6360b0e987.js",
+      "kind": "browser-script",
+      "bytes": 36596,
+      "utf16": 36567,
+      "sha256": "4c4d43740817c303ebe0ce902fcd23016642434a12b0bccc05e874547e8cc6bc"
+    },
+    {
+      "file": "webjs/e62567976a94f367.js",
+      "kind": "browser-script",
+      "bytes": 137833,
+      "utf16": 137833,
+      "sha256": "b469ef7eb8b52623bd46b86a4137faa8227e5914619ec69196bc503926c86645"
+    },
+    {
+      "file": "webjs/ee3d0dd54b20b90f.js",
+      "kind": "browser-script",
+      "bytes": 94257,
+      "utf16": 94254,
+      "sha256": "7806ea9b4c8f2e8c098352e646545024157d1c073520a13c580c3bb5e5ee2f38"
+    }
+  ]
+}

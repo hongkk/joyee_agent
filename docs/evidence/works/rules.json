@@ -1,0 +1,40 @@
+{
+  "layout": [
+    454,
+    889,
+    1000,
+    75
+  ],
+  "min": [
+    375,
+    734,
+    0.5
+  ],
+  "landscape": [
+    964,
+    404,
+    490
+  ],
+  "desktop": [
+    960,
+    540,
+    false
+  ],
+  "turn": true,
+  "badDimensions": true,
+  "goodDimensions": true,
+  "isolated": true,
+  "stale": true,
+  "cap": 100,
+  "next": 1,
+  "rejected": true,
+  "ordered": [
+    "2,3,10",
+    "10,3,2",
+    "2,10,3",
+    "10,2,3",
+    "2,3,10",
+    "10,3,2"
+  ],
+  "tokens": "10"
+}
